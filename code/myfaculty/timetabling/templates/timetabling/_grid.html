@@ -1,0 +1,39 @@
+{% load i18n %}
+<div class="table-responsive">
+  <table class="table table-bordered align-middle">
+    <thead>
+      <tr>
+        <th></th>
+        {% for d in grid.days %}<th class="text-center">{{ d }}</th>{% endfor %}
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in grid.rows %}
+      <tr>
+        <th class="text-nowrap">{{ row.label }}</th>
+        {% for cell in row.cells %}
+        {% if not cell.exists %}
+        <td class="bg-light"></td>
+        {% elif cell.blocked %}
+        <td class="bg-secondary bg-opacity-25"></td>
+        {% else %}
+        <td class="grid-cell" style="padding: 2px; vertical-align: top;">
+          {% for it in cell.items %}
+          <div class="rounded p-1 mb-1 small" style="background: {{ it.color }}">
+            {% if it.first %}
+            <strong>{{ it.title }}</strong><br>
+            {{ it.kind }} · {{ it.room }}<br>
+            {{ it.teachers }}
+            {% else %}
+            <span class="text-muted">↳ {{ it.title }}</span>
+            {% endif %}
+          </div>
+          {% endfor %}
+        </td>
+        {% endif %}
+        {% endfor %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>

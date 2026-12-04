@@ -1,0 +1,5642 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-29 14:31+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: core/forms.py:20 core/forms.py:142
+msgid "Κάντε click στο πεδίο και επιλέξτε."
+msgstr "Click on the field and select."
+
+#: core/forms.py:21 core/forms.py:143
+#, fuzzy
+#| msgid "Χρησιμοποιείστε την μορφή DD/MM/YYYY, π.χ. 28/2/2020"
+msgid "Χρησιμοποιήστε τη μορφή DD/MM/YYYY, π.χ. 21/01/2026"
+msgstr "Use the format DD/MM/YYYY, e.g., 28/2/2020"
+
+#: core/forms.py:22 core/forms.py:144
+#: phdapplications/templates/phdapplications/partials/candidate_app_menu.html:28
+#: timetabling/templates/timetabling/availability_detail.html:122
+msgid "Υποβολή"
+msgstr "Submission"
+
+#: core/templates/core/partials/file_input.html:20
+#: core/templates/core/partials/file_input_new.html:20
+#: core/templates/core/partials/file_input_old.html:20
+msgid "Δεν υπάρχει αρχείο"
+msgstr "No file exists"
+
+#: core/templates/core/partials/file_input.html:78
+#: core/templates/core/partials/file_input.html:216
+msgid "Αφαίρεση"
+msgstr ""
+
+#: core/templates/core/partials/file_input.html:87
+#: core/templates/core/partials/file_input.html:179
+#: core/templates/core/partials/file_input.html:220
+#: core/templates/core/partials/file_input_new.html:66
+msgid "Αντικατάσταση"
+msgstr "Replace"
+
+#: core/templates/core/partials/file_input.html:89
+#: core/templates/core/partials/file_input.html:223
+#: core/templates/core/partials/file_input2.html:27
+#: core/templates/core/partials/file_input_new.html:68
+#: core/templates/core/partials/file_input_old.html:43
+msgid "Επιλέξτε αρχείο"
+msgstr "Select file"
+
+#: core/templates/core/partials/file_input.html:159
+#: core/templates/core/partials/file_input_new.html:129
+#: core/templates/core/partials/file_input_old.html:104
+msgid "Θα χρησιμοποιηθεί το αρχείο: "
+msgstr "The file to be used is: "
+
+#: core/templates/core/partials/file_input.html:175
+#: timetabling/templates/timetabling/entry_place.html:35
+msgid "Ακύρωση"
+msgstr "Cancel"
+
+#: core/templates/core/partials/file_input.html:250
+#, fuzzy
+#| msgid "Επιλέξτε αρχείο"
+msgid "Επιλέξτε νέο αρχείο"
+msgstr "Select file"
+
+#: core/templates/core/partials/file_input.html:254
+#, fuzzy
+#| msgid "Θα Ειδοποιηθεί Μετά την Υποβολή"
+msgid "Το αρχείο θα αφαιρεθεί μετά την αποθήκευση."
+msgstr "Will be notified after submission"
+
+#: core/templates/core/partials/file_input2.html:88
+msgid "Θα αντικατασταθεί με:"
+msgstr "Will be replaced with:"
+
+#: core/templates/core/partials/table.html:20
+#: timetabling/templates/timetabling/entry_list.html:217
+#: timetabling/templates/timetabling/session_list.html:102
+msgid "Αναζήτηση"
+msgstr "Search"
+
+#: core/templates/core/partials/table.html:21
+msgid "σύνολο:"
+msgstr "total:"
+
+#: core/templates/core/partials/table.html:21
+msgid "εγγραφές"
+msgstr "records"
+
+#: core/templates/core/partials/table.html:23
+#: timetabling/templates/timetabling/entry_list.html:218
+#: timetabling/templates/timetabling/session_list.html:103
+msgid "Προηγούμενο"
+msgstr "Previous"
+
+#: core/templates/core/partials/table.html:24
+#: timetabling/templates/timetabling/entry_list.html:218
+#: timetabling/templates/timetabling/session_list.html:103
+msgid "Επόμενο"
+msgstr "Next"
+
+#: core/templates/core/show_object.html:18
+#: hrms/templates/hrms/show_object.html:18
+msgid ""
+"Παρακαλούμε διορθώστε τα σφάλματα στην φόρμα όπως εμφανίζονται παρακάτω."
+msgstr "Please correct the errors in the form as shown below."
+
+#: core/templates/core/show_object.html:67
+#: hrms/templates/hrms/show_object.html:74
+#: phdapplications/templates/phdapplications/partials/candidate_app_menu.html:45
+msgid "Εντάξει"
+msgstr "OK"
+
+#: core/templates/core/show_object.html:67
+#: core/templates/core/show_object.html:84
+#: hrms/templates/hrms/show_object.html:74
+#: hrms/templates/hrms/show_object.html:91
+#: phdapplications/templates/phdapplications/partials/candidate_app_menu.html:45
+msgid "Άκυρο"
+msgstr "Cancel"
+
+#: core/templates/core/show_object.html:82
+#: hrms/templates/hrms/show_object.html:89
+msgid "Είστε σίγουροι; "
+msgstr "Are you sure? "
+
+#: core/templates/core/show_object.html:83
+#: hrms/templates/hrms/show_object.html:90
+msgid "Διαγραφή!"
+msgstr "Delete!"
+
+#: core/validators.py:18
+msgid "Το αρχείο πρέπει να είναι σε μορφή PDF (.pdf)."
+msgstr ""
+
+#: core/validators.py:24 core/validators.py:31
+msgid "Το αρχείο δεν είναι έγκυρο αρχείο PDF."
+msgstr ""
+
+#: core/views.py:22
+msgid "Καταχωρήσεις"
+msgstr "entries"
+
+#: core/views.py:27 core/views.py:253
+msgid "Νέα καταχώρηση"
+msgstr "New entry"
+
+#: core/views.py:32
+#: phdapplications/templates/phdapplications/partials/candidate_app_menu.html:10
+#: phdapplications/templates/phdapplications/partials/reviewer_app_menu.html:11
+#: phdapplications/templates/phdapplications/partials/sec_app_menu.html:10
+#: phdapplications/views.py:783 phdapplications/views.py:1088
+#: phdstuds/views.py:169 phdstuds/views.py:991
+msgid "Προσωπικά Στοιχεία"
+msgstr "Personal Information"
+
+#: core/views.py:38 phdstuds/views.py:996
+#, fuzzy
+#| msgid "Βιογραφικό Σημείωμα"
+msgid "Βιογραφικό για το Site"
+msgstr "Curriculum Vitae"
+
+#: core/views.py:45
+msgid "Επιβεβαίωση"
+msgstr "Confirm"
+
+#: core/views.py:46
+msgid "Είστε σίγουροι ότι θέλετε να αποθηκεύσετε τις αλλαγές;"
+msgstr "Are you sure you want to save the changes?"
+
+#: core/views.py:47
+msgid "Όχι"
+msgstr "No"
+
+#: core/views.py:48
+msgid "Ναι"
+msgstr "Yes"
+
+#: core/views.py:57 hrms/views.py:302 hrms/views.py:324 hrms/views.py:894
+#: myprofile/forms.py:79
+#: timetabling/templates/timetabling/timetable_detail.html:132
+msgid "Ενημέρωση"
+msgstr "Update"
+
+#: core/views.py:64
+msgid "Εικόνα"
+msgstr "Overview"
+
+#: core/views.py:70
+msgid "Στοχεία"
+msgstr "Info"
+
+#: core/views.py:76 hrms/views.py:197 hrms/views.py:236 hrms/views.py:504
+#: hrms/views.py:989 phdstuds/models.py:49
+msgid "Διαγραφή"
+msgstr "Delete"
+
+#: core/views.py:82
+#, fuzzy
+#| msgid "Βιογραφικό Σημείωμα"
+msgid "Διαγραφή επιλεγμένων"
+msgstr "Curriculum Vitae"
+
+#: core/views.py:83
+msgid "Να διαγραφούν οι επιλεγμένες εγγραφές;"
+msgstr ""
+
+#: core/views.py:85
+msgid "Δεν υπάρχουν καταχωρήσεις"
+msgstr "No entries found"
+
+#: core/views.py:97
+msgid "Ενημέρωση στοιχείων"
+msgstr "Update data"
+
+#: core/views.py:99
+#: phdapplications/templates/phdapplications/application_summary.html:25
+#: phdapplications/templates/phdapplications/partials/sec_app_menu.html:28
+msgid "Εξαγωγή"
+msgstr "Export"
+
+#: core/widgets.py:11
+msgid "Select"
+msgstr ""
+
+#: curricula/forms.py:137 myprofile/forms.py:51 myprofile/forms.py:551
+#: phdapplications/forms.py:46 phdstuds/forms.py:16 phdstuds/forms.py:89
+#: phdstuds/views.py:194
+msgid "Πρόγραμμα Σπουδών"
+msgstr "Study Program"
+
+#: curricula/forms.py:138
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Ελληνικά)"
+msgid "Κωδικός Μαθήματος (Ελληνικά)"
+msgstr "Dissertation Title (Greek)"
+
+#: curricula/forms.py:139
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Αγγλικά)"
+msgid "Κωδικός Μαθήματος (Αγγλικά)"
+msgstr "Dissertation Title (English)"
+
+#: curricula/forms.py:140
+#: timetabling/templates/timetabling/cohort_edit.html:43
+#: timetabling/templates/timetabling/entry_list.html:150
+#: timetabling/views/exports.py:117
+msgid "Εξάμηνο"
+msgstr "Semester"
+
+#: curricula/forms.py:141
+#, fuzzy
+#| msgid "Ενεργή"
+msgid "Ενεργό;"
+msgstr "Active"
+
+#: curricula/forms.py:142
+#, fuzzy
+#| msgid "Τίτλος (Αγγλικά)"
+msgid "Τίτλος (Ελληνικά)"
+msgstr "Title (English)"
+
+#: curricula/forms.py:143 phdapplications/forms.py:38
+msgid "Τίτλος (Αγγλικά)"
+msgstr "Title (English)"
+
+#: curricula/forms.py:144
+#, fuzzy
+#| msgid "Ημέρες παρουσίας (εβδομαδίαιες)"
+msgid "Ώρες Διδασκαλίας Θεωρίας (Εβδομαδιαία)"
+msgstr "Days of presence (per week)"
+
+#: curricula/forms.py:145
+msgid "Ώρες Διδασκαλίας Εργαστηρίου (Εβδομαδιαία ανά τμήμα)"
+msgstr ""
+
+#: curricula/forms.py:146
+msgid "Μονάδες ECTS"
+msgstr ""
+
+#: curricula/forms.py:147
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Ελληνικά)"
+msgid "Τύπος Μαθήματος (Ελληνικά)"
+msgstr "Dissertation Title (Greek)"
+
+#: curricula/forms.py:148
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Αγγλικά)"
+msgid "Τύπος Μαθήματος (Αγγλικά)"
+msgstr "Dissertation Title (English)"
+
+#: curricula/forms.py:149
+#, fuzzy
+#| msgid "Περίληψη (Ελληνικά)"
+msgid "Προαπαιτούμενα (Ελληνικά)"
+msgstr "Abstract (Greek)"
+
+#: curricula/forms.py:150
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Αγγλικά)"
+msgid "Προαπαιτούμενα (Αγγλικά)"
+msgstr "Dissertation Title (English)"
+
+#: curricula/forms.py:151
+msgid "URL Μαθήματος (π.χ. στο e-class)"
+msgstr ""
+
+#: curricula/forms.py:152
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Ελληνικά)"
+msgid "Γλώσσα Διδασκαλίας (Ελληνικά)"
+msgstr "Dissertation Title (Greek)"
+
+#: curricula/forms.py:153
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Αγγλικά)"
+msgid "Γλώσσα Διδασκαλίας (Αγγλικά)"
+msgstr "Dissertation Title (English)"
+
+#: curricula/forms.py:154
+msgid "Προσφέρεται σε Erasmus"
+msgstr ""
+
+#: curricula/forms.py:155
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Ελληνικά)"
+msgid "Μαθησιακά Αποτελέσματα (Ελληνικά)"
+msgstr "Dissertation Title (Greek)"
+
+#: curricula/forms.py:156
+msgid "Μαθησιακά Αποτελέσματα (Αγγλικά)"
+msgstr ""
+
+#: curricula/forms.py:157
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Ελληνικά)"
+msgid "Γενικές Δεξιότητες (Ελληνικά)"
+msgstr "Dissertation Title (Greek)"
+
+#: curricula/forms.py:158
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Αγγλικά)"
+msgid "Γενικές Δεξιότητες (Αγγλικά)"
+msgstr "Dissertation Title (English)"
+
+#: curricula/forms.py:159
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Ελληνικά)"
+msgid "Περιεχόμενο Μαθήματος (Ελληνικά)"
+msgstr "Dissertation Title (Greek)"
+
+#: curricula/forms.py:160
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Αγγλικά)"
+msgid "Περιεχόμενο Μαθήματος (Αγγλικά)"
+msgstr "Dissertation Title (English)"
+
+#: curricula/forms.py:161
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Ελληνικά)"
+msgid "Τρόπος Παράδοσης (Ελληνικά)"
+msgstr "Dissertation Title (Greek)"
+
+#: curricula/forms.py:162
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Αγγλικά)"
+msgid "Τρόπος Παράδοσης (Αγγλικά)"
+msgstr "Dissertation Title (English)"
+
+#: curricula/forms.py:163
+#, fuzzy
+#| msgid "Περίληψη (Ελληνικά)"
+msgid "Χρήση ΤΠΕ (Ελληνικά)"
+msgstr "Abstract (Greek)"
+
+#: curricula/forms.py:164
+#, fuzzy
+#| msgid "Περίληψη (Αγγλικά)"
+msgid "Χρήση ΤΠΕ (Αγγλικά)"
+msgstr "Abstract (English)"
+
+#: curricula/forms.py:165
+msgid "Ανάθεση"
+msgstr ""
+
+#: curricula/forms.py:166
+#, fuzzy
+#| msgid "Είναι εσωτερικός;"
+msgid "Είναι επιλογής;"
+msgstr "Is internal?"
+
+#: curricula/forms.py:167
+#, fuzzy
+#| msgid "Διδακτορικό"
+msgid "Διδασκαλίας"
+msgstr "Doctoral"
+
+#: curricula/forms.py:168 timetabling/models/sessions.py:20
+msgid "Εργαστήριο"
+msgstr "Lab"
+
+#: curricula/forms.py:169
+msgid "Αυτοδύναμη Μελέτη"
+msgstr ""
+
+#: curricula/forms.py:170
+msgid "Εργασία (Project)"
+msgstr ""
+
+#: curricula/forms.py:171
+#, fuzzy
+#| msgid "Εργαστηριακά μαθήματα"
+msgid "Εργαστηριακή Αναφορά"
+msgstr "Lab courses"
+
+#: curricula/forms.py:172
+msgid "Απαιτούμενο λογισμικό για το εργαστήριο"
+msgstr ""
+
+#: curricula/forms.py:173
+msgid "Απαιτούμενες γνώσεις μαθηματικών"
+msgstr ""
+
+#: curricula/forms.py:174
+#, fuzzy
+#| msgid "Περίληψη (Ελληνικά)"
+msgid "Βιβλιογραφία (Ελληνικά)"
+msgstr "Abstract (Greek)"
+
+#: curricula/forms.py:175
+#, fuzzy
+#| msgid "Τίτλος (Αγγλικά)"
+msgid "Βιβλιογραφία (Αγγλικά)"
+msgstr "Title (English)"
+
+#: curricula/forms.py:176
+#, fuzzy
+#| msgid "Περίληψη (Ελληνικά)"
+msgid "Τρόποι Αξιολόγησης (Ελληνικά)"
+msgstr "Abstract (Greek)"
+
+#: curricula/forms.py:177
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Αγγλικά)"
+msgid "Τρόποι Αξιολόγησης  (Αγγλικά)"
+msgstr "Dissertation Title (English)"
+
+#: curricula/forms.py:228
+msgid "Τμήμα Εργαστηρίου (αρ.)"
+msgstr "Lab Section (no.)"
+
+#: curricula/forms.py:229
+msgid "Διδάσκοντες Εργαστηρίου"
+msgstr "Lab Instructors"
+
+#: curricula/forms.py:251
+msgid "Τμήματα Εργαστηρίου"
+msgstr "Lab Sections"
+
+#: curricula/forms.py:255
+msgid ""
+"Κάθε τμήμα έχει δικούς του διδάσκοντες. Αν μείνει κενό, χρησιμοποιούνται οι "
+"διδάσκοντες του μαθήματος."
+msgstr ""
+"Each section has its own instructors. If left empty, the instructors of the "
+"course are used."
+
+#: hrms/forms.py:18 hrms/forms.py:31 hrms/forms.py:607
+#: hrms/templates/hrms/partials/wageclass.html:11
+#, fuzzy
+#| msgid "Ημερομηνία Έναρξης"
+msgid "Ημερομηνία Αναφοράς"
+msgstr "Start Date"
+
+#: hrms/forms.py:19 hrms/forms.py:32 hrms/forms.py:47 hrms/forms.py:296
+#: hrms/forms.py:609 hrms/templates/hrms/upload_apps.html:6
+#: hrms/templates/hrms/validate_apps.html:6
+#, fuzzy
+#| msgid "Επόμενο"
+msgid "Εργαζόμενος"
+msgstr "Next"
+
+#: hrms/forms.py:20
+#, fuzzy
+#| msgid "Νέα Αναφορά"
+msgid "ΜΚ αναφοράς"
+msgstr "New Report"
+
+#: hrms/forms.py:33
+#, fuzzy
+#| msgid "Αριθμός μητρώου"
+msgid "Συνολικός Αριθμός Ημερών"
+msgstr "Registration number"
+
+#: hrms/forms.py:34
+msgid "Χρόνια"
+msgstr ""
+
+#: hrms/forms.py:35 hrms/templates/hrms/partials/rankclass.html:13
+#: hrms/templates/hrms/partials/wageclass.html:39
+#: hrms/templates/hrms/partials/wageclass.html:51
+msgid "Μήνες"
+msgstr ""
+
+#: hrms/forms.py:36
+msgid "Μέρες"
+msgstr ""
+
+#: hrms/forms.py:41 phdapplications/forms.py:59 phdapplications/forms.py:112
+#: phdapplications/views.py:574 phdapplications/views.py:715
+#: phdapplications/views.py:914
+msgid "Ημερομηνία Υποβολής"
+msgstr "Submission Date"
+
+#: hrms/forms.py:42
+#, fuzzy
+#| msgid "Ημερομηνία Έναρξης"
+msgid "Ημερομηνία Έγκρισης"
+msgstr "Start Date"
+
+#: hrms/forms.py:43
+msgid "Έναρξη Διαστήματος Προϋπηρεσίας"
+msgstr ""
+
+#: hrms/forms.py:44
+msgid "Λήξη Διαστήματος Προϋπηρεσίας"
+msgstr ""
+
+#: hrms/forms.py:45
+#, fuzzy
+#| msgid "Με Σύμβαση"
+msgid "Σύμβαση"
+msgstr "With Contract"
+
+#: hrms/forms.py:46
+#, fuzzy
+#| msgid "Επιβεβαίωση"
+msgid "Βεβαίωση"
+msgstr "Confirm"
+
+#: hrms/forms.py:48
+#, fuzzy
+#| msgid "Συνολικές Ώρες Απασχόλησης"
+msgid "Συνολική Αμοιβή (βάσει σύμβασης)"
+msgstr "Total Working Hours"
+
+#: hrms/forms.py:49
+#, fuzzy
+#| msgid "Εκδότης"
+msgid "Εργοδότης"
+msgstr "Publisher"
+
+#: hrms/forms.py:50 hrms/forms.py:264 phdapplications/forms.py:60
+#: phdstuds/forms.py:31
+msgid "Σημειώσεις"
+msgstr "Notes"
+
+#: hrms/forms.py:51
+#, fuzzy
+#| msgid "Αριθμός Πράξης Εγγραφής"
+msgid "Αριθμός Πρωτοκόλλου Σύμβασης"
+msgstr "Registration Act Number"
+
+#: hrms/forms.py:52
+#, fuzzy
+#| msgid "Αριθμός Πράξης Εγγραφής"
+msgid "Αριθμός Πρωτοκόλλου Βεβαίωσης"
+msgstr "Registration Act Number"
+
+#: hrms/forms.py:53 phdapplications/forms.py:61
+#: phdapplications/templates/phdapplications/partials/app_info.html:8
+#: phdapplications/views.py:575 phdapplications/views.py:915
+#: phdstuds/views.py:126 phdstuds/views.py:597 phdstuds/views.py:619
+#: timetabling/templates/timetabling/schedule_timetables.html:12
+#: timetabling/templates/timetabling/timetable_detail.html:215
+#: timetabling/views/sessions.py:40 timetabling/views/timetables.py:53
+msgid "Κατάσταση"
+msgstr "Status"
+
+#: hrms/forms.py:54
+#, fuzzy
+#| msgid "Με Σύμβαση"
+msgid "Τύπος Σύμβασης"
+msgstr "With Contract"
+
+#: hrms/forms.py:55
+#, fuzzy
+#| msgid "Συνέλευση Αναγόρευσης"
+msgid "Ποσοστό Αναγνώρισης"
+msgstr "Award Assembly"
+
+#: hrms/forms.py:56
+msgid "Ανάθεση (σε έκτα)"
+msgstr ""
+
+#: hrms/forms.py:57
+#, fuzzy
+#| msgid "Αριθμός Εργασίας"
+msgid "Αριθός Ημερών Εργασίας"
+msgstr "Work Address Number"
+
+#: hrms/forms.py:58
+#, fuzzy
+#| msgid "Αριθμός Μητρώου"
+msgid "Αριθός Ωρών"
+msgstr "Registration Number"
+
+#: hrms/forms.py:59
+#, fuzzy
+#| msgid "Τύπος Πτυχίου"
+msgid "Τύπος Προυπηρεσίας"
+msgstr "Degree Type"
+
+#: hrms/forms.py:60
+msgid "Ωρες που αντιστοιχούν σε πλήρη ημέρα διδασκαλίας"
+msgstr ""
+
+#: hrms/forms.py:61
+#, fuzzy
+#| msgid "Τηλέφωνο Εργασίας"
+msgid "Τύπος παρεχόμενης εργασίας"
+msgstr "Work Phone"
+
+#: hrms/forms.py:62
+#, fuzzy
+#| msgid "Εισηγήσεις Επιβλέποντα"
+msgid "Επισημάνσεις Αιτούντα"
+msgstr "Supervisor Recommendations"
+
+#: hrms/forms.py:63
+#, fuzzy
+#| msgid "Εισηγήσεις Προόδου"
+msgid "Επισημάνσεις Υπηρεσίας"
+msgstr "Progress Recommendations"
+
+#: hrms/forms.py:68
+msgid "π.χ. για ανάθεση 2/6, συμπληρώστε 2"
+msgstr ""
+
+#: hrms/forms.py:69
+msgid ""
+"ο αριθμός των ωρών που αντιστοιχεί σε μία πλήρη ημέρα διδασκαλίας, συχνά "
+"αναφέρεται στη σύμβαση"
+msgstr ""
+
+#: hrms/forms.py:70
+msgid "Διδασκαλία ή έρευνα"
+msgstr ""
+
+#: hrms/forms.py:126 hrms/forms.py:130
+#, fuzzy
+#| msgid "Δεν μπορείτε να καταχωρήσετε αναφορά για επόμενη χρονιά."
+msgid "Δεν μπορείτε να καταχωρήσετε μελλονική ημερομηνία"
+msgstr "You cannot submit a report for a future year."
+
+#: hrms/forms.py:133
+#, fuzzy
+#| msgid ""
+#| "H ημερομηνία έναρξης δεν μπορεί να είναι προγενέστερη της ημερομηνίας λήξης"
+msgid ""
+"H ημερομηνία έναρξης δεν μπορεί να είναι μεγαλύτερη από την ημερομηνία λήξης"
+msgstr "The start date cannot be earlier than the end date"
+
+#: hrms/forms.py:140
+#, fuzzy, python-format
+#| msgid ""
+#| "H ημερομηνία έναρξης δεν μπορεί να είναι προγενέστερη της ημερομηνίας λήξης"
+msgid ""
+"Η ημερομηνία έναρξης δεν μπορεί να υπερβαίνει την ημερομηνία πρόσληψης "
+"%(date)s"
+msgstr "The start date cannot be earlier than the end date"
+
+#: hrms/forms.py:145
+#, fuzzy, python-format
+#| msgid ""
+#| "H ημερομηνία έναρξης δεν μπορεί να είναι προγενέστερη της ημερομηνίας λήξης"
+msgid ""
+"Η ημερομηνία λήξης δεν μπορεί να υπερβαίνει την ημερομηνία πρόσληψης "
+"%(date)s"
+msgstr "The start date cannot be earlier than the end date"
+
+#: hrms/forms.py:203 hrms/forms.py:1130
+#, fuzzy
+#| msgid "Δεν μπορείτε να καταχωρήσετε αναφορά για επόμενη χρονιά."
+msgid "Δεν μπορείτε να καταχωρήσετε αρνητικό αριθμό."
+msgstr "You cannot submit a report for a future year."
+
+#: hrms/forms.py:205 hrms/forms.py:1132
+#, fuzzy
+#| msgid "Δεν μπορείτε να καταχωρήσετε αναφορά για επόμενη χρονιά."
+msgid "Δεν μπορείτε να καταχωρήσετε αριθμό μεγαλύτερο του 6."
+msgstr "You cannot submit a report for a future year."
+
+#: hrms/forms.py:251 hrms/forms.py:1177
+msgid "Ποσοστό 0-100, π.χ. 70 για 70%"
+msgstr ""
+
+#: hrms/forms.py:261
+msgid "Συμβάσεις που περιλαμβάνονται στην απόφαση"
+msgstr ""
+
+#: hrms/forms.py:262
+#, fuzzy
+#| msgid "Ημερομηνία Απόφασης"
+msgid "Ημερομηνία απόφασης"
+msgstr "Decision Date"
+
+#: hrms/forms.py:263
+#, fuzzy
+#| msgid "Ημερομηνία Απόφασης"
+msgid "Κείμενο Απόφασης"
+msgstr "Decision Date"
+
+#: hrms/forms.py:265 hrms/forms.py:300
+#, fuzzy
+#| msgid "Αριθμός Ιδρυματικού Πρωτοκόλλου"
+msgid "Αριθμός Πρωτοκόλλου"
+msgstr "Institutional Protocol Number"
+
+#: hrms/forms.py:297
+#, fuzzy
+#| msgid "Τύπος Πτυχίου"
+msgid "Τύπος Απόφασης"
+msgstr "Degree Type"
+
+#: hrms/forms.py:298 hrms/views.py:314 hrms/views.py:907
+#, fuzzy
+#| msgid "Ημερομηνία Λήξης"
+msgid "Ημερομηνία Πράξης"
+msgstr "End Date"
+
+#: hrms/forms.py:299 hrms/views.py:315 hrms/views.py:908
+#, fuzzy
+#| msgid "Ημερομηνία Απόφασης"
+msgid "Ημερομηνία Ισχύος"
+msgstr "Decision Date"
+
+#: hrms/forms.py:301 hrms/templates/hrms/partials/wageclass.html:2
+msgid "Μισθολογικό Κλιμάκιο"
+msgstr ""
+
+#: hrms/forms.py:302 hrms/models.py:607
+#, fuzzy
+#| msgid "Βαθμός"
+msgid "Βαθμίδα"
+msgstr "Grade"
+
+#: hrms/forms.py:303
+#, fuzzy
+#| msgid "Θέση Εργασίας"
+msgid "Θέση Ευθύνης"
+msgstr "Job Position"
+
+#: hrms/forms.py:304
+msgid "Λήξη Θητείας"
+msgstr ""
+
+#: hrms/forms.py:305
+#, fuzzy
+#| msgid "Βιογραφικό Σημείωμα"
+msgid "Νομοθετικό Πλαίσιο"
+msgstr "Curriculum Vitae"
+
+#: hrms/forms.py:306 hrms/models.py:618
+#, fuzzy
+#| msgid "Αξιολογητές"
+msgid "Αιτιολογία"
+msgstr "Evaluators"
+
+#: hrms/forms.py:307
+msgid "Προϋπηρεσία (Έτη)"
+msgstr ""
+
+#: hrms/forms.py:308
+msgid "Προϋπηρεσία (Μήνες)"
+msgstr ""
+
+#: hrms/forms.py:309
+msgid "Προϋπηρεσία (Ημέρες)"
+msgstr ""
+
+#: hrms/forms.py:310
+msgid "Σύνολο Ημερών Προϋπηρεσίας"
+msgstr ""
+
+#: hrms/forms.py:311 hrms/models.py:629
+#, fuzzy
+#| msgid "Ημερομηνία Απόφασης"
+msgid "Πράξη/Απόφαση (PDF)"
+msgstr "Decision Date"
+
+#: hrms/forms.py:312
+#, fuzzy
+#| msgid "Περίληψη (Ελληνικά)"
+msgid "Περίληψη Πράξης"
+msgstr "Abstract (Greek)"
+
+#: hrms/forms.py:313
+#, fuzzy
+#| msgid "Συνθηματικό"
+msgid "Διαβιβαστικό"
+msgstr "Password"
+
+#: hrms/forms.py:314
+#, fuzzy
+#| msgid "Πόλη Εργασίας"
+msgid "Πρωτόκολλο Ορκωμοσίας"
+msgstr "Work City"
+
+#: hrms/forms.py:315
+msgid "Πρωτόκολλο Ανάληψης Καθηκόντων"
+msgstr ""
+
+#: hrms/forms.py:316 hrms/models.py:651
+#, fuzzy
+#| msgid "Καταχωρήσεις"
+msgid "Παρατηρήσεις"
+msgstr "entries"
+
+#: hrms/forms.py:317
+#, fuzzy
+#| msgid "Συνέλευση Αναγόρευσης"
+msgid "Συνδεδεμένη Απόφαση Αναγνώρισης"
+msgstr "Award Assembly"
+
+#: hrms/forms.py:608
+#, fuzzy
+#| msgid "Ημέρες παρουσίας (εβδομαδίαιες)"
+msgid "Ημέρες Προυπηρεσίας"
+msgstr "Days of presence (per week)"
+
+#: hrms/forms.py:626
+#, fuzzy
+#| msgid "Ημερομηνία Απόφασης"
+msgid "Ημερομηνία Πρόσληψης"
+msgstr "Decision Date"
+
+#: hrms/forms.py:627
+msgid "Ακαδημαϊκό Τμήμα"
+msgstr ""
+
+#: hrms/forms.py:628
+#, fuzzy
+#| msgid "Βιογραφικό Σημείωμα"
+msgid "Διοικητικό Τμήμα"
+msgstr "Curriculum Vitae"
+
+#: hrms/forms.py:629
+msgid "Αναγνωρισμένες Μέρες Προϋπηρεσίας Αναφοράς"
+msgstr ""
+
+#: hrms/forms.py:630
+#, fuzzy
+#| msgid "Ημερομηνία Αναγόρευσης"
+msgid "Ημερομηνία Αναφοράς Προϋπηρεσίας"
+msgstr "Award Date"
+
+#: hrms/forms.py:631
+msgid "Μισθοδολογικό Κλιμάκιο Αναφοράς"
+msgstr ""
+
+#: hrms/forms.py:632
+#, fuzzy
+#| msgid "Δημιουργία Αναφοράς Υποψήφιου Διδάκτορα"
+msgid "Ημερομηνία Αναφοράς Μισθολογικού Κλιμακίου"
+msgstr "Create Doctoral Candidate Report"
+
+#: hrms/forms.py:633
+msgid "Έτη ανά ΜΚ"
+msgstr ""
+
+#: hrms/forms.py:634 phdapplications/forms.py:37 phdapplications/forms.py:110
+#: phdapplications/views.py:282 phdapplications/views.py:297
+#: phdapplications/views.py:312 phdapplications/views.py:648
+#: phdapplications/views.py:664 phdapplications/views.py:680
+#: phdapplications/views.py:989 phdapplications/views.py:1004
+#: phdapplications/views.py:1019 phdstuds/forms.py:39 phdstuds/views.py:125
+#: phdstuds/views.py:319 phdstuds/views.py:349 phdstuds/views.py:379
+#: phdstuds/views.py:520 phdstuds/views.py:534 phdstuds/views.py:596
+#: phdstuds/views.py:618 phdstuds/views.py:800 phdstuds/views.py:816
+#: phdstuds/views.py:1038 phdstuds/views.py:1057
+msgid "Τίτλος"
+msgstr "Title"
+
+#: hrms/forms.py:645 timetabling/templates/timetabling/cohort_edit.html:62
+msgid "Αποθήκευση"
+msgstr "Save"
+
+#: hrms/forms.py:650
+#, fuzzy
+#| msgid "Επιπλέον Πληροφορίες"
+msgid "Προσωπικές Πληροφορίες"
+msgstr "Additional Information"
+
+#: hrms/forms.py:678
+#, fuzzy
+#| msgid "Τμήμα εντός του ιδρύματος"
+msgid "Τμήμα στον οργανισμό"
+msgstr "Department within the institution"
+
+#: hrms/forms.py:684 myprofile/forms.py:35
+msgid "Ιδιότητα"
+msgstr "Position"
+
+#: hrms/forms.py:691
+#, fuzzy
+#| msgid "Στοιχεία εργασιακής εμπειρίας"
+msgid "Στοιχεία Αναφοράς Προϋπηρεσίας"
+msgstr "Work experience information"
+
+#: hrms/forms.py:699
+#, fuzzy
+#| msgid "Δημιουργία Αναφοράς Υποψήφιου Διδάκτορα"
+msgid "Στοιχεία Αναφοράς Μισθοδολογικού Κλιμακίου"
+msgstr "Create Doctoral Candidate Report"
+
+#: hrms/forms.py:708 myprofile/forms.py:494
+#, fuzzy
+#| msgid "Στοιχεία Επαφής"
+msgid "Στοιχεία Επικοινωνίας"
+msgstr "Contact Information"
+
+#: hrms/forms.py:723 myprofile/forms.py:80 myprofile/forms.py:507
+msgid "Διεύθυνση Κατοικίας"
+msgstr "Home Address"
+
+#: hrms/forms.py:742
+#, fuzzy
+#| msgid "Διεύθυνση Εργασίας "
+msgid "Διεύθυνση Εργασίας"
+msgstr "Work Address"
+
+#: hrms/forms.py:802 hrms/forms.py:806 hrms/forms.py:807
+msgid "Επιλέξτε"
+msgstr "Select"
+
+#: hrms/forms.py:1075
+#, fuzzy
+#| msgid ""
+#| "Μπορείτε επίσης να συμπληρώσετε κάποιες παρατηρήσεις/σημειώσεις για την "
+#| "αίτηση σας, αν το επιθυμείτε στο αντίστοιχο πεδίο παρακάτω."
+msgid ""
+"Πρέπει να ανεβάσετε το αρχείο της σύμβασης ή το αρχείο της βεβαίωσης από τον"
+" οικείο φορέα στο αντίστοιχο πεδίο της φόρμας."
+msgstr ""
+"You can also fill in some observations/notes for your application in the "
+"corresponding field below, if you wish."
+
+#: hrms/forms.py:1080
+#, fuzzy
+#| msgid ""
+#| "Mπορείτε να συμπληρώσετε προαιρετικά και παρατηρήσεις για τον υποψήφιο."
+msgid ""
+"Πρέπει να συμπληρώσετε τον αριθμό της σύμβασης όπως αναγράφεται σε αυτήν."
+msgstr "You may optionally fill in remarks about the candidate."
+
+#: hrms/forms.py:1085
+#, fuzzy
+#| msgid ""
+#| "Mπορείτε να συμπληρώσετε προαιρετικά και παρατηρήσεις για τον υποψήφιο."
+msgid ""
+"Πρέπει να συμπληρώσετε τον αριθμό της βεβαίωσης όπως αναγράφεται σε αυτήν."
+msgstr "You may optionally fill in remarks about the candidate."
+
+#: hrms/models.py:139
+msgid "Εκκρεμεί"
+msgstr ""
+
+#: hrms/models.py:140
+#, fuzzy
+#| msgid "Υποβλήθηκε"
+msgid "Εγκρίθηκε"
+msgstr "Submitted"
+
+#: hrms/models.py:141
+msgid "Δεν εγκρίθηκε"
+msgstr ""
+
+#: hrms/models.py:156
+#, fuzzy
+#| msgid "Συνολικές Ώρες Απασχόλησης"
+msgid "Πλήρους Απασχόλησης"
+msgstr "Total Working Hours"
+
+#: hrms/models.py:157 hrms/views.py:67
+#, fuzzy
+#| msgid "Με Σύμβαση"
+msgid "Σύμβαση Έργου"
+msgstr "With Contract"
+
+#: hrms/models.py:158
+msgid "Διδασκαλία με ανάθεση συμφ. με το 407/80 με έκτα"
+msgstr ""
+
+#: hrms/models.py:159
+msgid "Διδασκαλία (υπολογισμός με ώρες διδασκαλίας)"
+msgstr ""
+
+#: hrms/models.py:160
+msgid "Διδασκαλία (υπολογισμός με ημέρες διδασκαλίας)"
+msgstr ""
+
+#: hrms/models.py:161
+#, fuzzy
+#| msgid "Τύπος"
+msgid "Άλλος Τύπος"
+msgstr "Type"
+
+#: hrms/models.py:162 hrms/views.py:65
+#, fuzzy
+#| msgid "Επαναφορά Κωδικού"
+msgid "Εμπειρία Εξωτερικού"
+msgstr "Password Reset"
+
+#: hrms/models.py:166
+#, fuzzy
+#| msgid "Διδακτορικό"
+msgid "Διδακτικό"
+msgstr "Doctoral"
+
+#: hrms/models.py:167
+#, fuzzy
+#| msgid "Συνθηματικό"
+msgid "Ερευνητικό"
+msgstr "Password"
+
+#: hrms/models.py:175
+#, fuzzy
+#| msgid "Στοιχεία της Πρόσκλησης"
+msgid "To αρχείο της σύμβασης"
+msgstr "Call Details"
+
+#: hrms/models.py:176
+#, fuzzy
+#| msgid "Στοιχεία της Πρόσκλησης"
+msgid "Το αρχείο της βεβαίωσης"
+msgstr "Call Details"
+
+#: hrms/models.py:301 hrms/views.py:891
+msgid "Απόφαση"
+msgstr ""
+
+#: hrms/models.py:584
+msgid "Μισθολογική εξέλιξη"
+msgstr ""
+
+#: hrms/models.py:585
+#, fuzzy
+#| msgid "Διδακτορική Διατριβή"
+msgid "Μισθολογική κατάταξη"
+msgstr "Doctoral Dissertation"
+
+#: hrms/models.py:586
+msgid "Συλλογική κατάταξη (αλλαγή νομοθετικού πλαισίου)"
+msgstr ""
+
+#: hrms/models.py:587
+msgid "Εξέλιξη/Προαγωγή βαθμίδας"
+msgstr ""
+
+#: hrms/models.py:588
+#, fuzzy
+#| msgid "Αλλαγή Κωδικού"
+msgid "Αλλαγή βαθμού"
+msgstr "Change Password"
+
+#: hrms/models.py:589
+msgid "Διορισμός"
+msgstr ""
+
+#: hrms/models.py:590
+msgid "Ανάληψη καθηκόντων"
+msgstr ""
+
+#: hrms/models.py:591
+#, fuzzy
+#| msgid "Διαχείριση Υποψηφίων"
+msgid "Αναγνώριση προϋπηρεσίας"
+msgstr "Applicant Management"
+
+#: hrms/models.py:592
+msgid "Αναγνώριση προϋπηρεσίας (παλαιά καταχώρηση)"
+msgstr ""
+
+#: hrms/models.py:593
+#, fuzzy
+#| msgid "Διαχείριση συνθηματικού"
+msgid "Αναγνώριση συνάφειας μεταπτυχιακού"
+msgstr "Password management"
+
+#: hrms/models.py:594
+#, fuzzy
+#| msgid "Αίτηση για Διδακτορικό"
+msgid "Αναγνώριση συνάφειας διδακτορικού"
+msgstr "Your Doctorate Applications"
+
+#: hrms/models.py:601
+#, fuzzy
+#| msgid "Ημερομηνία Λήξης"
+msgid "Ημερομηνία πράξης"
+msgstr "End Date"
+
+#: hrms/models.py:602
+#, fuzzy
+#| msgid "Ημερομηνία Απόφασης"
+msgid "Ημερομηνία ισχύος"
+msgstr "Decision Date"
+
+#: hrms/models.py:604
+#, fuzzy
+#| msgid "Αριθμός Ιδρυματικού Πρωτοκόλλου"
+msgid "Αριθμός πρωτοκόλλου"
+msgstr "Institutional Protocol Number"
+
+#: hrms/models.py:606
+msgid "Μισθολογικό κλιμάκιο (το Χ από ΜΚ-Χ)"
+msgstr ""
+
+#: hrms/models.py:611
+msgid "Θέση ευθύνης (π.χ. Κοσμήτορας, Πρύτανης)"
+msgstr ""
+
+#: hrms/models.py:615
+msgid "Λήξη θητείας (για θέσεις ευθύνης με ορισμένη διάρκεια)"
+msgstr ""
+
+#: hrms/models.py:616
+msgid "Νομοθετικό πλαίσιο"
+msgstr ""
+
+#: hrms/models.py:620
+msgid "Προϋπηρεσία (έτη)"
+msgstr ""
+
+#: hrms/models.py:621
+msgid "Προϋπηρεσία (μήνες)"
+msgstr ""
+
+#: hrms/models.py:622
+msgid "Προϋπηρεσία (ημέρες)"
+msgstr ""
+
+#: hrms/models.py:625
+msgid ""
+"Συνολικές ημέρες αναγνωρισμένης προϋπηρεσίας (υπολογίζονται από τη "
+"συνδεδεμένη Απόφαση)"
+msgstr ""
+
+#: hrms/models.py:628
+msgid "Σχετική διαδρομή αρχείου στο scandocs"
+msgstr ""
+
+#: hrms/models.py:630
+msgid "Εναλλακτικά/διπλότυπα αρχεία πηγής"
+msgstr ""
+
+#: hrms/models.py:639
+#, fuzzy
+#| msgid "Περίληψη (Ελληνικά)"
+msgid "Περίληψη Πράξης (PDF)"
+msgstr "Abstract (Greek)"
+
+#: hrms/models.py:642
+msgid "Διαβιβαστικό (PDF)"
+msgstr ""
+
+#: hrms/models.py:645
+msgid "Πρωτόκολλο Ορκωμοσίας (PDF)"
+msgstr ""
+
+#: hrms/models.py:648
+msgid "Πρωτόκολλο Ανάληψης Καθηκόντων (PDF)"
+msgstr ""
+
+#: hrms/models.py:660
+msgid ""
+"Αντίστοιχη Απόφαση Αναγνώρισης στο σύστημα (κυρίως για αναγνώριση "
+"προϋπηρεσίας)"
+msgstr ""
+
+#: hrms/templates/hrms/decision_by_year.html:11
+#: hrms/templates/hrms/employee.html:14
+#: hrms/templates/hrms/hr_employee.html:20 myprofile/forms.py:26
+#: myprofile/forms.py:427 myprofile/forms.py:544 phdapplications/forms.py:67
+#: phdapplications/forms.py:109
+#: phdapplications/templates/phdapplications/partials/app_info.html:4
+#: phdapplications/templates/phdapplications/reference_letter.html:17
+#: phdapplications/views.py:126 phdapplications/views.py:572
+#: phdapplications/views.py:712 phdapplications/views.py:912
+#: phdapplications/views.py:1108 phdstuds/forms.py:14 phdstuds/views.py:124
+#: phdstuds/views.py:192 phdstuds/views.py:252 phdstuds/views.py:282
+#: phdstuds/views.py:595 phdstuds/views.py:617 phdstuds/views.py:646
+#: timetabling/views/rooms.py:26
+msgid "Όνομα"
+msgstr "First Name"
+
+#: hrms/templates/hrms/decision_by_year.html:12
+#: hrms/templates/hrms/employee.html:11
+#: hrms/templates/hrms/hr_employee.html:17 myprofile/forms.py:27
+#: myprofile/forms.py:428 myprofile/forms.py:545 phdapplications/forms.py:68
+#: phdapplications/forms.py:108
+#: phdapplications/templates/phdapplications/partials/app_info.html:5
+#: phdapplications/templates/phdapplications/reference_letter.html:18
+#: phdapplications/views.py:127 phdapplications/views.py:573
+#: phdapplications/views.py:713 phdapplications/views.py:913
+#: phdapplications/views.py:1109 phdstuds/forms.py:15 phdstuds/views.py:123
+#: phdstuds/views.py:191 phdstuds/views.py:251 phdstuds/views.py:281
+#: phdstuds/views.py:594 phdstuds/views.py:616 phdstuds/views.py:645
+msgid "Επώνυμο"
+msgstr "Last Name"
+
+#: hrms/templates/hrms/decision_by_year.html:13
+#: hrms/templates/hrms/show_decision_info.html:64 phdstuds/forms.py:79
+msgid "Ημερομηνία Απόφασης"
+msgstr "Decision Date"
+
+#: hrms/templates/hrms/decision_by_year.html:14
+#, fuzzy
+#| msgid "Αριθμός Θέσης"
+msgid "Αριθμος Απόφασης"
+msgstr "Seat Number"
+
+#: hrms/templates/hrms/decision_by_year.html:20 phdapplications/forms.py:98
+#: phdapplications/views.py:266 phdapplications/views.py:296
+#: phdapplications/views.py:311 phdapplications/views.py:631
+#: phdapplications/views.py:663 phdapplications/views.py:679
+#: phdapplications/views.py:973 phdapplications/views.py:1003
+#: phdapplications/views.py:1018 phdstuds/forms.py:45 phdstuds/views.py:253
+#: phdstuds/views.py:283 phdstuds/views.py:318 phdstuds/views.py:348
+#: phdstuds/views.py:378 phdstuds/views.py:408 phdstuds/views.py:495
+#: phdstuds/views.py:508 phdstuds/views.py:522 phdstuds/views.py:536
+#: phdstuds/views.py:547 phdstuds/views.py:647 phdstuds/views.py:769
+#: phdstuds/views.py:784 phdstuds/views.py:802 phdstuds/views.py:818
+#: phdstuds/views.py:831 phdstuds/views.py:1004 phdstuds/views.py:1023
+#: phdstuds/views.py:1040 phdstuds/views.py:1059 phdstuds/views.py:1075
+msgid "Έτος"
+msgstr "Year"
+
+#: hrms/templates/hrms/decision_by_year.html:23
+msgid "Ημέρες Αναγνώρισης (προσέγγιση)"
+msgstr ""
+
+#: hrms/templates/hrms/decision_by_year.html:32
+#: hrms/templates/hrms/show_decision_info.html:76 hrms/views.py:278
+#: hrms/views.py:555 hrms/views.py:581 hrms/views.py:872 hrms/views.py:915
+#: phdapplications/views.py:71 phdapplications/views.py:137
+#: phdapplications/views.py:527 phdapplications/views.py:547
+#: phdapplications/views.py:580 phdapplications/views.py:640
+#: phdapplications/views.py:656 phdapplications/views.py:672
+#: phdapplications/views.py:688 phdapplications/views.py:719
+#: phdapplications/views.py:814 phdapplications/views.py:835
+#: phdapplications/views.py:855 phdapplications/views.py:875
+#: phdapplications/views.py:920 phdapplications/views.py:1115
+#: phdstuds/views.py:604 phdstuds/views.py:625 phdstuds/views.py:655
+#: phdstuds/views.py:775 phdstuds/views.py:789 phdstuds/views.py:807
+#: phdstuds/views.py:824
+msgid "Λεπτομέρειες"
+msgstr "Details"
+
+#: hrms/templates/hrms/decision_in_year.html:9
+#: hrms/templates/hrms/show_decision_info.html:13
+#, fuzzy
+#| msgid "Αναλυτική Βαθμολογία"
+msgid "Αναλυτική Περιγραφή Συμβάσεων"
+msgstr "Transcript"
+
+#: hrms/templates/hrms/decision_in_year.html:14
+#: hrms/templates/hrms/decision_in_year.html:48
+#: hrms/templates/hrms/show_decision_info.html:30
+#: hrms/templates/hrms/show_decision_info.html:115
+#: hrms/templates/hrms/validate_apps.html:31
+#, fuzzy
+#| msgid "Έτος Έναρξης"
+msgid "Έναρξη"
+msgstr "Start Year"
+
+#: hrms/templates/hrms/decision_in_year.html:17
+#: hrms/templates/hrms/decision_in_year.html:51
+#: hrms/templates/hrms/show_decision_info.html:33
+#: hrms/templates/hrms/show_decision_info.html:118
+#: hrms/templates/hrms/validate_apps.html:32
+msgid "Λήξη"
+msgstr ""
+
+#: hrms/templates/hrms/decision_in_year.html:20
+#: hrms/templates/hrms/show_decision_info.html:36
+#: hrms/templates/hrms/validate_apps.html:30 phdapplications/views.py:128
+#: phdapplications/views.py:283 phdapplications/views.py:649
+#: phdapplications/views.py:714 phdapplications/views.py:990
+#: phdapplications/views.py:1110
+msgid "Φορέας"
+msgstr "Institution"
+
+#: hrms/templates/hrms/decision_in_year.html:23
+#: hrms/templates/hrms/show_decision_info.html:39
+#: hrms/templates/hrms/validate_apps.html:29 hrms/views.py:316
+#: hrms/views.py:909 phdapplications/views.py:267 phdapplications/views.py:632
+#: phdapplications/views.py:974 timetabling/models/timetables.py:522
+#: timetabling/views/rooms.py:29
+msgid "Τύπος"
+msgstr "Type"
+
+#: hrms/templates/hrms/decision_in_year.html:26
+#: hrms/templates/hrms/decision_in_year.html:57
+#: hrms/templates/hrms/show_decision_info.html:42
+#: hrms/templates/hrms/show_decision_info.html:125
+msgid "Ποσοστό"
+msgstr ""
+
+#: hrms/templates/hrms/decision_in_year.html:42
+#: hrms/templates/hrms/show_decision_info.html:95
+#, fuzzy
+#| msgid "Αριθμός Αναφοράς Συστήματος"
+msgid "Αναλυτική Αναφορά Διαστημάτων"
+msgstr "System Reference Number"
+
+#: hrms/templates/hrms/decision_in_year.html:43
+#: hrms/templates/hrms/show_decision_info.html:89
+#: hrms/templates/hrms/show_decision_info.html:96
+msgid "Με την τρέχουσα και τις προηγούμενες αποφάσεις"
+msgstr ""
+
+#: hrms/templates/hrms/decision_in_year.html:54
+#, fuzzy
+#| msgid "Φορεάς"
+msgid "Φορείς"
+msgstr "Organization"
+
+#: hrms/templates/hrms/decision_in_year.html:60
+#: hrms/templates/hrms/show_decision_info.html:128
+#, fuzzy
+#| msgid "Ημερομηνία Λήξης"
+msgid "Ημερολογιακές"
+msgstr "End Date"
+
+#: hrms/templates/hrms/decision_in_year.html:63
+#: hrms/templates/hrms/show_decision_info.html:131
+#, fuzzy
+#| msgid "Αριθμός αναφοράς"
+msgid "Προς αναγνώριση"
+msgstr "Reference number"
+
+#: hrms/templates/hrms/employee.html:8
+#, fuzzy
+#| msgid "Στοιχεία Επαφής"
+msgid "Τα στοιχεία σας"
+msgstr "Contact Information"
+
+#: hrms/templates/hrms/employee.html:17
+#: hrms/templates/hrms/hr_employee.html:23
+#: myprofile/templates/registration/login.html:51 phdapplications/forms.py:105
+#: phdstuds/forms.py:13 phdstuds/views.py:193
+msgid "Email"
+msgstr "Email"
+
+#: hrms/templates/hrms/hr_employee.html:14
+#, fuzzy
+#| msgid "Στοιχεία Επαφής"
+msgid "Στοιχεία Εργαζόμενου"
+msgstr "Contact Information"
+
+#: hrms/templates/hrms/hr_page.html:10
+msgid "Αρχική"
+msgstr ""
+
+#: hrms/templates/hrms/messages/not_ready_decision.html:2
+msgid ""
+"Το κείμενο της απόφασης δεν είναι ακόμα διαθέσιμο. Θα μπορείτε να κατεβάσετε"
+" το κείμενο μετά την πλήρη ολοκλήρωση της διαδικασίας."
+msgstr ""
+
+#: hrms/templates/hrms/partials/experience.html:6
+#, fuzzy
+#| msgid "Στοιχεία εργασιακής εμπειρίας"
+msgid "Στοιχεία Αναγνωρισμένης Προϋπηρεσίας"
+msgstr "Work experience information"
+
+#: hrms/templates/hrms/partials/experience.html:9
+msgid "Σύνολο Ημερών"
+msgstr ""
+
+#: hrms/templates/hrms/partials/experience.html:9
+msgid "Ημ."
+msgstr ""
+
+#: hrms/templates/hrms/partials/experience.html:10
+#: hrms/templates/hrms/partials/rankclass.html:12
+#: hrms/templates/hrms/partials/wageclass.html:38
+#: hrms/templates/hrms/partials/wageclass.html:50
+#, fuzzy
+#| msgid "Έτος"
+msgid "Έτη"
+msgstr "Year"
+
+#: hrms/templates/hrms/partials/experience.html:11
+msgid "Mήνες"
+msgstr ""
+
+#: hrms/templates/hrms/partials/experience.html:12
+#: hrms/templates/hrms/partials/rankclass.html:14
+#: hrms/templates/hrms/partials/wageclass.html:40
+#: hrms/templates/hrms/partials/wageclass.html:52
+#: timetabling/forms/timetables.py:49 timetabling/forms/timetables.py:170
+#: timetabling/forms/windows.py:38
+msgid "Ημέρες"
+msgstr "Days"
+
+#: hrms/templates/hrms/partials/rankclass.html:2
+#: hrms/templates/hrms/partials/rankclass.html:10
+#, fuzzy
+#| msgid "Βαθμός"
+msgid "Βαθμίδα/Βαθμός"
+msgstr "Grade"
+
+#: hrms/templates/hrms/partials/rankclass.html:7
+msgid "Τρέχουσα Βαθμίδα/Βαθμός"
+msgstr ""
+
+#: hrms/templates/hrms/partials/rankclass.html:11
+#: timetabling/forms/timetables.py:56 timetabling/forms/timetables.py:176
+#: timetabling/forms/windows.py:16 timetabling/forms/windows.py:44
+msgid "Από"
+msgstr "From"
+
+#: hrms/templates/hrms/partials/wageclass.html:8
+#, fuzzy
+#| msgid "Αριθμός αναφοράς"
+msgid "Τιμές Αναφοράς"
+msgstr "Reference number"
+
+#: hrms/templates/hrms/partials/wageclass.html:12
+#, fuzzy
+#| msgid "Νέα Αναφορά"
+msgid "Κλιμάκιο Αναφοράς"
+msgstr "New Report"
+
+#: hrms/templates/hrms/partials/wageclass.html:12
+#: hrms/templates/hrms/partials/wageclass.html:24
+#, fuzzy
+#| msgid "ΑΜΚΑ"
+msgid "ΜΚ"
+msgstr "Social Security Number"
+
+#: hrms/templates/hrms/partials/wageclass.html:20
+#, fuzzy
+#| msgid "Αντικατάσταση"
+msgid "Τρέχουσα Κατάσταση"
+msgstr "Replace"
+
+#: hrms/templates/hrms/partials/wageclass.html:23 hrms/views.py:288
+#: hrms/views.py:882
+#, fuzzy
+#| msgid "Ημερομηνία Λήξης"
+msgid "Ημερομηνία"
+msgstr "End Date"
+
+#: hrms/templates/hrms/partials/wageclass.html:24
+msgid "Κλιμάκιο"
+msgstr ""
+
+#: hrms/templates/hrms/partials/wageclass.html:25
+#, fuzzy
+#| msgid "Προηγούμενο"
+msgid "Προηγούμενη Μεταβολή"
+msgstr "Previous"
+
+#: hrms/templates/hrms/partials/wageclass.html:26
+#, fuzzy
+#| msgid "Επόμενο"
+msgid "Επόμενη Μεταβολή"
+msgstr "Next"
+
+#: hrms/templates/hrms/partials/wageclass.html:35
+#, fuzzy
+#| msgid "Υπεύθυνος Καθηγητής"
+msgid "Χρόνος Παραμονής"
+msgstr "Supervisor"
+
+#: hrms/templates/hrms/partials/wageclass.html:47
+#, fuzzy
+#| msgid "Επισυναπτόμενο έγγραφο"
+msgid "Υπολειπόμενος Χρόνος"
+msgstr "Attached document"
+
+#: hrms/templates/hrms/show_decision_info.html:9
+#, fuzzy
+#| msgid "Πρόγραμμα Σπουδών"
+msgid "Χρονοδιάγραμμα Συμβάσεων"
+msgstr "Study Program"
+
+#: hrms/templates/hrms/show_decision_info.html:27
+msgid "α/α"
+msgstr ""
+
+#: hrms/templates/hrms/show_decision_info.html:83
+#, fuzzy
+#| msgid "Δεν υπάρχουν καταχωρήσεις"
+msgid "Δεν υπάρχουν προηγούμενες αποφάσεις"
+msgstr "No entries found"
+
+#: hrms/templates/hrms/show_decision_info.html:88
+msgid "Μη επικαλυπτόμενα Διαστήματα Π/Υ"
+msgstr ""
+
+#: hrms/templates/hrms/show_decision_info.html:121
+#, fuzzy
+#| msgid "Περιγραφή της πρόσκλησης"
+msgid "Περιγραφή Συμβάσεων"
+msgstr "Call description"
+
+#: hrms/templates/hrms/show_decision_info.html:155
+msgid ""
+"Σύνολο ημερών προυπηρεσίας (συμπεριλαμβανομένης και της παρούσας απόφασης): "
+msgstr ""
+
+#: hrms/templates/hrms/show_decision_info.html:155
+#: hrms/templates/hrms/show_decision_info.html:158
+#: hrms/templates/hrms/show_decision_info.html:161
+msgid "ημ."
+msgstr ""
+
+#: hrms/templates/hrms/show_decision_info.html:158
+msgid "Σύνολο ημερών προυπηρεσίας (προηγούμενες αποφάσεις):"
+msgstr ""
+
+#: hrms/templates/hrms/show_decision_info.html:161
+msgid "Σύνολο ημερών προυπηρεσίας (στην τρέχουσα απόφαση):"
+msgstr ""
+
+#: hrms/templates/hrms/upload_apps.html:5
+msgid "Εισαγωγή Συμβάσεων από Excel"
+msgstr ""
+
+#: hrms/templates/hrms/upload_apps.html:17
+msgid ""
+"Κατεβάστε το template, συμπληρώστε μία γραμμή ανά σύμβαση και ανεβάστε το. "
+"Θα γίνει πρώτα έλεγχος όλων των γραμμών και οι συμβάσεις θα γραφτούν μόνο αν"
+" είναι όλες σωστές."
+msgstr ""
+
+#: hrms/templates/hrms/upload_apps.html:23
+#, fuzzy
+#| msgid "Αρχείο PDF"
+msgid "Αρχείο .xlsx"
+msgstr "PDF File"
+
+#: hrms/templates/hrms/upload_apps.html:27
+#, fuzzy
+#| msgid "Επιλέξτε αρχείο"
+msgid "Έλεγχος αρχείου"
+msgstr "Select file"
+
+#: hrms/templates/hrms/upload_apps.html:28
+msgid "Template (.xlsx)"
+msgstr ""
+
+#: hrms/templates/hrms/validate_apps.html:5
+msgid "Έλεγχος Αρχείου Συμβάσεων"
+msgstr ""
+
+#: hrms/templates/hrms/validate_apps.html:17
+#, python-format
+msgid "Η γραμμή είναι σωστή. Μπορείτε να την καταχωρήσετε."
+msgid_plural ""
+"Και οι %(counter)s γραμμές είναι σωστές. Μπορείτε να τις καταχωρήσετε."
+msgstr[0] ""
+msgstr[1] ""
+
+#: hrms/templates/hrms/validate_apps.html:21
+msgid ""
+"Υπάρχουν γραμμές με σφάλματα. Διορθώστε το αρχείο και ανεβάστε το ξανά - δεν"
+" έχει γραφτεί καμία σύμβαση."
+msgstr ""
+
+#: hrms/templates/hrms/validate_apps.html:28
+msgid "Γραμμή"
+msgstr ""
+
+#: hrms/templates/hrms/validate_apps.html:33
+#: timetabling/templates/timetabling/timetable_detail.html:238
+msgid "Αποτέλεσμα"
+msgstr "Result"
+
+#: hrms/templates/hrms/validate_apps.html:57
+#, fuzzy
+#| msgid "Νέο Πτυχίο"
+msgid "Νέο αρχείο"
+msgstr "New Degree"
+
+#: hrms/templates/hrms/validate_apps.html:61
+#, fuzzy
+#| msgid "Διαγραφή Αίτησης!"
+msgid "Εγγραφή στη βάση"
+msgstr "Delete Application!"
+
+#: hrms/views.py:64
+msgid "Σύμβαση Γενικής Φύσης"
+msgstr ""
+
+#: hrms/views.py:66
+#, fuzzy
+#| msgid "Συνολικές Ώρες Απασχόλησης"
+msgid "Σύμβαση Πλήρους Απασχόλησης"
+msgstr "Total Working Hours"
+
+#: hrms/views.py:68
+msgid "Σύμβαση Διδασκαλίας σύμφωνα με το 407/80"
+msgstr ""
+
+#: hrms/views.py:69
+#, fuzzy
+#| msgid "Εισήγηση Πορείας Διδακτορικής Διατριβής"
+msgid "Καταχώρηση Σύμβασης Διδασκαλίας με ώρες"
+msgstr "Doctroal Thesis Progress Recommendation"
+
+#: hrms/views.py:70
+msgid "Καταχώρηση Σύμβασης Διδασκαλίας με ημέρες"
+msgstr ""
+
+#: hrms/views.py:126 hrms/views.py:958
+msgid "Επιλέξτε τύπο σύμβασης και εργαζόμενο"
+msgstr ""
+
+#: hrms/views.py:145
+#, fuzzy
+#| msgid "Επιλέξτε αρχείο"
+msgid "Επιλέξτε τύπο σύμβασης"
+msgstr "Select file"
+
+#: hrms/views.py:256
+#, fuzzy
+#| msgid "Ημερομηνία Απόφασης"
+msgid "Περιλαμβάνεται σε απόφαση"
+msgstr "Decision Date"
+
+#: hrms/views.py:261 hrms/views.py:858
+#, fuzzy
+#| msgid "Καταχωρήσεις"
+msgid "Καταχωρημένες Συμβάσεις"
+msgstr "entries"
+
+#: hrms/views.py:273 hrms/views.py:870
+#, fuzzy
+#| msgid "Με Σύμβαση"
+msgid "Νέα Σύμβαση"
+msgstr "With Contract"
+
+#: hrms/views.py:277
+msgid "Να διαγραφούν οι επιλεγμένες συμβάσεις;"
+msgstr ""
+
+#: hrms/views.py:286 hrms/views.py:880
+msgid "Αποφάσεις Αναγνώρισης Προυπηρεσίας"
+msgstr ""
+
+#: hrms/views.py:289 hrms/views.py:883
+#, fuzzy
+#| msgid "Αριθμός μητρώου"
+msgid "Αριθμός Ημερών"
+msgstr "Registration number"
+
+#: hrms/views.py:290 hrms/views.py:884
+msgid "Χρόνος Π/Υ"
+msgstr ""
+
+#: hrms/views.py:291 hrms/views.py:885
+#, fuzzy
+#| msgid "Αριθμός αναφοράς"
+msgid "Αριθμός Αναφοράς"
+msgstr "Reference number"
+
+#: hrms/views.py:296
+#, fuzzy
+#| msgid "Νέα πρόσκληση"
+msgid "Νέα Απόφαση"
+msgstr "New call"
+
+#: hrms/views.py:300
+#, fuzzy
+#| msgid "Αξιολογητές"
+msgid "Υπολογισμός"
+msgstr "Evaluators"
+
+#: hrms/views.py:312 hrms/views.py:905
+#, fuzzy
+#| msgid "Συστατικές Επιστολές"
+msgid "Υπηρεσιακές Μεταβολές"
+msgstr "Letters of Recommendation"
+
+#: hrms/views.py:317 hrms/views.py:910
+#, fuzzy
+#| msgid "Αριθμός Ιδρυματικού Πρωτοκόλλου"
+msgid "Αρ. Πρωτοκόλλου"
+msgstr "Institutional Protocol Number"
+
+#: hrms/views.py:322
+#, fuzzy
+#| msgid "Νέα Αναφορά"
+msgid "Νέα Μεταβολή"
+msgstr "New Report"
+
+#: hrms/views.py:406
+#, fuzzy
+#| msgid "Επιλέξτε ένα από τα παρακάτω"
+msgid "Επιλέξτε τύπο απόφασης και εργαζόμενο"
+msgstr "Select one of the following"
+
+#: hrms/views.py:423
+#, fuzzy
+#| msgid "Επιλέξτε ένα από τα παρακάτω"
+msgid "Επιλέξτε τύπο απόφασης"
+msgstr "Select one of the following"
+
+#: hrms/views.py:539 myprofile/models.py:382
+#, fuzzy
+#| msgid "Προσωπικό"
+msgid "Διοικητικό Προσωπικό"
+msgstr "Staff"
+
+#: hrms/views.py:550 hrms/views.py:576
+#, fuzzy
+#| msgid "Προηγούμενο"
+msgid "Προσθήκη Εργαζόμενου"
+msgstr "Previous"
+
+#: hrms/views.py:552 hrms/views.py:578
+#, fuzzy
+#| msgid "Μεταβείτε"
+msgid "Μεταβολές"
+msgstr "Go to"
+
+#: hrms/views.py:565 myprofile/models.py:382
+#, fuzzy
+#| msgid "Διδακτορικό"
+msgid "Διδακτικό Προσωπικό"
+msgstr "Doctoral"
+
+#: myprofile/app_landings.py:7 myprofile/app_landings.py:69
+msgid "Διπλωματικές"
+msgstr "Theses"
+
+#: myprofile/app_landings.py:11 myprofile/app_landings.py:97
+msgid "Timesheets"
+msgstr "Timesheets"
+
+#: myprofile/app_landings.py:15 myprofile/app_landings.py:101
+msgid "Άδειες"
+msgstr "Leaves"
+
+#: myprofile/app_landings.py:19 myprofile/app_landings.py:105
+msgid "Έργα"
+msgstr "Projects"
+
+#: myprofile/app_landings.py:23 myprofile/app_landings.py:73
+#: myprofile/app_landings.py:129
+msgid "Μαθήματα"
+msgstr "Courses"
+
+#: myprofile/app_landings.py:27 myprofile/app_landings.py:109
+msgid "Συνεργάτες"
+msgstr "Associates"
+
+#: myprofile/app_landings.py:31
+msgid "Προσωπικό"
+msgstr "Staff"
+
+#: myprofile/app_landings.py:35 myprofile/app_landings.py:87
+#: myprofile/app_landings.py:135
+msgid "Προκλήσεις Διδακτορικών"
+msgstr "Doctoral Calls"
+
+#: myprofile/app_landings.py:39 myprofile/app_landings.py:91
+#: myprofile/app_landings.py:123 phdstuds/views.py:128
+msgid "Διδακτορικές Διατριβές"
+msgstr "Doctoral Theses"
+
+#: myprofile/app_landings.py:43 timetabling/views/rooms.py:18
+msgid "Αίθουσες"
+msgstr "Rooms"
+
+#: myprofile/app_landings.py:47 timetabling/views/timetables.py:39
+msgid "Περίοδοι ωρολογίου"
+msgstr "Timetable periods"
+
+#: myprofile/app_landings.py:51 timetabling/views/schedule.py:115
+#: timetabling/views/schedule.py:222
+msgid "Πίνακας ωρολογίου"
+msgstr "Timetable view"
+
+#: myprofile/app_landings.py:57
+#, fuzzy
+#| msgid "Διαχείριση Προσκλήσεων"
+msgid "Διαχείριση Προσωπικού"
+msgstr "Call Management"
+
+#: myprofile/app_landings.py:63
+#, fuzzy
+#| msgid "Στοιχεία Υποψηφίου"
+msgid "Στοιχεία Εργαζομένου"
+msgstr "Applicant Details"
+
+#: myprofile/app_landings.py:77
+#: timetabling/templates/timetabling/session_list.html:6
+#: timetabling/templates/timetabling/timetable_detail.html:165
+msgid "Διδάσκοντες μαθημάτων"
+msgstr "Course instructors"
+
+#: myprofile/app_landings.py:81 timetabling/views/schedule.py:115
+#: timetabling/views/schedule.py:224
+msgid "Ωρολόγιο προγράμματος"
+msgstr "Program timetable"
+
+#: myprofile/app_landings.py:113
+#: timetabling/templates/timetabling/availability_detail.html:18
+#: timetabling/views/availability.py:43
+msgid "Δήλωση διαθεσιμότητας"
+msgstr "Availability declaration"
+
+#: myprofile/app_landings.py:117 timetabling/views/exports.py:170
+#: timetabling/views/exports.py:217 timetabling/views/schedule.py:257
+#: timetabling/views/schedule.py:298
+msgid "Το πρόγραμμα διδασκαλίας μου"
+msgstr "My teaching schedule"
+
+#: myprofile/app_landings.py:141
+msgid "Διπλωματικές Εργασίες"
+msgstr "Diploma Theses"
+
+#: myprofile/app_landings.py:147 myprofile/forms.py:78
+msgid "Στοιχεία Προφίλ"
+msgstr "Profile Information"
+
+#: myprofile/app_landings.py:154
+msgid "Το διδακτορικό μου"
+msgstr "My PhD Thesis"
+
+#: myprofile/app_landings.py:160
+msgid "Η διπλωματική μου"
+msgstr "My thesis"
+
+#: myprofile/app_landings.py:166
+msgid "Αίτηση για Διδακτορικό"
+msgstr "Your Doctorate Applications"
+
+#: myprofile/app_landings.py:172
+msgid "Διαχείριση συνθηματικού"
+msgstr "Password management"
+
+#: myprofile/checks.py:259
+#, python-format
+msgid "Πρέπει να χρησιμοποιήσετε τουλάχιστον %d χαρακτήρες για κωδικό"
+msgstr "You must use at least %d characters for the password"
+
+#: myprofile/checks.py:262
+msgid "Οι δύο κωδικοί δεν ταιριάζουν!"
+msgstr "The two passwords do not match!"
+
+#: myprofile/checks.py:278
+msgid ""
+"Χρησιμοποιήστε μόνο ψηφία από 0 εώς 9, λατινικούς ή τους ειδικούς χαρακτήρες"
+" που αναφέρονται παραπάνω."
+msgstr ""
+"Use only digits from 0 to 9, Latin letters, or the special characters listed"
+" above."
+
+#: myprofile/checks.py:281
+msgid "Δεν έχετε χρησιμοποιήσει τουλάχιστον ένα ψηφίο από 0 εώς 9"
+msgstr "You have not used at least one digit from 0 to 9"
+
+#: myprofile/checks.py:284
+msgid "Δεν έχετε χρησιμοποιήσει τουλάχιστον ένα λατινικό κεφαλαίο γράμμα"
+msgstr "You have not used at least one uppercase Latin letter"
+
+#: myprofile/checks.py:287
+msgid "Δεν έχετε χρησιμοποιήσει τουλάχιστον ένα λατινικό πεζό γράμμα"
+msgstr "You have not used at least one lowercase Latin letter"
+
+#: myprofile/checks.py:290
+msgid "Δεν έχετε χρησιμοποιήσει τουλάχιστον δύο ειδικούς χαρακτήρες"
+msgstr "You have not used at least two special characters"
+
+#: myprofile/forms.py:25
+msgid "Ε-mail"
+msgstr "E-mail"
+
+#: myprofile/forms.py:28
+msgid "Όνομα Πατρός"
+msgstr "Father’s Name"
+
+#: myprofile/forms.py:29 myprofile/forms.py:557 phdapplications/forms.py:70
+#: phdstuds/forms.py:94
+msgid "Ημερομηνία Γέννησης"
+msgstr "Date of Birth"
+
+#: myprofile/forms.py:30
+msgid "ΑΦΜ"
+msgstr "Tax Identification Number"
+
+#: myprofile/forms.py:31
+msgid "ΑΜΚΑ"
+msgstr "Social Security Number"
+
+#: myprofile/forms.py:32
+msgid "Φορεάς"
+msgstr "Organization"
+
+#: myprofile/forms.py:33 phdapplications/forms.py:94
+msgid "Σχολή"
+msgstr "School"
+
+#: myprofile/forms.py:34
+msgid "Τμήμα εντός του ιδρύματος"
+msgstr "Department within the institution"
+
+#: myprofile/forms.py:36 myprofile/forms.py:42
+msgid "Οδός"
+msgstr "Street"
+
+#: myprofile/forms.py:37 myprofile/forms.py:43 myprofile/forms.py:566
+#: myprofile/forms.py:575
+msgid "Ταχυδρομικός Κώδικας"
+msgstr "Postal Code"
+
+#: myprofile/forms.py:38 myprofile/forms.py:44 myprofile/forms.py:567
+#: myprofile/forms.py:576
+msgid "Πόλη"
+msgstr "City"
+
+#: myprofile/forms.py:39 myprofile/forms.py:45 myprofile/forms.py:568
+#: myprofile/forms.py:577
+msgid "Χώρα"
+msgstr "Country"
+
+#: myprofile/forms.py:40 myprofile/forms.py:570 phdapplications/forms.py:77
+#: phdstuds/forms.py:104
+msgid "Κινητό Τηλέφωνο"
+msgstr "Mobile Phone"
+
+#: myprofile/forms.py:41
+msgid "Τηλέφωνο Οικίας"
+msgstr "Home Phone"
+
+#: myprofile/forms.py:46 myprofile/forms.py:578 phdapplications/forms.py:84
+#: phdstuds/forms.py:112
+msgid "Τηλέφωνο Εργασίας"
+msgstr "Work Phone"
+
+#: myprofile/forms.py:47
+msgid "Αριθμός Θέσης"
+msgstr "Seat Number"
+
+#: myprofile/forms.py:48 myprofile/forms.py:66
+msgid "Γραφείο"
+msgstr "Office"
+
+#: myprofile/forms.py:50
+msgid "Αριθμός Κάρτας"
+msgstr "Card Number"
+
+#: myprofile/forms.py:52
+msgid "Αριθμός Μητρώου"
+msgstr "Registration Number"
+
+#: myprofile/forms.py:53
+msgid "Είναι εσωτερικός;"
+msgstr "Is internal?"
+
+#: myprofile/forms.py:54
+msgid "Επιπλέον Πληροφορίες"
+msgstr "Additional Information"
+
+#: myprofile/forms.py:55
+msgid "Ημέρες παρουσίας (εβδομαδίαιες)"
+msgstr "Days of presence (per week)"
+
+#: myprofile/forms.py:56
+msgid "Έχει σύμβαση;"
+msgstr "Has a contract?"
+
+#: myprofile/forms.py:57
+msgid "Έργο στο οποίο εργάζεται"
+msgstr "Project currently assigned"
+
+#: myprofile/forms.py:58
+msgid "Είναι υποψήφιος διδάκτορας;"
+msgstr "Is a PhD candidate?"
+
+#: myprofile/forms.py:59
+msgid "Είναι μεταδιδακτορικός;"
+msgstr "Is a postdoctoral researcher?"
+
+#: myprofile/forms.py:60
+msgid "Μπορεί να κάνει αίτηση για διδακτορικό;"
+msgstr "Can apply for a PhD?"
+
+#: myprofile/forms.py:61
+msgid "Μπορεί να είναι αξιολογητής σε αιτήσεις διδακτορικού;"
+msgstr "Can be an evaluator for PhD applications?"
+
+#: myprofile/forms.py:62
+msgid "Μπορεί να είναι επιβλέπων ή μέλος επιτροπής διπλωματικών;"
+msgstr "Can be a supervisor or a member of a thesis committee?"
+
+#: myprofile/forms.py:67
+#, fuzzy
+#| msgid "Γραφείο"
+msgid "Ώρες Γραφείου"
+msgstr "Office"
+
+#: myprofile/forms.py:68
+#, fuzzy
+#| msgid "Περίληψη (Αγγλικά)"
+msgid "Ώρες Γραφείου (Αγγλικά)"
+msgstr "Abstract (English)"
+
+#: myprofile/forms.py:69
+#, fuzzy
+#| msgid "Τίτλος (Αγγλικά)"
+msgid "Φορεάς (Αγγλικά)"
+msgstr "Title (English)"
+
+#: myprofile/forms.py:70
+#, fuzzy
+#| msgid "Τίτλος (Αγγλικά)"
+msgid "Σχολή (Αγγλικά)"
+msgstr "Title (English)"
+
+#: myprofile/forms.py:71 myprofile/forms.py:550 phdapplications/forms.py:95
+#: phdapplications/views.py:65 phdapplications/views.py:86
+#: phdapplications/views.py:100 phdapplications/views.py:268
+#: phdapplications/views.py:521 phdapplications/views.py:541
+#: phdapplications/views.py:633 phdapplications/views.py:806
+#: phdapplications/views.py:829 phdapplications/views.py:849
+#: phdapplications/views.py:869 phdapplications/views.py:975
+#: phdstuds/forms.py:88 timetabling/forms/rooms.py:9
+#: timetabling/forms/timetables.py:26
+#: timetabling/templates/timetabling/schedule_timetables.html:11
+#: timetabling/templates/timetabling/timetable_detail.html:31
+#: timetabling/views/rooms.py:27 timetabling/views/sessions.py:39
+#: timetabling/views/timetables.py:52
+msgid "Τμήμα"
+msgstr "Department"
+
+#: myprofile/forms.py:72
+#, fuzzy
+#| msgid "Τίτλος (Αγγλικά)"
+msgid "Τμήμα (Αγγλικά)"
+msgstr "Title (English)"
+
+#: myprofile/forms.py:73 myprofile/forms.py:562 phdapplications/forms.py:71
+#: phdstuds/forms.py:97
+msgid "Φύλο"
+msgstr "Gender"
+
+#: myprofile/forms.py:74
+#, fuzzy
+#| msgid "Συνθηματικό"
+msgid "Εναλλακτικό e-mail"
+msgstr "Password"
+
+#: myprofile/forms.py:81
+msgid "Διεύθυνση Εργασίας "
+msgstr "Work Address"
+
+#: myprofile/forms.py:82
+msgid "Θέση Εργασίας"
+msgstr "Job Position"
+
+#: myprofile/forms.py:213 myprofile/forms.py:214 myprofile/forms.py:215
+#: myprofile/forms.py:216 myprofile/forms.py:217 myprofile/forms.py:218
+#, fuzzy
+#| msgid "O σύνδεσμος δεν είναι σωστός!"
+msgid "Συμπληρώστε μόνο εάν δεν είναι εσωτερικός"
+msgstr "The link is invalid!"
+
+#: myprofile/forms.py:302
+msgid "Το email σας"
+msgstr "Your email"
+
+#: myprofile/forms.py:303
+msgid "To μικρό σας όνομα"
+msgstr "Your first name"
+
+#: myprofile/forms.py:304
+msgid "To επίθετο σας"
+msgstr "Your last name"
+
+#: myprofile/forms.py:305
+msgid "Κωδικός πρόσβασης"
+msgstr "Password"
+
+#: myprofile/forms.py:306
+msgid "Κωδικός πρόσβασης (επανάληψη)"
+msgstr "Password (confirmation)"
+
+#: myprofile/forms.py:317
+msgid "Παρακαλούμε τηρήστε τις οδηγίες στην οθόνη για τον κωδικό σας!"
+msgstr "Please follow the on-screen instructions for your password!"
+
+#: myprofile/forms.py:328
+msgid "Δεν μπορείτε να χρησιμοποιήσετε διεύθυνση ταχυδρομείου @"
+msgstr "You cannot use an email address with @"
+
+#: myprofile/forms.py:333 myprofile/forms.py:360
+msgid "Υπάρχει ήδη χρήστης με αυτό το e-mail"
+msgstr "A user with this email already exists"
+
+#: myprofile/forms.py:339 myprofile/forms.py:363
+msgid "Το e-mail σας:"
+msgstr "Your email:"
+
+#: myprofile/forms.py:340 myprofile/forms.py:364
+msgid "Το e-mail σας (ξανά):"
+msgstr "Your email (again):"
+
+#: myprofile/forms.py:346 myprofile/forms.py:370
+msgid "Εισάγετε μία έγκυρη διεύθυνση ηλεκτρονικού ταχυδρομείου"
+msgstr "Enter a valid email address"
+
+#: myprofile/forms.py:352 myprofile/forms.py:376
+msgid "Τα email πρέπει να ταυτίζονται!"
+msgstr "The email addresses must match!"
+
+#: myprofile/forms.py:355 myprofile/forms.py:379
+msgid "Αν έχετε ήδη email της μορφής @"
+msgstr "If you already have an email of the form @"
+
+#: myprofile/forms.py:355
+msgid " δεν χρειάζεται να εγγραφείτε."
+msgstr " you do not need to register."
+
+#: myprofile/forms.py:379
+msgid " δεν μπορείτε να επαναφέρετε τον κωδικό σας μέσω αυτού του συστήματος."
+msgstr " you cannot reset your password through this system."
+
+#: myprofile/forms.py:384
+msgid "Δεν υπάρχει χρήστης με αυτό το e-mail"
+msgstr "There is no user with this email"
+
+#: myprofile/forms.py:389
+msgid "Νέος κωδικός πρόσβασης"
+msgstr "New password"
+
+#: myprofile/forms.py:390
+msgid "Νέος κωδικός πρόσβασης (επανάληψη)"
+msgstr "New password (repeat)"
+
+#: myprofile/forms.py:401 myprofile/forms.py:429 phdstuds/forms.py:488
+#, fuzzy
+#| msgid "Στοιχεία Προφίλ"
+msgid "Φωτογραφία Προφίλ"
+msgstr "Profile Information"
+
+#: myprofile/forms.py:402 myprofile/forms.py:430 phdstuds/forms.py:489
+#, fuzzy
+#| msgid "Βιογραφικό Σημείωμα"
+msgid "Βιογραφικό σημείωμα (τύπου IEEE) στα Ελληνικά"
+msgstr "Curriculum Vitae"
+
+#: myprofile/forms.py:403 myprofile/forms.py:431 phdstuds/forms.py:490
+#, fuzzy
+#| msgid "Βιογραφικό Σημείωμα"
+msgid "Βιογραφικό σημείωμα (τύπου IEEE) στα Αγγλικά"
+msgstr "Curriculum Vitae"
+
+#: myprofile/forms.py:404 myprofile/forms.py:432 phdstuds/forms.py:491
+msgid "Αναγνωριστικό στο Scopus"
+msgstr ""
+
+#: myprofile/forms.py:405 myprofile/forms.py:433 phdstuds/forms.py:492
+#, fuzzy
+#| msgid "Στοιχεία δημοσιεύσης"
+msgid "Ενδειτικές δημοσιεύσεις"
+msgstr "Publication information"
+
+#: myprofile/forms.py:409
+#, fuzzy
+#| msgid ""
+#| "Παρακαλούμε συμπληρώστε τα στοιχεία που λείπουν παρακάτω για να συνεχίσετε."
+msgid "Παρακαλούμε χρησιμοποιείστε μία φωτογραφία με ικανοποιητική ευκρίνεια."
+msgstr "Please fill in the missing information below to continue."
+
+#: myprofile/forms.py:410
+msgid ""
+"Βιογραφικό σημείωμα με απλό κείμενο (plain-text) που χρησιμοποιούμε σε "
+"δημοσιεύσεις IEEE στα Ελληνικά."
+msgstr ""
+
+#: myprofile/forms.py:411
+msgid ""
+"Βιογραφικό σημείωμα με απλό κείμενο (plain-text) που χρησιμοποιούμε σε "
+"δημοσιεύσεις IEEE στα Αγγλικά."
+msgstr ""
+
+#: myprofile/forms.py:412
+msgid "Αν δεν τον γνωρίζετε μπορείτε να το αναζητήσετε στο Scopus"
+msgstr ""
+
+#: myprofile/forms.py:413
+msgid ""
+"Μία λίστα με ενδεικτές δημοσιεύσεις. Συμπεριλάβετε τίτλο, συγγραφείς, όνομα "
+"περιοδικού/συνέδρίου, έτος, κτλ."
+msgstr ""
+
+#: myprofile/forms.py:434
+msgid "Ιστοσελίδα"
+msgstr ""
+
+#: myprofile/forms.py:464 phdstuds/views.py:215
+msgid "Ενημέρωση Προσωπικών Στοιχείων"
+msgstr "Update Personal Information"
+
+#: myprofile/forms.py:465
+#, fuzzy
+#| msgid "Υποβολή"
+msgid "Yποβολή"
+msgstr "Submission"
+
+#: myprofile/forms.py:469
+#, fuzzy
+#| msgid "Προσωπικά Στοιχεία"
+msgid "Βασικά Στοιχεία"
+msgstr "Personal Information"
+
+#: myprofile/forms.py:487
+#, fuzzy
+#| msgid "Προσωπικά Στοιχεία"
+msgid "Ακαδημαϊκά Στοιχεία"
+msgstr "Personal Information"
+
+#: myprofile/forms.py:519
+#, fuzzy
+#| msgid "Στοιχεία Επαφής"
+msgid "Στοιχεία Εργασίας"
+msgstr "Contact Information"
+
+#: myprofile/forms.py:533
+#, fuzzy
+#| msgid "Επικουργικό Διδακτικό Έργο"
+msgid "Βιογραφικό και Ερευνητικό Έργο"
+msgstr "Teaching Assistance Tasks"
+
+#: myprofile/forms.py:547
+#, fuzzy
+#| msgid "Περίληψη (Αγγλικά)"
+msgid "Όνομα στα Αγγλικά"
+msgstr "Abstract (English)"
+
+#: myprofile/forms.py:548
+#, fuzzy
+#| msgid "Τίτλος (Αγγλικά)"
+msgid "Επώνυμο στα Αγγλικά"
+msgstr "Title (English)"
+
+#: myprofile/forms.py:553
+#, fuzzy
+#| msgid "Ηλεκτρονική Διεύθυνση"
+msgid "Ηλεκτρονικό Ταχυδρομείο"
+msgstr "Email Address"
+
+#: myprofile/forms.py:554
+#, fuzzy
+#| msgid "Δευτερεύουσα Ηλεκτρονική Διεύθυνση"
+msgid "Δευτερεύον Ηλεκτρονικό Ταχυδρομείο"
+msgstr "Secondary Email Address"
+
+#: myprofile/forms.py:556
+#, fuzzy
+#| msgid "Επώνυμο"
+msgid "Πατρώνυμο"
+msgstr "Last Name"
+
+#: myprofile/forms.py:559
+msgid "Α.Φ.Μ."
+msgstr ""
+
+#: myprofile/forms.py:560
+msgid "Α.Μ.Κ.Α."
+msgstr ""
+
+#: myprofile/forms.py:564 phdapplications/forms.py:72 phdstuds/forms.py:99
+msgid "Οδός Κατοικίας"
+msgstr "Home Street Address"
+
+#: myprofile/forms.py:565 myprofile/forms.py:574
+#, fuzzy
+#| msgid "Βαθμός"
+msgid "Αριθμός"
+msgstr "Grade"
+
+#: myprofile/forms.py:571 phdstuds/forms.py:105
+msgid "Τηλέφωνο Κατοικίας"
+msgstr "Home Phone"
+
+#: myprofile/forms.py:573 phdapplications/forms.py:79 phdstuds/forms.py:107
+msgid "Οδός Εργασίας"
+msgstr "Work Street Address"
+
+#: myprofile/forms.py:580 phdapplications/forms.py:85 phdstuds/forms.py:114
+msgid "Φωτογραφία"
+msgstr "Photo"
+
+#: myprofile/forms.py:582
+msgid "Scopus ID"
+msgstr ""
+
+#: myprofile/forms.py:584
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Ελληνικά)"
+msgid "Σύντομο Βιογραφικό (Ελληνικά)"
+msgstr "Dissertation Title (Greek)"
+
+#: myprofile/forms.py:585
+#, fuzzy
+#| msgid "Τίτλος Διατριβής (Αγγλικά)"
+msgid "Σύντομο Βιογραφικό (Αγγλικά)"
+msgstr "Dissertation Title (English)"
+
+#: myprofile/forms.py:587
+#: phdapplications/templates/phdapplications/application_summary.html:151
+msgid "Δημοσιεύσεις"
+msgstr "Publications"
+
+#: myprofile/models.py:59 phdapplications/models.py:103
+#: phdapplications/models.py:151
+msgid "Άρρεν"
+msgstr "Male"
+
+#: myprofile/models.py:60 phdapplications/models.py:104
+#: phdapplications/models.py:152
+msgid "Θηλυ"
+msgstr "Female"
+
+#: myprofile/models.py:61 phdapplications/models.py:105
+#: phdapplications/models.py:153 phdapplications/models.py:282
+#: phdstuds/models.py:135
+msgid "Άλλο"
+msgstr "Other"
+
+#: myprofile/models.py:349
+msgid ""
+"Κάθε πόσα έτη αλλάζει το ΜΚ (συνήθως 2 - ορισμένες κατηγορίες προσωπικού "
+"έχουν 3). Δεν αφορά τη μετάβαση ΜΚ0->ΜΚ1, που είναι πάντα 1 έτος."
+msgstr ""
+
+#: myprofile/templates/myprofile/changepassword.html:6
+msgid "Αλλαγή Κωδικού"
+msgstr "Change Password"
+
+#: myprofile/templates/myprofile/changepassword.html:16
+#: myprofile/templates/myprofile/forgotpassword.html:6
+#: myprofile/templates/myprofile/forgotpassword.html:11
+#: myprofile/templates/myprofile/resetpassword.html:6
+#: myprofile/templates/myprofile/resetpassword.html:11
+msgid "Επαναφορά Κωδικού"
+msgstr "Password Reset"
+
+#: myprofile/templates/myprofile/forgotpassword.html:7
+#: myprofile/templates/myprofile/resetpassword.html:7
+msgid "Παρακαλούμε πληκτορολογήστε το email με το οποίο συνδέεστε στο σύστημα"
+msgstr "Please enter the email address you use to log in to the system"
+
+#: myprofile/templates/myprofile/landing.html:4
+msgid "Κεντρική Σελίδα"
+msgstr "Home Page"
+
+#: myprofile/templates/myprofile/landing.html:5
+msgid "Καλώς ορίσατε στην εφαρμογή μας."
+msgstr "Welcome to our application."
+
+#: myprofile/templates/myprofile/landing.html:6
+msgid "Μπορείτε να έχετε πρόσβαση στις εξής εφαρμογές"
+msgstr "You can access the following applications"
+
+#: myprofile/templates/myprofile/page.html:50
+msgid "Κεντρική"
+msgstr "Home"
+
+#: myprofile/templates/myprofile/page.html:51
+msgid "Έξοδος"
+msgstr "Logout"
+
+#: myprofile/templates/myprofile/page.html:90
+#: myprofile/templates/myprofile/page.html:97 myprofile/views.py:465
+#: myprofile/views.py:480 myprofile/views.py:541
+msgid "Επιστροφή"
+msgstr "Back"
+
+#: myprofile/templates/myprofile/password_reset_choice.html:6
+msgid "Επαναφορά κωδικού"
+msgstr "Password Reset"
+
+#: myprofile/templates/myprofile/password_reset_choice.html:7
+msgid "Επιλέξτε ένα από τα παρακάτω"
+msgstr "Select one of the following"
+
+#: myprofile/templates/myprofile/password_reset_choice.html:13
+msgid "Εσωτερικός Χρήστης"
+msgstr "Institutional User"
+
+#: myprofile/templates/myprofile/password_reset_choice.html:14
+#: myprofile/templates/myprofile/password_reset_choice.html:19
+msgid "Είστε εσωτερικός χρήστης"
+msgstr "You are an institutional user"
+
+#: myprofile/templates/myprofile/password_reset_choice.html:14
+msgid "δηλαδή συνδέεστε με ιδρυματικό email"
+msgstr "i.e. you connect to the system with an institutional email"
+
+#: myprofile/templates/myprofile/password_reset_choice.html:15
+#: myprofile/templates/myprofile/password_reset_choice.html:20
+msgid "Μεταβείτε"
+msgstr "Go to"
+
+#: myprofile/templates/myprofile/password_reset_choice.html:15
+#: myprofile/templates/myprofile/password_reset_choice.html:20
+#: myprofile/views.py:100 myprofile/views.py:413
+msgid "εδώ"
+msgstr "here"
+
+#: myprofile/templates/myprofile/password_reset_choice.html:15
+#: myprofile/templates/myprofile/password_reset_choice.html:20
+msgid "για να επαναφέρετε τον κωδικό σας"
+msgstr "to reset your password"
+
+#: myprofile/templates/myprofile/password_reset_choice.html:18
+msgid "Εξωτερικός Χρήστης"
+msgstr "External User"
+
+#: myprofile/templates/myprofile/password_reset_choice.html:19
+msgid "δηλαδή συνδέεστε με κάποιο εξωτερικό email"
+msgstr "i.e. you connect to the system using some external email"
+
+#: myprofile/templates/myprofile/profile.html:20
+#: phdstuds/templates/phdstuds/show_object.html:114
+msgid "Είστε σίγουροι;"
+msgstr "Are you sure?"
+
+#: myprofile/templates/myprofile/register.html:6
+msgid "Παρακαλούμε καταχωρείστε το e-mail σας"
+msgstr "Please enter your email address"
+
+#: myprofile/templates/myprofile/register.html:7
+msgid ""
+"Θα σας στείλουμε e-mail επιβεβαίωσης για να επαληθεύσετε την ηλεκτρονική σας"
+" διεύθυνση"
+msgstr "We will send you a confirmation email to verify your email address"
+
+#: myprofile/templates/myprofile/register.html:12
+#: myprofile/templates/myprofile/signup.html:16
+msgid "Εγγραφή!"
+msgstr "Register!"
+
+#: myprofile/templates/myprofile/signup.html:7
+msgid "Παρακαλούμε καταχωρείστε τα στοιχεία σας"
+msgstr "Please enter your details"
+
+#: myprofile/templates/registration/login.html:8
+msgid "Δεν δώσατε σωστό συνδυασμό email και συνθηματικού"
+msgstr "You did not provide a valid email and password combination"
+
+#: myprofile/templates/registration/login.html:15
+msgid "Είστε ήδη συνδεδεμένος."
+msgstr "You are already logged in."
+
+#: myprofile/templates/registration/login.html:20
+msgid "Παρακαλούμε συνδεθείτε με τον λογαριασμό σας."
+msgstr "Please log in with your account."
+
+#: myprofile/templates/registration/login.html:53
+msgid "Συνθηματικό"
+msgstr "Password"
+
+#: myprofile/templates/registration/login.html:60
+msgid "Εισοδος"
+msgstr "Login"
+
+#: myprofile/templates/registration/login.html:65
+msgid "Εγγραφή"
+msgstr "Register"
+
+#: myprofile/templates/registration/login.html:70
+msgid "Ξέχασα τον κωδικό μου"
+msgstr "I forgot my password"
+
+#: myprofile/utils.py:27
+#, python-format
+msgid ""
+"Για το κωδικό σας πρέπει να χρησιμοποιήσετε κωδικό που να περιέχει "
+"τουλάχιστον %(num)d χαρακτήρες με:"
+msgstr "Choose a password with at least %(num)d characters with:"
+
+#: myprofile/utils.py:30
+#, python-format
+msgid "%(num)d τουλάχιστον λατινικούς κεφαλαίους χαρακτήρες"
+msgstr "%(num)d at least latin capital letter(s)"
+
+#: myprofile/utils.py:31
+#, python-format
+msgid "%(num)d τουλάχιστον λατινικούς μικρούς χαρακτήρες"
+msgstr "%(num)d at least latin small letter(s)"
+
+#: myprofile/utils.py:32
+#, python-format
+msgid "%(num)d τουλάχιστον ψηφία (0 εώς 9)"
+msgstr "%(num)d at least digit(s) from 0 to 9"
+
+#: myprofile/utils.py:33
+#, python-format
+msgid "%(chars)d τουλάχιστον ειδικούς χαρακτήρες από %(special)s"
+msgstr "%(chars)d special characters, chosen from %(special)s "
+
+#: myprofile/utils.py:37
+msgid ""
+"Μην χρησιμοποιείτε άλλους χαρακτήρες εκτός ψηφίων, των ειδικών χαρακτήρων "
+"και λατινικών χαρακτήρων"
+msgstr ""
+"Use only digits from 0 to 9, Latin letters, or the special characters listed"
+" above."
+
+#: myprofile/views.py:38
+msgid "Δεν είστε δηλωμένος στο σύστημα ως μέλος του ιδρύματος."
+msgstr "You are not registered in the system as a member of the institution."
+
+#: myprofile/views.py:98
+msgid ""
+"Αποσυνδεθήκατε από το σύστημα. Ευχαριστούμε που χρησιμοποιήσατε την υπηρεσία"
+" μας. "
+msgstr "You have been logged out. Thank you for using our service."
+
+#: myprofile/views.py:99 myprofile/views.py:412
+msgid "Συνδεθείτε ξανά"
+msgstr "Log in again"
+
+#: myprofile/views.py:376
+msgid ""
+"H πρόκληση να εγγραφείτε έχει λήξει. Θα πρέπει να επαναλάβετε την "
+"διαδικασία."
+msgstr ""
+"The invitation to register has expired. You will need to repeat the process."
+
+#: myprofile/views.py:380 myprofile/views.py:528
+msgid "O σύνδεσμος δεν είναι σωστός!"
+msgstr "The link is invalid!"
+
+#: myprofile/views.py:386
+msgid "Έχετε ήδη εγγραφεί στο σύστημα!"
+msgstr "You are already registered in the system!"
+
+#: myprofile/views.py:411
+msgid "Εγγραφήκατε επιτυχώς στο σύστημα!"
+msgstr "You have successfully registered in the system!"
+
+#: myprofile/views.py:445
+msgid ""
+"Έχει αποσταλλεί e-mail στην διεύθυνση που δηλώσατε για να ενεργοποιήσετε το "
+"λογαριασμό σας"
+msgstr ""
+"An email has been sent to the address you provided to activate your account"
+
+#: myprofile/views.py:464
+msgid ""
+"Είστε ιδρυματικός χρήστης. Θα πρέπει να αλλάξετε τον κωδικό χρησιμοποιώντας "
+"τα κεντρικά συστήματα του ιδρύματος"
+msgstr ""
+"You are an institutional user. You must change your password using the "
+"institution’s central systems."
+
+#: myprofile/views.py:479 myprofile/views.py:540
+msgid "Ο κωδικός σας έχει αλλάξει."
+msgstr "Your password has been changed."
+
+#: myprofile/views.py:505
+msgid ""
+"Παρακαλούμε ελέγξτε την διεύθυνση ηλεκτρονικού ταχυδρομείου που καταχωρήσατε"
+" για την συνέχεια."
+msgstr "Please check the email address you provided to proceed."
+
+#: myprofile/views.py:525
+msgid "Ο σύνδεσμος αυτός έχει λήξει."
+msgstr "This link has expired."
+
+#: phdapplications/forms.py:39
+msgid "Περιγραφή"
+msgstr "Description"
+
+#: phdapplications/forms.py:40 phdapplications/forms.py:48
+#: phdapplications/forms.py:141 phdstuds/forms.py:63
+msgid "Ημερομηνία Έναρξης"
+msgstr "Start Date"
+
+#: phdapplications/forms.py:41 phdapplications/forms.py:47
+#: phdapplications/forms.py:142 phdapplications/views.py:827
+#: phdstuds/forms.py:64
+msgid "Ημερομηνία Λήξης"
+msgstr "End Date"
+
+#: phdapplications/forms.py:42
+#: phdapplications/templates/phdapplications/apply.html:11
+#: phdapplications/templates/phdapplications/partials/app_info.html:7
+#: phdapplications/templates/phdapplications/partials/call_info.html:5
+#: phdapplications/templates/phdapplications/reference_letter.html:14
+#: phdapplications/views.py:66 phdapplications/views.py:522
+#: phdapplications/views.py:542 phdapplications/views.py:807
+#: phdapplications/views.py:830 phdapplications/views.py:850
+#: phdapplications/views.py:870 phdstuds/forms.py:83
+msgid "Επιβλέπων"
+msgstr "Supervisor"
+
+#: phdapplications/forms.py:43
+msgid "Αξιολογητές"
+msgstr "Evaluators"
+
+#: phdapplications/forms.py:44
+msgid "Έγγραφο Πρόσκλησης"
+msgstr "Call Document"
+
+#: phdapplications/forms.py:45
+msgid "Δημοσιευμένη"
+msgstr "Published"
+
+#: phdapplications/forms.py:54
+#: phdapplications/templates/phdapplications/application_summary.html:68
+msgid "Βιογραφικό Σημείωμα"
+msgstr "Curriculum Vitae"
+
+#: phdapplications/forms.py:55 phdstuds/views.py:133
+msgid "Υποψήφιος"
+msgstr "Applicant"
+
+#: phdapplications/forms.py:56
+#: phdapplications/templates/phdapplications/partials/app_info.html:6
+#: phdapplications/templates/phdapplications/partials/call_info.html:4
+#: phdapplications/views.py:85 phdapplications/views.py:99
+msgid "Πρόσκληση"
+msgstr "Call"
+
+#: phdapplications/forms.py:57
+msgid "Αντίγραφο Ταυτότητας ή Διαβατηρίου"
+msgstr "Copy of ID Card or Passport"
+
+#: phdapplications/forms.py:58
+#: phdapplications/templates/phdapplications/apply.html:19
+#: phdapplications/templates/phdapplications/partials/app_main_info.html:5
+msgid "Πλάνο Διδακτορικής Διατριβής"
+msgstr "Doctoral Dissertation Plan"
+
+#: phdapplications/forms.py:62
+#: phdapplications/templates/phdapplications/partials/candidate_app_menu.html:22
+#: phdapplications/templates/phdapplications/partials/reviewer_app_menu.html:23
+#: phdapplications/templates/phdapplications/partials/sec_app_menu.html:22
+#: phdapplications/views.py:710 phdapplications/views.py:1106
+msgid "Συστατικές Επιστολές"
+msgstr "Letters of Recommendation"
+
+#: phdapplications/forms.py:63
+#: phdapplications/templates/phdapplications/partials/app_main_info.html:7
+msgid "Υπεύθυνη Δήλωση"
+msgstr "Statutory Declaration"
+
+#: phdapplications/forms.py:64
+msgid "Επιπλέον Τεκμηρίωση"
+msgstr "Additional Documentation"
+
+#: phdapplications/forms.py:65
+msgid "Αριθμός Αναφοράς Συστήματος"
+msgstr "System Reference Number"
+
+#: phdapplications/forms.py:66
+msgid "Αριθμός Ιδρυματικού Πρωτοκόλλου"
+msgstr "Institutional Protocol Number"
+
+#: phdapplications/forms.py:69 phdstuds/forms.py:93
+msgid "Όνομα Πατέρα"
+msgstr "Father's Name"
+
+#: phdapplications/forms.py:73 phdstuds/forms.py:100
+msgid "Αριθμός Κατοικίας"
+msgstr "Home Address Number"
+
+#: phdapplications/forms.py:74 phdstuds/forms.py:101
+msgid "Ταχυδρομικός Κώδικας Κατοικίας"
+msgstr "Home Postal Code"
+
+#: phdapplications/forms.py:75 phdstuds/forms.py:102
+msgid "Πόλη Κατοικίας"
+msgstr "Home City"
+
+#: phdapplications/forms.py:76 phdstuds/forms.py:103
+msgid "Χώρα Κατοικίας"
+msgstr "Home Country"
+
+#: phdapplications/forms.py:78
+msgid "Σταθερό Τηλέφωνο"
+msgstr "Landline Phone"
+
+#: phdapplications/forms.py:80 phdstuds/forms.py:108
+msgid "Αριθμός Εργασίας"
+msgstr "Work Address Number"
+
+#: phdapplications/forms.py:81
+msgid "Τ.Κ. Εργασίας"
+msgstr "Work Postal Code"
+
+#: phdapplications/forms.py:82 phdstuds/forms.py:110
+msgid "Πόλη Εργασίας"
+msgstr "Work City"
+
+#: phdapplications/forms.py:83 phdstuds/forms.py:111
+msgid "Χώρα Εργασίας"
+msgstr "Work Country"
+
+#: phdapplications/forms.py:86 phdstuds/forms.py:115
+msgid "Τελευταία Ενημέρωση"
+msgstr "Last Updated"
+
+#: phdapplications/forms.py:87
+msgid "Αποδεικτικό Γνώσης Αγγλικής Γλώσσας"
+msgstr "Proof of English Language Knowledge"
+
+#: phdapplications/forms.py:92
+msgid "Τύπος Πτυχίου"
+msgstr "Degree Type"
+
+#: phdapplications/forms.py:93
+msgid "Πανεπιστήμιο"
+msgstr "University"
+
+#: phdapplications/forms.py:96
+msgid "Βαθμός"
+msgstr "Grade"
+
+#: phdapplications/forms.py:97
+msgid "Αντίγραφο Πτυχίου"
+msgstr "Copy of Degree"
+
+#: phdapplications/forms.py:99
+msgid "Αναλυτική Βαθμολογία"
+msgstr "Transcript"
+
+#: phdapplications/forms.py:104
+msgid "Αίτηση Διδακτορικού"
+msgstr "PhD Application"
+
+#: phdapplications/forms.py:106
+msgid "Τηλέφωνο"
+msgstr "Phone"
+
+#: phdapplications/forms.py:107
+#: phdapplications/templates/phdapplications/reference_letter.html:20
+#: phdapplications/views.py:771 phdapplications/views.py:1070 rfs/models.py:13
+msgid "Συστατική Επιστολή"
+msgstr "Reference Letter"
+
+#: phdapplications/forms.py:111
+msgid "Ίδρυμα/Φορέας"
+msgstr "Institution/Body"
+
+#: phdapplications/forms.py:113
+msgid "Στοιχεία Επαφής"
+msgstr "Contact Information"
+
+#: phdapplications/forms.py:123 phdstuds/forms.py:40
+msgid "Τίτλος Περιοδικού"
+msgstr "Journal Title"
+
+#: phdapplications/forms.py:124 phdstuds/forms.py:41
+msgid "Συγγραφείς"
+msgstr "Authors"
+
+#: phdapplications/forms.py:125 phdstuds/forms.py:42
+msgid "Εκδότης"
+msgstr "Publisher"
+
+#: phdapplications/forms.py:126 phdstuds/forms.py:43
+msgid "Τόμος"
+msgstr "Volume"
+
+#: phdapplications/forms.py:127 phdstuds/forms.py:44
+msgid "Σελίδες"
+msgstr "Pages"
+
+#: phdapplications/forms.py:128 phdstuds/forms.py:46
+msgid "Σύνδεσμος"
+msgstr "Link"
+
+#: phdapplications/forms.py:129 phdstuds/forms.py:47
+msgid "DOI"
+msgstr "DOI"
+
+#: phdapplications/forms.py:130 phdstuds/forms.py:48
+msgid "Αρχείο PDF"
+msgstr "PDF File"
+
+#: phdapplications/forms.py:135 phdstuds/forms.py:53
+msgid "Τίτλος Συνεδρίου"
+msgstr "Conference Title"
+
+#: phdapplications/forms.py:140
+msgid "Εταιρεία / Φορέας"
+msgstr "Company / Organization"
+
+#: phdapplications/forms.py:143
+msgid "Καθήκοντα"
+msgstr "Duties"
+
+#: phdapplications/forms.py:144
+msgid "Σύμβαση (ή άλλο αποδεικτικό)"
+msgstr "Contract (or other proof)"
+
+#: phdapplications/forms.py:148
+msgid ""
+"Αρχείο PDF που περιγράφει το πλάνο της διδακτορικής διατριβής, όπως "
+"απαιτείται από την πρόσκληση."
+msgstr ""
+"PDF file describing the doctoral thesis plan, as required by the call."
+
+#: phdapplications/forms.py:149
+msgid ""
+"Αποδεικτικό γνώσης Αγγλικής γλώσσας σε μορφή PDF (π.χ. πιστοποιητικό "
+"επιπέδου αγγλικών τύπου C2 Proficiency, TOEFL, IELTS κτλ.)"
+msgstr ""
+"Document of Proof of English Language Competency (e.g. C2 Proficiency, "
+"TOEFL, IELTS) in PDF format."
+
+#: phdapplications/forms.py:150
+msgid "Αντίγραφο Ταυτότητας ή Διαβατήριου σε μορφή PDF."
+msgstr "Copy of ID Card or Passport in PDF format."
+
+#: phdapplications/forms.py:151
+msgid ""
+"Βιογραφικό σημείωμα σε μορφή PDF. Δεν υπάρχει κάποιο προτεινόμενο format."
+msgstr "Curriculum vitae in PDF format. There is no suggested format."
+
+#: phdapplications/forms.py:152
+msgid ""
+"Σημειώσεις που θα θέλατε να ληφθούν υπόψη από την επιτροπή αξιολόγησης. "
+"(Προαιρετικό)"
+msgstr "Notes you would like the evaluation committee to consider. (Optional)"
+
+#: phdapplications/forms.py:153
+msgid ""
+"Κάποιο επιπλέον αρχείο PDF με τεκμηρίωση που θα θέλατε να ληφθούν υπόψη από "
+"την επιτροπή αξιολόγησης. (Προαιρετικό)"
+msgstr ""
+"An additional PDF file with documentation you would like the evaluation "
+"committee to consider. (Optional)"
+
+#: phdapplications/forms.py:154
+msgid ""
+"Υπεύθυνη δήλωση σε μορφή PDF που να δηλώνει ότι δεν είστε εγγεγραμμένος σε "
+"κάποιο άλλο διδακτορικό πρόγραμμα."
+msgstr ""
+"Statutory declaration in PDF format stating that you are not enrolled in "
+"another doctoral program."
+
+#: phdapplications/forms.py:189 phdapplications/forms.py:193
+msgid ""
+"H ημερομηνία έναρξης δεν μπορεί να είναι προγενέστερη της ημερομηνίας λήξης"
+msgstr "The start date cannot be earlier than the end date"
+
+#: phdapplications/forms.py:197 phdapplications/forms.py:201
+msgid "H ημερομηνία δεν μπορεί να είναι στο μέλλον."
+msgstr "The date cannot be in the future."
+
+#: phdapplications/forms.py:205
+msgid "Δεν μπορείτε να καταχωρήσετε χρονιά που ανήκει στο μέλλον."
+msgstr "You cannot enter a year that is in the future."
+
+#: phdapplications/forms.py:215
+msgid "Δεν επιτρέπεται να ανεβάσετε αρχείο που δεν είναι της μορφής PDF."
+msgstr "You are not allowed to upload a file that is not in PDF format."
+
+#: phdapplications/forms.py:222
+msgid "Δεν φαίνεται να ανεβάσατε κατάλληλο PDF αρχείο."
+msgstr "You don't seem to have uploaded a proper PDF file."
+
+#: phdapplications/forms.py:403
+msgid ""
+"Κάντε click στο πεδίο και επιλέξτε. Αν απασχολείστε ακόμα εκεί καταχωρείστε "
+"την σημερινή ημερομηνία."
+msgstr ""
+"Click on the field and select. If you are still employed there, enter "
+"today's date."
+
+#: phdapplications/forms.py:466
+#: phdapplications/templates/phdapplications/reference_letter.html:10
+msgid "Υποβολή Συστατικής Επιστολής"
+msgstr "Submit Reference Letter"
+
+#: phdapplications/models.py:16
+msgid "Χρησιμοποιείστε την μορφή DD/MM/YYYY, π.χ. 28/2/2020"
+msgstr "Use the format DD/MM/YYYY, e.g., 28/2/2020"
+
+#: phdapplications/models.py:17
+msgid ""
+"Χρησιμοποιείστε την μορφή DD/MM/YYYY, π.χ. 28/2/2020. Αν ακόμα απασχολήστε "
+"συμπληρώστε την τωρινή ημερομηνία."
+msgstr ""
+"Use the format DD/MM/YYYY, e.g., 28/2/2020. If you are still employed, fill "
+"in the current date."
+
+#: phdapplications/models.py:39
+msgid "Περιγραφή της πρόσκλησης"
+msgstr "Call description"
+
+#: phdapplications/models.py:48
+msgid "Επίσημο έγγραφο πρόσκλησης"
+msgstr "Official call document"
+
+#: phdapplications/models.py:163
+msgid "Επιτυχής"
+msgstr "Successful"
+
+#: phdapplications/models.py:164
+msgid "Μη επιτυχής"
+msgstr "Unsuccessful"
+
+#: phdapplications/models.py:165
+msgid "Οριστικοποιημένη"
+msgstr "Finalized"
+
+#: phdapplications/models.py:166
+msgid "Έχει Υποβληθεί"
+msgstr "Submitted"
+
+#: phdapplications/models.py:167
+msgid "Προσωρινή"
+msgstr "Draft"
+
+#: phdapplications/models.py:279
+msgid "Προπτυχιακό"
+msgstr "Undergraduate"
+
+#: phdapplications/models.py:280
+msgid "Μεταπτυχιακό"
+msgstr "Postgraduate"
+
+#: phdapplications/models.py:281
+msgid "Διδακτορικό"
+msgstr "Doctoral"
+
+#: phdapplications/models.py:342
+#: timetabling/templates/timetabling/timetable_detail.html:216
+msgid "Υποβλήθηκε"
+msgstr "Submitted"
+
+#: phdapplications/models.py:343
+msgid "Αναμένεται"
+msgstr "Pending"
+
+#: phdapplications/models.py:344
+msgid "Θα Ειδοποιηθεί Μετά την Υποβολή"
+msgstr "Will be notified after submission"
+
+#: phdapplications/templates/phdapplications/applicant_edit.html:13
+msgid "Αλλαγή Κωδικού Πρόσβασης"
+msgstr "Change Password"
+
+#: phdapplications/templates/phdapplications/application_summary.html:12
+#: phdapplications/templates/phdapplications/candidate_app.html:5
+#: phdapplications/templates/phdapplications/reviewer_app.html:5
+#: phdapplications/templates/phdapplications/sec_app.html:5
+msgid "Επισκόπηση Αίτησης"
+msgstr "Application Overview"
+
+#: phdapplications/templates/phdapplications/application_summary.html:16
+#: phdapplications/templates/phdapplications/partials/candidate_app_menu.html:61
+msgid "Διαγραφή Αίτησης!"
+msgstr "Delete Application!"
+
+#: phdapplications/templates/phdapplications/application_summary.html:32
+msgid "Στοιχεία της Πρόσκλησης"
+msgstr "Call Details"
+
+#: phdapplications/templates/phdapplications/application_summary.html:36
+msgid "Επεξεργασία Πρόσκλησης"
+msgstr "Edit Call"
+
+#: phdapplications/templates/phdapplications/application_summary.html:44
+msgid "Επισυναπτόμενο αρχείο πρόσκλησης"
+msgstr "Attached call file"
+
+#: phdapplications/templates/phdapplications/application_summary.html:47
+msgid "H πρόσκληση δεν έχει επισυναπτόμενο αρχείο!"
+msgstr "The call does not have an attached file!"
+
+#: phdapplications/templates/phdapplications/application_summary.html:55
+#: phdapplications/templates/phdapplications/reference_letter.html:16
+msgid "Στοιχεία Υποψηφίου"
+msgstr "Applicant Details"
+
+#: phdapplications/templates/phdapplications/application_summary.html:59
+msgid "Επεξεργασία Υποψηφίου"
+msgstr "Edit Applicant"
+
+#: phdapplications/templates/phdapplications/application_summary.html:71
+msgid "Δεν έχει ανέβει βιογραφικό σημείωμα"
+msgstr "No curriculum vitae has been uploaded"
+
+#: phdapplications/templates/phdapplications/application_summary.html:81
+msgid "Στοιχεία Αίτησης"
+msgstr "Application Details"
+
+#: phdapplications/templates/phdapplications/application_summary.html:85
+msgid "Επεξεργασία Αίτησης"
+msgstr "Edit Application"
+
+#: phdapplications/templates/phdapplications/application_summary.html:97
+msgid "Τίτλοι Σπουδών"
+msgstr "Academic Degrees"
+
+#: phdapplications/templates/phdapplications/application_summary.html:117
+msgid "Δεν έχουν καταχωρηθεί τίτλοι σπουδών"
+msgstr "No academic degrees have been registered"
+
+#: phdapplications/templates/phdapplications/application_summary.html:125
+#: phdapplications/views.py:279 phdapplications/views.py:645
+#: phdapplications/views.py:986
+msgid "Εργασιακή Εμπειρία"
+msgstr "Work Experience"
+
+#: phdapplications/templates/phdapplications/application_summary.html:145
+msgid "Δεν έχει καταχωρηθεί κάποια εργασιακή εμπειρία"
+msgstr "No work experience has been registered"
+
+#: phdapplications/templates/phdapplications/application_summary.html:152
+msgid "Περιοδικά"
+msgstr "Journals"
+
+#: phdapplications/templates/phdapplications/application_summary.html:171
+msgid "Δεν έχει καταχωρηθεί κάποια δημοσίευση σε περιοδικό"
+msgstr "No journal publication has been registered"
+
+#: phdapplications/templates/phdapplications/application_summary.html:173
+msgid "Συνέδρια"
+msgstr "Conferences"
+
+#: phdapplications/templates/phdapplications/application_summary.html:192
+msgid "Δεν έχει καταχωρήθει κάποια δημοσίευση σε συνέδριο"
+msgstr "No conference publication has been registered"
+
+#: phdapplications/templates/phdapplications/application_summary.html:198
+msgid "Συστατικές Επιστολές που έχουν υποβληθεί"
+msgstr "Submitted Letters of Recommendation"
+
+#: phdapplications/templates/phdapplications/application_summary.html:203
+msgid "Νέο σημείο επαφής"
+msgstr "New contact point"
+
+#: phdapplications/templates/phdapplications/application_summary.html:229
+msgid "Δεν έχει υποβληθεί κάποια συστατική επιστολή"
+msgstr "No letter of recommendation has been submitted"
+
+#: phdapplications/templates/phdapplications/application_summary.html:244
+msgid "Συστατικές Επιστολές που δεν έχουν ακόμα αποστάλλει"
+msgstr "Letters of recommendation not yet sent"
+
+#: phdapplications/templates/phdapplications/application_summary.html:261
+msgid ""
+"Δεν έχει υπάρχει κάποια επαφή που να μην έχει αποστείλει συστατική επιστολή"
+msgstr "There is no contact that has not sent a letter of recommendation"
+
+#: phdapplications/templates/phdapplications/apply.html:6
+msgid "Υποβολή αίτησης"
+msgstr "Submit application"
+
+#: phdapplications/templates/phdapplications/apply.html:9
+msgid "Στοιχεία Πρόσκλησης"
+msgstr "Call Details"
+
+#: phdapplications/templates/phdapplications/apply.html:10
+msgid "Τίτλος Πρόσκλησης"
+msgstr "Call Title"
+
+#: phdapplications/templates/phdapplications/apply.html:14
+msgid "Οδηγίες"
+msgstr "Instructions"
+
+#: phdapplications/templates/phdapplications/apply.html:16
+msgid "Μπορείτε να υποβάλλετε την αίτηση σας εδώ."
+msgstr "You can submit your application here."
+
+#: phdapplications/templates/phdapplications/apply.html:19
+msgid "Θα πρέπει να ανεβάσετε το έγγραφο"
+msgstr "You must upload the document"
+
+#: phdapplications/templates/phdapplications/apply.html:20
+msgid ""
+"Μπορείτε επίσης να συμπληρώσετε κάποιες παρατηρήσεις/σημειώσεις για την "
+"αίτηση σας, αν το επιθυμείτε στο αντίστοιχο πεδίο παρακάτω."
+msgstr ""
+"You can also fill in some observations/notes for your application in the "
+"corresponding field below, if you wish."
+
+#: phdapplications/templates/phdapplications/apply.html:25
+msgid "Προσοχή"
+msgstr "Attention"
+
+#: phdapplications/templates/phdapplications/candidate_app.html:8
+msgid "Εδώ μπορείτε να υποβάλλετε αίτηση για εκπόνηση διδακτορικής διατριβής."
+msgstr "Here you can submit an application for a doctoral thesis."
+
+#: phdapplications/templates/phdapplications/candidate_app.html:10
+msgid ""
+"To κύριο σώμα της αίτησης σας, περιλαμβάνει στοιχεία σχετικά με το πλάνο "
+"διδακτορικής διατριβής και άλλες απαιτούμενες από την πρόσκληση πληροφορίες."
+msgstr ""
+"The main body of your application includes details regarding the doctoral "
+"thesis plan and other information required by the call."
+
+#: phdapplications/templates/phdapplications/candidate_app.html:11
+msgid ""
+"Τα προσωπικά στοιχεία της αίτησης σας, περιλαμβάνουν στοιχεία που αφορούν "
+"την ταυτοποίηση σας."
+msgstr ""
+"The personal details of your application include information regarding your "
+"identification."
+
+#: phdapplications/templates/phdapplications/candidate_app.html:12
+msgid ""
+"Στα επισυναπτόμενα μπορείτε να καταχωρήσετε τα πτυχία σας, την εργασιακή σας"
+" εμπειρία και τις δημοσιεύσεις σας."
+msgstr ""
+"In the attachments, you can register your degrees, work experience, and "
+"publications."
+
+#: phdapplications/templates/phdapplications/candidate_app.html:13
+msgid ""
+"Στις συστατικές επιστολές θα καταχωρήσετε σημεία επαφής που θα προσκληθούν "
+"από το σύστημα να παρέχουν συστατική επιστολή"
+msgstr ""
+"In the letters of recommendation, you will register contact points that will"
+" be invited by the system to provide a reference letter."
+
+#: phdapplications/templates/phdapplications/candidate_app.html:14
+msgid ""
+"Όταν ολοκληρώσετε την καταχώρηση των στοιχείων σας πατήστε \"Υποβολή\" για "
+"να υποβάλλεται την αίτηση στο σύστημα. Μέχρι την ημερομηνία λήξης της "
+"πρόσκλησης μπορείτε να κάνετε αλλαγές στην αίτηση σας."
+msgstr ""
+"When you have finished entering your details, press \"Submit\" to submit the"
+" application to the system. You can make changes to your application until "
+"the call deadline."
+
+#: phdapplications/templates/phdapplications/candidate_app_extra.html:5
+#: phdapplications/templates/phdapplications/partials/candidate_app_menu.html:16
+#: phdapplications/templates/phdapplications/partials/reviewer_app_menu.html:17
+#: phdapplications/templates/phdapplications/partials/sec_app_menu.html:16
+#: phdapplications/templates/phdapplications/reviewer_app_extra.html:5
+msgid "Επισυναπτόμενα"
+msgstr "Attachments"
+
+#: phdapplications/templates/phdapplications/candidate_app_extra.html:8
+msgid "Εδώ μπορείτε να υποβάλλετε τα επισυναπτόμενα για την αίτηση σας."
+msgstr "Here you can submit the attachments for your application."
+
+#: phdapplications/templates/phdapplications/candidate_app_extra.html:9
+msgid ""
+"Βεβαιωθείτε ότι έχει συμπληρώσει έχετε προσθέσει όλες τις συνοδευτικές "
+"πληροφορίες (π.χ. πτυχία, κτλ)"
+msgstr ""
+"Make sure you have added all the accompanying information (e.g. degrees, "
+"etc.)"
+
+#: phdapplications/templates/phdapplications/candidate_app_rc.html:5
+msgid "Σημεία Επαφής"
+msgstr "Contact Points"
+
+#: phdapplications/templates/phdapplications/candidate_app_rc.html:7
+msgid ""
+"Εδώ μπορείτε να καταχωρήσετε σημεία επαφής για την παροχή συστατικών "
+"επιστολών για την αίτηση σας."
+msgstr ""
+"Here you can register contact points for the provision of reference letters "
+"for your application."
+
+#: phdapplications/templates/phdapplications/candidate_app_rc.html:8
+msgid ""
+"Όταν υποβάλλετε την αίτηση σας, θα τους αποσταλλεί email για να ανεβάσουν "
+"την συστατική τους επιστολή."
+msgstr ""
+"When you submit your application, an email will be sent to them to upload "
+"their reference letter."
+
+#: phdapplications/templates/phdapplications/candidate_app_rc.html:9
+msgid ""
+"Δεν μπορείτε να διαγράψετε σημεία επαφής όταν έχετε υποβάλλει την αίτηση."
+msgstr ""
+"You cannot delete contact points once you have submitted the application."
+
+#: phdapplications/templates/phdapplications/custom_file_input.html:5
+msgid "Κατεβάστε εδώ"
+msgstr "Download here"
+
+#: phdapplications/templates/phdapplications/custom_file_input.html:7
+msgid "Δεν έχει υποβληθεί κάποιο αρχείο."
+msgstr "No file has been submitted."
+
+#: phdapplications/templates/phdapplications/partials/app_info.html:3
+msgid "Κωδικός Αναφοράς Συστήματος"
+msgstr "System Reference Code"
+
+#: phdapplications/templates/phdapplications/partials/app_info.html:9
+#: phdapplications/templates/phdapplications/partials/call_info.html:6
+msgid "Προθεσμία Υποβολής"
+msgstr "Submission Deadline"
+
+#: phdapplications/templates/phdapplications/partials/app_main_info.html:3
+msgid "Οδηγίες:"
+msgstr "Instructions:"
+
+#: phdapplications/templates/phdapplications/partials/app_main_info.html:5
+#: phdapplications/templates/phdapplications/partials/app_main_info.html:7
+msgid "Στο πεδίο"
+msgstr "In the field"
+
+#: phdapplications/templates/phdapplications/partials/app_main_info.html:5
+msgid ""
+"θα ανεβάσετε ένα αρχείο σε μορφή PDF το οποίο θα περιγράφει ένα σχέδιο "
+"δράσης για τα πρώτα βήματα της διδακτορικής διατριβής αν επιλεγείτε."
+msgstr ""
+"you will upload a PDF file describing an action plan for the first steps of "
+"the doctoral thesis if selected."
+
+#: phdapplications/templates/phdapplications/partials/app_main_info.html:7
+msgid ""
+"θα ανεβάσετε ένα αρχείο υπεύθυνης δήλωσης ψηφιακά υπογεγραμμένο ή βεβαιωμένο"
+" από gov.gr στο οποίο θα αναγράψετε: "
+msgstr ""
+"you will upload a statutory declaration file, digitally signed or certified "
+"via gov.gr, in which you will state: "
+
+#: phdapplications/templates/phdapplications/partials/app_main_info.html:7
+msgid ""
+"Όλα τα υποβαλλόμενα στοιχεία και πληροφορίες είναι αληθής και ακριβή. "
+"Επιπλέον, δεν είμαι εγγεγραμμένος/η σε διδακτορικό πρόγραμμα σπουδών, ούτε "
+"μου έχει αποδοθεί Διδακτορικός τίτλος σπουδών"
+msgstr ""
+"All submitted data and information are true and accurate. Furthermore, I am "
+"not enrolled in a doctoral study program, nor have I been awarded a Doctoral"
+" degree"
+
+#: phdapplications/templates/phdapplications/partials/app_main_info.html:7
+msgid "και θα απευθύνεται στην γραμματεία του Τμήματος"
+msgstr "and it will be addressed to the Department's secretariat"
+
+#: phdapplications/templates/phdapplications/partials/call_info.html:3
+msgid "Πληροφορίες Πρόσκλησης"
+msgstr "Call Information"
+
+#: phdapplications/templates/phdapplications/partials/candidate_app_menu.html:4
+#: phdapplications/templates/phdapplications/partials/reviewer_app_menu.html:5
+#: phdapplications/templates/phdapplications/partials/sec_app_menu.html:4
+msgid "Κύριο Σώμα της Αίτησης"
+msgstr "Main Part of the Application"
+
+#: phdapplications/templates/phdapplications/partials/candidate_app_menu.html:60
+msgid "Είστε σίγουροι; Θα διαγραφούν όλα τα στοιχεία της αίτησης σας!"
+msgstr "Are you sure? All your application data will be deleted!"
+
+#: phdapplications/templates/phdapplications/partials/candidate_app_menu.html:62
+msgid "Άκυρο!"
+msgstr "Cancel!"
+
+#: phdapplications/templates/phdapplications/phdapp_sec.html:6
+msgid "Διαχείριση Υποψηφίων"
+msgstr "Applicant Management"
+
+#: phdapplications/templates/phdapplications/phdapp_sec.html:9
+msgid "Διαχείριση Προσκλήσεων"
+msgstr "Call Management"
+
+#: phdapplications/templates/phdapplications/reference_letter.html:5
+msgid "Σύστημα Διαχείρισης Προσκλήσεων Εκπόνησης Διδακτορικής Διατριβής"
+msgstr "Doctoral Thesis Call Management System"
+
+#: phdapplications/templates/phdapplications/reference_letter.html:7
+msgid "Καλώς ήρθατε!"
+msgstr "Welcome!"
+
+#: phdapplications/templates/phdapplications/reference_letter.html:12
+msgid "Στοιχεία πρόσκλησης υποβολής αιτήσεων"
+msgstr "Call for applications details"
+
+#: phdapplications/templates/phdapplications/reference_letter.html:13
+msgid "Τίτλος Διδακτορικού"
+msgstr "PhD Title"
+
+#: phdapplications/templates/phdapplications/reference_letter.html:22
+msgid ""
+"Παρακαλούμε ανεβάστε την συστατική σας επιστολή για τον υποψήφιο "
+"χρησιμοποιώντας αυτή την φόρμα."
+msgstr ""
+"Please upload your reference letter for the candidate using this form."
+
+#: phdapplications/templates/phdapplications/reference_letter.html:23
+msgid ""
+"Mπορείτε να συμπληρώσετε προαιρετικά και παρατηρήσεις για τον υποψήφιο."
+msgstr "You may optionally fill in remarks about the candidate."
+
+#: phdapplications/templates/phdapplications/reference_letter.html:24
+msgid ""
+"Επίσης μπορείτε να διορθώσετε τα στοιχεία επικοινωνίας σας, όπως αυτά έχουν "
+"καταχωρηθεί από τον υποψήφιο."
+msgstr ""
+"You can also correct your contact details, as they have been entered by the "
+"candidate."
+
+#: phdapplications/templates/phdapplications/reference_letter.html:25
+msgid ""
+"Πατήστε \"Υποβολή Συστατικής Επιστολής\" όταν συμπληρώσετε την παρακάτω "
+"φόρμα"
+msgstr "Press \"Submit Reference Letter\" once you have completed the form below"
+
+#: phdapplications/templates/phdapplications/submit.html:9
+msgid ""
+"Διορθώστε τα παρακάτω σφάλματα για να μπορέσετε να υποβάλλετε την αίτηση "
+"σας:"
+msgstr "Correct the following errors to be able to submit your application:"
+
+#: phdapplications/templates/phdapplications/submit.html:23
+msgid "Υποβολή Αίτησης"
+msgstr "Application Submission"
+
+#: phdapplications/templates/phdapplications/submit.html:29
+msgid ""
+"Αν πατήσετε Υποβολή Αίτησης, θα αποσταλλεί email στα σημεία επαφής που έχετε"
+" υποδείξει για να ανεβάσουν συστατική επιστολή στο σύστημα."
+msgstr ""
+"When you submit your application, an email will be sent to them to upload "
+"their reference letter."
+
+#: phdapplications/templates/phdapplications/submit.html:30
+msgid ""
+"Μπορείτε να αλλάξετε όλα τα άλλα στοιχεία της αίτησης μέχρι την ημερομηνία "
+"λήξης της πρόσκλησης"
+msgstr ""
+
+#: phdapplications/templates/phdapplications/submit.html:37
+msgid "Προειδοποιητικά μηνύματα:"
+msgstr "Warning messages:"
+
+#: phdapplications/templates/phdapplications/submit.html:48
+msgid "Επιτυχείς έλεγχοι:"
+msgstr "Successful checks:"
+
+#: phdapplications/utils.py:176
+msgid "Το κύριο σώμα της αίτησης είναι συμπληρωμένο."
+msgstr "The main body of the application is completed."
+
+#: phdapplications/utils.py:179
+msgid ""
+"Δεν έχετε συμπληρώσει όλα τα απαιτούμενα πεδία στο κύριο μέρος της αίτησης "
+"σας: "
+msgstr ""
+"You have not completed all the required fields in the main part of your "
+"application: "
+
+#: phdapplications/utils.py:188
+msgid "Τα προσωπικά σας στοιχεία είναι συμπληρωμένα."
+msgstr "Your personal details are completed."
+
+#: phdapplications/utils.py:191
+msgid "Δεν έχετε συμπληρώσει όλα τα απαιτούμενα πεδία: "
+msgstr "You have not filled in all the required fields: "
+
+#: phdapplications/utils.py:199
+msgid "Δεν έχετε καταχωρήσει καθόλου τίτλους σπουδών"
+msgstr "You have not registered any degrees"
+
+#: phdapplications/utils.py:203
+#, python-format
+msgid "Έχετε καταχωρήσει %(no)s τίτλους σπουδών."
+msgstr "You have registered %(no)s degrees."
+
+#: phdapplications/utils.py:210
+msgid ""
+"Δεν έχετε καταχωρήσει σημεία επαφής για παροχή συστατικής επιστολής. "
+"Βεβαιωθείτε ότι δεν απαιτείται από την πρόσκληση."
+msgstr ""
+"You have not registered any contact points for providing a reference letter."
+" Make sure it is not required by the call."
+
+#: phdapplications/utils.py:214
+#, python-format
+msgid ""
+"Έχετε καταχωρήσει %(no)s σημεία επαφής για παροχή συστατικής επιστολής."
+msgstr ""
+"You have registered %(no)s contact points for providing a reference letter."
+
+#: phdapplications/utils.py:221
+msgid "Δεν έχετε καταχωρήσει καθόλου εργασιακή εμπειρία"
+msgstr "You have not registered any work experience"
+
+#: phdapplications/utils.py:225
+#, python-format
+msgid "Έχετε καταχωρήσει %(no)s εγγραφές στην εργασιακή εμπειρία."
+msgstr "You have registered %(no)s entries in work experience."
+
+#: phdapplications/utils.py:232
+msgid "Δεν έχετε καταχωρήσει δημοσιεύσεις σε ερευνητικά περιοδικά"
+msgstr "You have not registered any publications in research journals"
+
+#: phdapplications/utils.py:236
+#, python-format
+msgid "Έχετε καταχωρήσει %(no)s δημοσιεύσεις σε ερευνητικά περιοδικά"
+msgstr "You have registered %(no)s publications in research journals"
+
+#: phdapplications/utils.py:243
+msgid "Δεν έχετε καταχωρήσει δημοσιεύσεις σε ερευνητικά συνέδρια"
+msgstr "You have not registered any publications in research conferences"
+
+#: phdapplications/utils.py:247
+#, python-format
+msgid "Έχετε καταχωρήσει %(no)s δημοσιεύσεις σε ερευνητικά συνέδρια"
+msgstr "You have registered %(no)s publications in research conferences"
+
+#: phdapplications/utils.py:251
+msgid "Πατήστε \"Επιστροφή\" για να τα συμπληρώσετε."
+msgstr "Press \"Back\" to fill them in."
+
+#: phdapplications/views.py:62 phdapplications/views.py:518
+#: phdapplications/views.py:803
+msgid "Ανοιχτές Προσκλήσεις"
+msgstr "Open Calls"
+
+#: phdapplications/views.py:64 phdapplications/views.py:520
+#: phdapplications/views.py:540 phdapplications/views.py:805
+#: phdapplications/views.py:828 phdapplications/views.py:848
+#: phdapplications/views.py:868 phdstuds/views.py:494 phdstuds/views.py:507
+#: phdstuds/views.py:768 phdstuds/views.py:783 phdstuds/views.py:1003
+#: phdstuds/views.py:1022
+msgid "Θέμα"
+msgstr "Subject"
+
+#: phdapplications/views.py:74
+msgid "Αίτηση"
+msgstr "Application"
+
+#: phdapplications/views.py:82
+msgid "Αιτήσεις σε προσωρινή αποθήκευση"
+msgstr "Applications in draft status"
+
+#: phdapplications/views.py:84 phdapplications/views.py:98
+msgid "Αριθμός αναφοράς"
+msgstr "Reference number"
+
+#: phdapplications/views.py:96
+msgid "Αιτήσεις που έχουν υποβληθεί"
+msgstr "Submitted applications"
+
+#: phdapplications/views.py:124
+msgid "Σημεία Επαφής για Παροχή Συστατικής Επιστολής"
+msgstr "Contact Points for Providing Reference Letter"
+
+#: phdapplications/views.py:129 phdapplications/views.py:1111
+msgid "Κατάσταση Συστατικής"
+msgstr "Reference Status"
+
+#: phdapplications/views.py:136
+msgid "Νέo Σημείο Επαφής"
+msgstr "New Contact Point"
+
+#: phdapplications/views.py:201
+msgid ""
+"Παρακαλούμε συμπληρώστε τα στοιχεία που λείπουν παρακάτω για να συνεχίσετε."
+msgstr "Please fill in the missing information below to continue."
+
+#: phdapplications/views.py:242
+msgid "Η αίτηση σας"
+msgstr "Your application"
+
+#: phdapplications/views.py:264 phdapplications/views.py:629
+#: phdapplications/views.py:971
+msgid "Πτυχία"
+msgstr "Degrees"
+
+#: phdapplications/views.py:275 phdapplications/views.py:982
+msgid "Νέο Πτυχίο"
+msgstr "New Degree"
+
+#: phdapplications/views.py:281 phdapplications/views.py:647
+#: phdapplications/views.py:988
+msgid "Έτος Έναρξης"
+msgstr "Start Year"
+
+#: phdapplications/views.py:290 phdapplications/views.py:997
+msgid "Νέα Εργασιακή Εμπειρία"
+msgstr "New Work Experience"
+
+#: phdapplications/views.py:294 phdapplications/views.py:661
+#: phdapplications/views.py:1001 phdstuds/views.py:322 phdstuds/views.py:518
+#: phdstuds/views.py:798 phdstuds/views.py:1036
+msgid "Δημοσιεύσεις σε Περιοδικά"
+msgstr "Journal Publications"
+
+#: phdapplications/views.py:298 phdapplications/views.py:665
+#: phdapplications/views.py:1005 phdstuds/views.py:320 phdstuds/views.py:521
+#: phdstuds/views.py:801 phdstuds/views.py:1039
+msgid "Περιοδικό"
+msgstr "Journal"
+
+#: phdapplications/views.py:305 phdapplications/views.py:1012
+msgid "Νέο Περιοδικό"
+msgstr "New Journal"
+
+#: phdapplications/views.py:309 phdapplications/views.py:677
+#: phdapplications/views.py:1016 phdstuds/views.py:352 phdstuds/views.py:382
+#: phdstuds/views.py:532 phdstuds/views.py:814 phdstuds/views.py:1055
+msgid "Δημοσιεύσεις σε Συνέδρια"
+msgstr "Conference Publications"
+
+#: phdapplications/views.py:313 phdapplications/views.py:681
+#: phdapplications/views.py:1020 phdstuds/views.py:350 phdstuds/views.py:380
+#: phdstuds/views.py:535 phdstuds/views.py:817 phdstuds/views.py:1058
+msgid "Συνέδριο"
+msgstr "Conference"
+
+#: phdapplications/views.py:320 phdapplications/views.py:1027
+msgid "Νέο Συνέδριο"
+msgstr "New Conference"
+
+#: phdapplications/views.py:334 phdapplications/views.py:339
+#: phdapplications/views.py:751 phdapplications/views.py:1046
+msgid "Στοιχεία τίτλου σπουδών"
+msgstr "Degree information"
+
+#: phdapplications/views.py:345 phdapplications/views.py:350
+#: phdapplications/views.py:766 phdapplications/views.py:1064
+msgid "Στοιχεία εργασιακής εμπειρίας"
+msgstr "Work experience information"
+
+#: phdapplications/views.py:356 phdapplications/views.py:361
+#: phdapplications/views.py:367 phdapplications/views.py:372
+msgid "Στοιχεία δημοσιεύσης"
+msgstr "Publication information"
+
+#: phdapplications/views.py:378 phdapplications/views.py:383
+msgid "Στοιχεία σημείου επαφής"
+msgstr "Contact point information"
+
+#: phdapplications/views.py:387
+msgid "Λεπτομέρειες Πρόσκλησης"
+msgstr "Call Details"
+
+#: phdapplications/views.py:449
+msgid ""
+"\n"
+"            H πρόκληση για να υποβάλλετε την συστατική έχει λήξει.\n"
+"            "
+msgstr ""
+"\n"
+"            The invitation to submit the reference letter has expired.\n"
+"            "
+
+#: phdapplications/views.py:454
+msgid ""
+"\n"
+"            O σύνδεσμος δεν είναι σωστός!\n"
+"            "
+msgstr ""
+"\n"
+"            The link is invalid!\n"
+"            "
+
+#: phdapplications/views.py:486
+msgid "Ευχαριστούμε πολύ! Η συστατική σας καταχωρήθηκε."
+msgstr "Thank you very much! Your reference letter has been submitted."
+
+#: phdapplications/views.py:530 phdapplications/views.py:550
+#: phdapplications/views.py:817 phdapplications/views.py:838
+#: phdapplications/views.py:858 phdapplications/views.py:878
+msgid "Αίτησεις"
+msgstr "Applications"
+
+#: phdapplications/views.py:538 phdapplications/views.py:825
+msgid "Προσκλήσεις που έχουν λήξει"
+msgstr "Expired calls"
+
+#: phdapplications/views.py:570 phdapplications/views.py:910
+msgid "Αιτήσεις"
+msgstr "Applications"
+
+#: phdapplications/views.py:756 phdapplications/views.py:761
+#: phdapplications/views.py:1052 phdapplications/views.py:1058
+msgid "Στοιχεία δημοσίευσης"
+msgstr "Publication information"
+
+#: phdapplications/views.py:812
+msgid "Νέα πρόσκληση"
+msgstr "New call"
+
+#: phdapplications/views.py:846
+msgid "Προσκλήσεις που δεν έχουν ακόμα ανοίξει"
+msgstr "Calls that have not opened yet"
+
+#: phdapplications/views.py:866
+msgid "Προσκλήσεις που δεν είναι δημοσιευμένες"
+msgstr "Unpublished calls"
+
+#: phdstuds/forms.py:17
+msgid "Αριθμός μητρώου"
+msgstr "Registration number"
+
+#: phdstuds/forms.py:20
+msgid "Υποψήφιος Διδάκτορας"
+msgstr "PhD Candidate"
+
+#: phdstuds/forms.py:21
+msgid "Επιβλέπων Καθηγητής"
+msgstr "Supervisor Professor"
+
+#: phdstuds/forms.py:22
+msgid "Τριμελής Συμβουλευτική Επιτροπή"
+msgstr "Three-member Advisory Committee"
+
+#: phdstuds/forms.py:23
+msgid "Τίτλος Διατριβής (Ελληνικά)"
+msgstr "Dissertation Title (Greek)"
+
+#: phdstuds/forms.py:24
+msgid "Τίτλος Διατριβής (Αγγλικά)"
+msgstr "Dissertation Title (English)"
+
+#: phdstuds/forms.py:25
+msgid "Ημερομηνία Εγγραφής"
+msgstr "Registration Date"
+
+#: phdstuds/forms.py:26
+msgid "Έτος Εγγραφής"
+msgstr "Registration Year"
+
+#: phdstuds/forms.py:27
+msgid "Αριθμός Πράξης Εγγραφής"
+msgstr "Registration Act Number"
+
+#: phdstuds/forms.py:28
+msgid "Ημερομηνία Αναγόρευσης"
+msgstr "Award Date"
+
+#: phdstuds/forms.py:29
+msgid "Συνέλευση Αναγόρευσης"
+msgstr "Award Assembly"
+
+#: phdstuds/forms.py:30
+msgid "Κατάσταση Φοίτησης"
+msgstr "Enrollment Status"
+
+#: phdstuds/forms.py:32
+msgid "Περίληψη (Ελληνικά)"
+msgstr "Abstract (Greek)"
+
+#: phdstuds/forms.py:33
+msgid "Περίληψη (Αγγλικά)"
+msgstr "Abstract (English)"
+
+#: phdstuds/forms.py:36
+msgid "Διδακτορική Διατριβή"
+msgstr "Doctoral Dissertation"
+
+#: phdstuds/forms.py:49
+msgid "Συμμετέχει στη δημοσίευση ο επιβλέπων καθηγητής;"
+msgstr "Does the supervisor participate in the publication?"
+
+#: phdstuds/forms.py:50
+msgid "Τεύχος"
+msgstr "Issue"
+
+#: phdstuds/forms.py:56
+msgid "Μέλος ΔΕΠ"
+msgstr "Faculty Member"
+
+#: phdstuds/forms.py:59 phdstuds/views.py:409 phdstuds/views.py:548
+#: phdstuds/views.py:832 phdstuds/views.py:1076
+#: timetabling/templates/timetabling/entry_list.html:174
+#: timetabling/templates/timetabling/session_list.html:63
+#: timetabling/views/exports.py:118
+msgid "Μάθημα"
+msgstr "Course"
+
+#: phdstuds/forms.py:60
+msgid "Ώρες ανά Εβδομάδα"
+msgstr "Hours per Week"
+
+#: phdstuds/forms.py:61
+msgid "Αριθμός Εβδομάδων"
+msgstr "Number of Weeks"
+
+#: phdstuds/forms.py:62
+msgid "Με Σύμβαση"
+msgstr "With Contract"
+
+#: phdstuds/forms.py:67
+msgid "Ημερομηνία Εξέτασης"
+msgstr "Examination Date"
+
+#: phdstuds/forms.py:70
+msgid "Συνολικές Ώρες Απασχόλησης"
+msgstr "Total Working Hours"
+
+#: phdstuds/forms.py:73
+msgid "Σχετική Απόφαση / Έγγραφο"
+msgstr "Related Decision / Document"
+
+#: phdstuds/forms.py:74
+msgid "Ημερομηνία Δημιουργίας"
+msgstr "Created Date"
+
+#: phdstuds/forms.py:75
+msgid "Ημερομηνία Τελευταίας Ενημέρωσης"
+msgstr "Last Updated Date"
+
+#: phdstuds/forms.py:76
+msgid "Χρήστης που Δημιούργησε την Εγγραφή"
+msgstr "User who created the record"
+
+#: phdstuds/forms.py:77
+msgid "Χρήστης που Ενημέρωσε Τελευταίος την Εγγραφή"
+msgstr "User who last updated the record"
+
+#: phdstuds/forms.py:82
+msgid "Εισήγηση"
+msgstr "Recommendation"
+
+#: phdstuds/forms.py:84
+msgid "Επισυναπτόμενο έγγραφο"
+msgstr "Attached document"
+
+#: phdstuds/forms.py:87
+msgid "Χρήστης"
+msgstr "User"
+
+#: phdstuds/forms.py:91
+msgid "Ηλεκτρονική Διεύθυνση"
+msgstr "Email Address"
+
+#: phdstuds/forms.py:92
+msgid "Δευτερεύουσα Ηλεκτρονική Διεύθυνση"
+msgstr "Secondary Email Address"
+
+#: phdstuds/forms.py:95
+msgid "Αριθμός Φορολογικού Μητρώου (ΑΦΜ)"
+msgstr "Tax Registry Number"
+
+#: phdstuds/forms.py:96
+msgid "Αριθμός Μητρώου Κοινωνικής Ασφάλισης (ΑΜΚΑ)"
+msgstr "Social Security Number"
+
+#: phdstuds/forms.py:109
+msgid "Ταχυδρομικός Κώδικας Εργασίας"
+msgstr "Work Address Postal Code"
+
+#: phdstuds/forms.py:309
+msgid "Δεν μπορείτε να καταχωρήσετε εισήγηση για επόμενη χρονιά."
+msgstr "You cannot submit a recommendation for a future year."
+
+#: phdstuds/forms.py:318
+msgid ""
+"Έχετε ήδη καταχωρήσει εισήγηση σε αυτή την χρονιά για αυτήν τη διατριβή."
+msgstr ""
+"You have already submitted a recommendation for that year for the thesis in "
+"question."
+
+#: phdstuds/forms.py:415
+msgid "Δεν μπορείτε να καταχωρήσετε αναφορά για επόμενη χρονιά."
+msgstr "You cannot submit a report for a future year."
+
+#: phdstuds/forms.py:424
+msgid "Έχετε ήδη καταχωρήσει αναφορά για την χρονιά αυτή"
+msgstr "You have already submitted a report for this year"
+
+#: phdstuds/models.py:46
+msgid "Ολοκληρωμένη"
+msgstr "Completed"
+
+#: phdstuds/models.py:47 timetabling/forms/rooms.py:12
+msgid "Ενεργή"
+msgstr "Active"
+
+#: phdstuds/models.py:48
+msgid "Διακοπή φοίτησης"
+msgstr "Suspension of studies"
+
+#: phdstuds/models.py:133
+msgid "Διαλέξεις θεωρίας"
+msgstr "Lecture courses"
+
+#: phdstuds/models.py:134
+msgid "Εργαστηριακά μαθήματα"
+msgstr "Lab courses"
+
+#: phdstuds/models.py:172
+msgid "Ικανοποιητική"
+msgstr "Satisfactory"
+
+#: phdstuds/models.py:173
+msgid "Οριακά Ικανοποιητική"
+msgstr "Marginal"
+
+#: phdstuds/models.py:174
+msgid "Ανεπαρκής - Διαγραφή"
+msgstr "Insufficient - Dismissal"
+
+#: phdstuds/templates/phdstuds/partials/phdstuds_menu.html:6
+#: phdstuds/templates/phdstuds/partials/phdstuds_menu.html:16
+msgid "Διατριβές"
+msgstr "Theses"
+
+#: phdstuds/templates/phdstuds/partials/phdstuds_menu.html:7
+#: timetabling/templates/timetabling/cohort_edit.html:44
+msgid "Φοιτητές"
+msgstr "Candidates"
+
+#: phdstuds/templates/phdstuds/partials/phdstuds_menu.html:8
+msgid "Αναφορές"
+msgstr "Reports"
+
+#: phdstuds/templates/phdstuds/partials/phdstuds_menu.html:9
+#: phdstuds/templates/phdstuds/partials/phdstuds_menu.html:17
+msgid "Eισηγήσεις"
+msgstr "Recommendations"
+
+#: phdstuds/views.py:109
+msgid "Δημιουργία Διδακτορικής Διατριβής"
+msgstr "Create Doctoral Thesis"
+
+#: phdstuds/views.py:116 phdstuds/views.py:668
+msgid "Ενημέρωση Διδακτορικής Διατριβής"
+msgstr "Update Doctoral Thesis"
+
+#: phdstuds/views.py:138
+msgid "Πορεία"
+msgstr "Progress"
+
+#: phdstuds/views.py:160
+msgid "Δημιουργία Διδακτορικού Φοιτητή"
+msgstr "Create Doctoral Student"
+
+#: phdstuds/views.py:167
+msgid "Ενημέρωση Στοιχείων Φοίτησης"
+msgstr "Update Enrollment Information"
+
+#: phdstuds/views.py:170
+msgid "Για την ενημέρωση των προσωπικών στοιχείων πατήστε εδώ:"
+msgstr "To update your personal information, click here:"
+
+#: phdstuds/views.py:171
+msgid "Επεξεργασία προσωπικών στοιχείων"
+msgstr "Update personal information"
+
+#: phdstuds/views.py:174
+#, fuzzy
+#| msgid "Επεξεργασία Υποψηφίου"
+msgid "Επεξεργασία σύντομου βιογραφικού"
+msgstr "Edit Applicant"
+
+#: phdstuds/views.py:197
+msgid "Διδακτορικοί Φοιτητές"
+msgstr "Doctoral Candidates"
+
+#: phdstuds/views.py:201 phdstuds/views.py:607 phdstuds/views.py:629
+msgid "Προφίλ"
+msgstr "Profile"
+
+#: phdstuds/views.py:239
+msgid "Δημιουργία Αναφοράς Υποψήφιου Διδάκτορα"
+msgstr "Create Doctoral Candidate Report"
+
+#: phdstuds/views.py:244
+msgid "Ενημέρωση Αναφοράς Υποψήφιου Διδάκτορα"
+msgstr "Update Doctoral Candidate Report"
+
+#: phdstuds/views.py:255
+msgid "Αναφορές Υποψήφιων Διδακτόρων"
+msgstr "Doctoral Candidate Reports`"
+
+#: phdstuds/views.py:269
+msgid "Δημιουργία Εισήγησης Προόδου"
+msgstr "Create Progress Recommendation"
+
+#: phdstuds/views.py:274
+msgid "Ενημέρωση Εισήγησης Προόδου"
+msgstr "Update Progress Recommendation Information"
+
+#: phdstuds/views.py:285
+#, fuzzy
+#| msgid "Εισηγήσεις Προόδου"
+msgid "Εισηγήσεις Προόδου Υ/Δ"
+msgstr "Progress Recommendations"
+
+#: phdstuds/views.py:306 phdstuds/views.py:336 phdstuds/views.py:366
+msgid "Δημιουργία Δημοσιεύσης"
+msgstr "Create Publication"
+
+#: phdstuds/views.py:311 phdstuds/views.py:341 phdstuds/views.py:371
+msgid "Ενημέρωση Δημοσίευσης"
+msgstr "Update Publication Info"
+
+#: phdstuds/views.py:396
+msgid "Δημιουργία Επικουρικού Διδακτικού Έργου"
+msgstr "New Teaching Assistance Task"
+
+#: phdstuds/views.py:401
+msgid "Ενημέρωση Επικουρικού Διδακτικού Έργου"
+msgstr "Update Teaching Assistance Task"
+
+#: phdstuds/views.py:410 phdstuds/views.py:549 phdstuds/views.py:833
+#: phdstuds/views.py:1077
+msgid "Υπεύθυνος Καθηγητής"
+msgstr "Supervisor"
+
+#: phdstuds/views.py:412
+msgid "Επικουργικό Διδακτικό Έργο"
+msgstr "Teaching Assistance Tasks"
+
+#: phdstuds/views.py:483 phdstuds/views.py:585 phdstuds/views.py:747
+#: phdstuds/views.py:980
+msgid "Στοιχεία Διδακτορικής Διατριβής"
+msgstr "Doctoral Thesis Information"
+
+#: phdstuds/views.py:488 phdstuds/views.py:762
+msgid "Υποψήφιος Διδάκτορας: "
+msgstr "Doctoral Candidate: "
+
+#: phdstuds/views.py:492 phdstuds/views.py:766 phdstuds/views.py:1001
+msgid "Αναφορές Διδακτορικής Διατριβής"
+msgstr "Doctoral Thesis Progress Reports"
+
+#: phdstuds/views.py:505 phdstuds/views.py:781 phdstuds/views.py:1020
+msgid "Εισηγήσεις Επιβλέποντα"
+msgstr "Supervisor Recommendations"
+
+#: phdstuds/views.py:551 phdstuds/views.py:835 phdstuds/views.py:1079
+msgid "Επικουρικό Διδακτικό Έργο"
+msgstr "Teaching Assistance Tasks"
+
+#: phdstuds/views.py:599
+msgid "Διδακτορικές Διατριβές στις οποίες είστε επιβλέπων"
+msgstr "Doctoral Theses that your are supervising"
+
+#: phdstuds/views.py:621
+msgid "Διδακτορικές Διατριβές στις οποίες είστε στην επιτροπή παρακολούθησης"
+msgstr "Doctoral Theses you are co-supervising"
+
+#: phdstuds/views.py:650
+msgid "Εισηγήσεις Διδακτορικών Διατριβών"
+msgstr "Recommendation for Doctoral Theses"
+
+#: phdstuds/views.py:652
+msgid "Νέα Εισήγηση"
+msgstr "New Recommendation"
+
+#: phdstuds/views.py:696 phdstuds/views.py:875 phdstuds/views.py:880
+msgid "Αναφορά Πορείας Διδακτορικής Διατριβής"
+msgstr "Doctroral Thesis Progress Report"
+
+#: phdstuds/views.py:701 phdstuds/views.py:913
+msgid "Εισήγηση Πορείας Διδακτορικής Διατριβής"
+msgstr "Doctroal Thesis Progress Recommendation"
+
+#: phdstuds/views.py:707
+msgid "Δημιουργία Εισήγησης Πορείας Διδακτορικής Διατριβής"
+msgstr "Create a new PhD progress recommendation"
+
+#: phdstuds/views.py:732 phdstuds/views.py:919 phdstuds/views.py:924
+msgid "Δημοσίευση σε Περιοδικό"
+msgstr "Journal Publication"
+
+#: phdstuds/views.py:737 phdstuds/views.py:929 phdstuds/views.py:934
+msgid "Δημοσίευση σε Συνέδριο"
+msgstr "Conference Publication"
+
+#: phdstuds/views.py:742 phdstuds/views.py:939 phdstuds/views.py:944
+msgid "Επικουρικό Έργο"
+msgstr "My teaching assistance tasks"
+
+#: phdstuds/views.py:986
+msgid "Βεβαιωθείτε ότι τα προσωπικά σας στοιχεία είναι ενημερώμενα"
+msgstr "Make sure that your personal information is accurate"
+
+#: phdstuds/views.py:1008
+msgid "Νέα Αναφορά"
+msgstr "New Report"
+
+#: phdstuds/views.py:1063
+msgid "Νέα Συνέδριο"
+msgstr "New conference"
+
+#: phdstuds/views.py:1066 phdstuds/views.py:1084
+#: timetabling/templates/timetabling/schedule_timetables.html:24
+msgid "Προβολή"
+msgstr "View"
+
+#: phdstuds/views.py:1082
+msgid "Νέο Επικουρικό Έργο"
+msgstr "New Teaching Assistance"
+
+#: phdstuds/views.py:1108
+msgid "Ενημέρωση προσωπικών στοιχείων"
+msgstr "Update personal data"
+
+#: rfs/models.py:12
+msgid "Αίτηση για Διδακτορική Διατριβή"
+msgstr "Doctorate Application"
+
+#: rfs/models.py:14
+msgid "Αναφορά Προόδου Διδακτορικής Διατριβής"
+msgstr "Doctoral Dissertation Progress"
+
+#: theses/forms.py:316
+msgid "Το κείμενο της ενδιάμεσης αναφοράς σε PDF"
+msgstr ""
+
+#: theses/forms.py:333
+msgid "Το κείμενο της διπλωματικής σε PDF"
+msgstr ""
+
+#: theses/templates/theses/student_thesis_dash.html:137
+#, fuzzy
+#| msgid "Δεν έχει καταχωρηθεί κάποια εργασιακή εμπειρία"
+msgid "Δεν έχετε αναλάβει κάποια διπλωματική εργασία."
+msgstr "No work experience has been registered"
+
+#: theses/templates/theses/student_thesis_dash.html:138
+msgid "Ποτέ δεν είναι αργά!"
+msgstr ""
+
+#: theses/templates/theses/student_thesis_dash.html:140
+msgid "Σχετικά με την ανάθεση διπλωματικής εργασίας:"
+msgstr ""
+
+#: theses/templates/theses/student_thesis_dash.html:142
+msgid ""
+"Για να αναλάβετε διπλωματική εργασία θα πρέπει να πληρούνται οι προυποθέσεις"
+" που ορίζονται στο πρόγραμμα σπουδών στο οποίο είστε εγγεγραμμένος."
+msgstr ""
+
+#: theses/templates/theses/student_thesis_dash.html:143
+msgid ""
+"Αν τις πληρείτε θα πρέπει να έρθετε σε συννενόηση με κάποιον καθηγητή του "
+"προγράμματος σπουδών σας για κάποιο θέμα που σας ενδιαφέρει. Στη συνέχεια, "
+"μέσω του παρόντος συστήματος, ο καθηγητής θα σας αναθέσει το θέμα αυτό  και "
+"εσείς θα πρέπει να το αποδεχτείτε."
+msgstr ""
+
+#: theses/templates/theses/student_thesis_dash.html:144
+msgid ""
+"Μπορείτε να πληροφορηθείτε για ενδεικτικά θέματα διπλωματικών εργασιών "
+"σύμφωνα με τις οδηγίες της γραμματείας του αντίστοιχου προγράμματος σπουδών."
+msgstr ""
+
+#: theses/views.py:57
+msgid "υποβολή ενδιάμεσης αναφοράς διπλωματικής."
+msgstr ""
+
+#: theses/views.py:58
+#, fuzzy
+#| msgid "Αριθμός αναφοράς"
+msgid "Υποβολή ενδιάμεσης αναφοράς"
+msgstr "Reference number"
+
+#: theses/views.py:59
+msgid ""
+"Εδώ μπορείτε να υποβάλλετε την ενδιάμεση αναφορά της διπλωματικής σας. "
+"Προσοχή δεν μπορείτε να αλλάξετε το αρχείο εφόσον το υποβάλλετε."
+msgstr ""
+
+#: theses/views.py:63
+msgid "υποβολή κειμένου διπλωματικής προς αξιολόγηση."
+msgstr ""
+
+#: theses/views.py:64
+#, fuzzy
+#| msgid "Υποβολή Συστατικής Επιστολής"
+msgid "Υποβολή κειμένου διπλωματικής προς αξιολόγηση"
+msgstr "Submit Reference Letter"
+
+#: theses/views.py:65
+msgid ""
+"Εδώ μπορείτε να υποβάλλετε το κείμενο της διπλωματικής σας προς αξιολόγηση "
+"από την επιτροπή. Προσοχή δεν μπορείτε να αλλάξετε το αρχείο εφόσον το "
+"υποβάλλετε."
+msgstr ""
+
+#: timetabling/forms/placement.py:8
+msgid "Συνεδρία"
+msgstr "Session"
+
+#: timetabling/forms/placement.py:9
+msgid "Ημέρα και ώρα έναρξης"
+msgstr "Day and start time"
+
+#: timetabling/forms/placement.py:10
+#: timetabling/templates/timetabling/entry_list.html:171
+#: timetabling/views/exports.py:115
+msgid "Αίθουσα"
+msgstr "Room"
+
+#: timetabling/forms/placement.py:44
+msgid "εργαστήριο"
+msgstr "lab"
+
+#: timetabling/forms/placement.py:49
+msgid ""
+"Με ✓ σημειώνονται οι συνεδρίες που έχουν ήδη θέση· αν επιλέξεις μία από "
+"αυτές, μετακινείται."
+msgstr ""
+"Sessions marked with ✓ already have a place; if you choose one of them, it "
+"is moved."
+
+#: timetabling/forms/placement.py:52
+msgid "Η συνεδρία καταλαμβάνει τα επόμενα slots ανάλογα με τη διάρκειά της."
+msgstr "The session occupies the following slots according to its duration."
+
+#: timetabling/forms/rooms.py:8
+msgid "Όνομα αίθουσας"
+msgstr "Room name"
+
+#: timetabling/forms/rooms.py:10
+msgid "Χωρητικότητα (θέσεις)"
+msgstr "Capacity (seats)"
+
+#: timetabling/forms/rooms.py:11
+msgid "Εργαστηριακή αίθουσα"
+msgstr "Lab room"
+
+#: timetabling/forms/rooms.py:23
+msgid ""
+"Αριθμός θέσεων. Ο solver τοποθετεί μαθήματα μόνο σε αίθουσες με αρκετές "
+"θέσεις."
+msgstr ""
+"Number of seats. The solver only places courses in rooms with enough seats."
+
+#: timetabling/forms/rooms.py:26
+msgid ""
+"Τα εργαστήρια μπαίνουν μόνο σε εργαστηριακές αίθουσες και οι διαλέξεις μόνο "
+"σε μη εργαστηριακές."
+msgstr "Labs are only placed in lab rooms and lectures only in non-lab rooms."
+
+#: timetabling/forms/rooms.py:28
+msgid "Οι ανενεργές αίθουσες δεν χρησιμοποιούνται από τον solver."
+msgstr "Inactive rooms are not used by the solver."
+
+#: timetabling/forms/sessions.py:13
+#: timetabling/templates/timetabling/entry_list.html:176
+#: timetabling/templates/timetabling/session_list.html:67
+#: timetabling/views/exports.py:120
+msgid "Διδάσκοντες"
+msgstr "Instructors"
+
+#: timetabling/forms/sessions.py:27
+msgid "Μόνο από τους διδάσκοντες του τμήματος εργαστηρίου."
+msgstr "Only from the instructors of the lab section."
+
+#: timetabling/forms/sessions.py:33
+msgid "Μόνο από τους διδάσκοντες του μαθήματος (πεδίο «Ανάθεση»)."
+msgstr "Only from the instructors of the course (the “Assigned to” field)."
+
+#: timetabling/forms/timetables.py:15
+msgid "Έτος έναρξης (π.χ. 2026 για 2026-27)"
+msgstr "Start year (e.g. 2026 for 2026-27)"
+
+#: timetabling/forms/timetables.py:16 timetabling/forms/timetables.py:31
+#: timetabling/templates/timetabling/schedule_timetables.html:10
+#: timetabling/views/availability.py:54 timetabling/views/sessions.py:38
+#: timetabling/views/timetables.py:51
+msgid "Περίοδος"
+msgstr "Period"
+
+#: timetabling/forms/timetables.py:17
+#: timetabling/templates/timetabling/timetable_detail.html:34
+#: timetabling/views/timetables.py:54
+msgid "Προθεσμία δηλώσεων"
+msgstr "Declaration deadline"
+
+#: timetabling/forms/timetables.py:22
+msgid "Δημιουργία ωρολογίου"
+msgstr "Create timetable"
+
+#: timetabling/forms/timetables.py:36
+msgid ""
+"Μέχρι πότε μπορούν οι διδάσκοντες να υποβάλουν διαθεσιμότητα (προαιρετικό)."
+msgstr "Until when instructors can submit their availability (optional)."
+
+#: timetabling/forms/timetables.py:40
+msgid "Διάρκεια slot (λεπτά)"
+msgstr "Slot duration (minutes)"
+
+#: timetabling/forms/timetables.py:45
+msgid ""
+"Το μικρότερο χρονικό βήμα του ωρολογίου. Κάθε διάλεξη καλύπτει ένα ή "
+"περισσότερα slots."
+msgstr ""
+"The smallest time step of the timetable. Each lecture covers one or more "
+"slots."
+
+#: timetabling/forms/timetables.py:59 timetabling/forms/timetables.py:179
+#: timetabling/forms/windows.py:17 timetabling/forms/windows.py:47
+msgid "Έως"
+msgstr "To"
+
+#: timetabling/forms/timetables.py:65
+msgid "Ή αντιγραφή ωραρίου και κανόνων από άλλο ωρολόγιο"
+msgstr "Or copy the hours and rules from another timetable"
+
+#: timetabling/forms/timetables.py:69
+msgid ""
+"Αν διαλέξεις, τα slots και οι κανόνες ωραρίου αντιγράφονται και τα πεδία "
+"ημέρες/ώρες αγνοούνται."
+msgstr ""
+"If selected, the slots and hour rules are copied and the days/hours fields "
+"are ignored."
+
+#: timetabling/forms/timetables.py:93 timetabling/forms/timetables.py:161
+msgid "Υπάρχει ήδη ωρολόγιο για αυτή την περίοδο."
+msgstr "A timetable already exists for this period."
+
+#: timetabling/forms/timetables.py:98
+msgid "Το ωρολόγιο ανήκει σε άλλο τμήμα."
+msgstr "The timetable belongs to another department."
+
+#: timetabling/forms/timetables.py:110
+msgid "Διάλεξε τουλάχιστον μία ημέρα (ή αντιγραφή από άλλο ωρολόγιο)."
+msgstr "Select at least one day (or copy from another timetable)."
+
+#: timetabling/forms/timetables.py:113
+msgid "Συμπλήρωσε ώρα έναρξης."
+msgstr "Enter a start time."
+
+#: timetabling/forms/timetables.py:115
+msgid "Συμπλήρωσε ώρα λήξης."
+msgstr "Enter an end time."
+
+#: timetabling/forms/timetables.py:118 timetabling/forms/windows.py:68
+#: timetabling/models/timetables.py:462 timetabling/models/timetables.py:517
+msgid "Η λήξη πρέπει να είναι μετά την έναρξη."
+msgstr "The end must be after the start."
+
+#: timetabling/forms/timetables.py:120 timetabling/forms/timetables.py:190
+msgid "Το διάστημα δεν χωράει ούτε ένα slot."
+msgstr "The interval does not fit even one slot."
+
+#: timetabling/forms/timetables.py:166
+#: timetabling/templates/timetabling/timetable_detail.html:65
+#: timetabling/views/timetables.py:198
+msgid "Δημιουργία slots"
+msgstr "Create slots"
+
+#: timetabling/forms/windows.py:13 timetabling/forms/windows.py:28
+msgid "Τύπος προγράμματος"
+msgstr "Program type"
+
+#: timetabling/forms/windows.py:14 timetabling/forms/windows.py:33
+msgid "ή συγκεκριμένο πρόγραμμα"
+msgstr "or a specific program"
+
+#: timetabling/forms/windows.py:15
+#: timetabling/templates/timetabling/entry_list.html:169
+#: timetabling/templates/timetabling/timetable_detail.html:119
+#: timetabling/views/exports.py:113
+msgid "Ημέρα"
+msgstr "Day"
+
+#: timetabling/forms/windows.py:24
+msgid "Δημιουργία κανόνα"
+msgstr "Create rule"
+
+#: timetabling/forms/windows.py:63 timetabling/models/timetables.py:507
+msgid ""
+"Διάλεξε είτε τύπο προγράμματος είτε συγκεκριμένο πρόγραμμα (όχι και τα δύο)."
+msgstr "Select either a program type or a specific program (not both)."
+
+#: timetabling/models/availability.py:14
+msgid "Δεν έχει υποβάλει"
+msgstr "Not submitted"
+
+#: timetabling/models/availability.py:15
+msgid "Ειδοποιήθηκε"
+msgstr "Notified"
+
+#: timetabling/models/availability.py:16
+msgid "Υπέβαλε"
+msgstr "Submitted"
+
+#: timetabling/models/base.py:7
+msgid "Δευτέρα"
+msgstr "Monday"
+
+#: timetabling/models/base.py:8
+msgid "Τρίτη"
+msgstr "Tuesday"
+
+#: timetabling/models/base.py:9
+msgid "Τετάρτη"
+msgstr "Wednesday"
+
+#: timetabling/models/base.py:10
+msgid "Πέμπτη"
+msgstr "Thursday"
+
+#: timetabling/models/base.py:11
+msgid "Παρασκευή"
+msgstr "Friday"
+
+#: timetabling/models/base.py:12
+msgid "Σάββατο"
+msgstr "Saturday"
+
+#: timetabling/models/base.py:13
+msgid "Κυριακή"
+msgstr "Sunday"
+
+#: timetabling/models/rooms.py:25
+msgid "Εργαστηριακή"
+msgstr "Lab"
+
+#: timetabling/models/rooms.py:25
+msgid "Κανονική"
+msgstr "Regular"
+
+#: timetabling/models/sessions.py:20
+msgid "Θεωρία"
+msgstr "Theory"
+
+#: timetabling/models/timetables.py:33
+msgid "Χειμερινό"
+msgstr "Winter"
+
+#: timetabling/models/timetables.py:33
+msgid "Εαρινό"
+msgstr "Spring"
+
+#: timetabling/models/timetables.py:40
+msgid "Πρόχειρο"
+msgstr "Draft"
+
+#: timetabling/models/timetables.py:41
+msgid "Συλλογή δηλώσεων"
+msgstr "Collecting declarations"
+
+#: timetabling/models/timetables.py:42
+#: timetabling/templates/timetabling/entry_list.html:84
+msgid "Προς έλεγχο"
+msgstr "For review"
+
+#: timetabling/models/timetables.py:43
+msgid "Δημοσιευμένο"
+msgstr "Published"
+
+#: timetabling/models/timetables.py:250
+#, python-format
+msgid "%(course)s: έχει ώρες εργαστηρίου αλλά κανένα τμήμα εργαστηρίου."
+msgstr "%(course)s: has lab hours but no lab section."
+
+#: timetabling/models/timetables.py:265
+#, python-format
+msgid ""
+"%(course)s: οι %(hours)s ώρες δεν είναι ακέραιο πολλαπλάσιο του slot "
+"(%(minutes)s′)."
+msgstr ""
+"%(course)s: the %(hours)s hours are not a whole multiple of the slot "
+"(%(minutes)s′)."
+
+#: timetabling/models/timetables.py:361
+#, python-format
+msgid ""
+"Οι διαλέξεις και τα εργαστήρια δεν είναι συγχρονισμένα με τα μαθήματα "
+"(λείπουν %(missing)s, περισσεύουν %(extra)s). Πάτησε «Συγχρονισμός με τα "
+"μαθήματα»."
+msgstr ""
+"The lectures and labs are not in sync with the courses (%(missing)s missing,"
+" %(extra)s extra). Press “Sync with courses”."
+
+#: timetabling/models/timetables.py:381
+#, python-format
+msgid "%(course)s (%(kind)s%(group)s): δεν έχει διδάσκοντα."
+msgstr "%(course)s (%(kind)s%(group)s): has no instructor."
+
+#: timetabling/models/timetables.py:391
+#, python-format
+msgid ""
+"%(program)s, εξάμηνο %(semester)s: δεν έχουν οριστεί εκτιμώμενοι φοιτητές "
+"(βλ. «Φοιτητές ανά εξάμηνο»)."
+msgstr ""
+"%(program)s, semester %(semester)s: the estimated number of students has not"
+" been set (see “Students per semester”)."
+
+#: timetabling/models/timetables.py:404
+msgid "εργαστηριακή αίθουσα"
+msgstr "lab room"
+
+#: timetabling/models/timetables.py:407
+msgid "αίθουσα"
+msgstr "room"
+
+#: timetabling/models/timetables.py:413
+#, python-format
+msgid "Δεν υπάρχει καμία ενεργή %(what)s στο τμήμα."
+msgstr "There is no active %(what)s in the department."
+
+#: timetabling/models/timetables.py:419
+#, python-format
+msgid ""
+"%(course)s (%(kind)s): χρειάζονται %(need)s θέσεις, αλλά η μεγαλύτερη "
+"%(what)s έχει %(limit)s."
+msgstr ""
+"%(course)s (%(kind)s): %(need)s seats are needed, but the largest %(what)s "
+"has %(limit)s."
+
+#: timetabling/models/timetables.py:515
+msgid "Το πρόγραμμα δεν ανήκει στο τμήμα του ωρολογίου."
+msgstr "The program does not belong to the timetable’s department."
+
+#: timetabling/models/timetables.py:578 timetabling/tasks.py:54
+msgid "εξ."
+msgstr "sem."
+
+#: timetabling/preflight.py:32
+#, python-format
+msgid ""
+"%(session)s: χρειάζονται %(h)s συνεχόμενες ώρες μέσα στο ωράριο του "
+"προγράμματος και δεν έχεις δηλώσει τέτοιο διάστημα."
+msgstr ""
+"%(session)s: needs %(h)s consecutive hours within the program's hours and "
+"you have not declared such an interval."
+
+#: timetabling/preflight.py:41
+#, python-format
+msgid ""
+"Διδάσκεις %(need)s ώρες την εβδομάδα αλλά έχεις δηλώσει μόνο %(have)s "
+"διαθέσιμες."
+msgstr ""
+"You teach %(need)s hours per week but have declared only %(have)s available."
+
+#: timetabling/solver.py:85
+#, python-format
+msgid "δεν υπάρχει αίθουσα κατάλληλου τύπου/χωρητικότητας (%(need)s θέσεις)"
+msgstr "there is no room of a suitable type/capacity (%(need)s seats)"
+
+#: timetabling/solver.py:104
+msgid ""
+"δεν υπάρχει χρονικό διάστημα που να χωράει τη διάλεξη/το εργαστήριο (ώρες "
+"προγράμματος/διαθεσιμότητα διδασκόντων)"
+msgstr ""
+"there is no time interval that fits the lecture/lab (program "
+"hours/instructor availability)"
+
+#: timetabling/solver.py:282
+#, python-format
+msgid ""
+"Εργαστηριακά slots ανάμεσα σε θεωρία: %(sandwich)s, ομάδες εργαστηρίου εκτός"
+" σειράς: %(order)s, κενές ώρες φοιτητών: %(gaps)s, στόχος %(obj)s (άνω όριο "
+"%(bound)s)."
+msgstr ""
+"Lab slots between lectures: %(sandwich)s, lab groups out of order: "
+"%(order)s, student idle hours: %(gaps)s, objective %(obj)s (upper bound "
+"%(bound)s)."
+
+#: timetabling/solver.py:297
+msgid ""
+"Δεν υπάρχει εφικτή λύση: οι περιορισμοί (αίθουσες, διαθεσιμότητα, "
+"κλειδωμένα, ίδιο εξάμηνο) συγκρούονται."
+msgstr ""
+"No feasible solution: the constraints (rooms, availability, locked items, "
+"same semester) conflict."
+
+#: timetabling/solver.py:302
+msgid "Δεν βρέθηκε λύση μέσα στο χρονικό όριο."
+msgstr "No solution was found within the time limit."
+
+#: timetabling/solver.py:317
+#, python-format
+msgid "%(label)s: μη συνεχόμενα slots"
+msgstr "%(label)s: non-consecutive slots"
+
+#: timetabling/solver.py:321
+#, python-format
+msgid "%(label)s: χωρητικότητα"
+msgstr "%(label)s: capacity"
+
+#: timetabling/solver.py:323
+#, python-format
+msgid "%(label)s: τύπος αίθουσας"
+msgstr "%(label)s: room type"
+
+#: timetabling/solver.py:326
+#, python-format
+msgid "%(label)s: εκτός ωραρίου"
+msgstr "%(label)s: outside the allowed hours"
+
+#: timetabling/solver.py:329
+#, python-format
+msgid "%(label)s: σύγκρουση αίθουσας με %(other)s"
+msgstr "%(label)s: room conflict with %(other)s"
+
+#: timetabling/solver.py:336
+#, python-format
+msgid "%(label)s: μη διαθέσιμος διδάσκων"
+msgstr "%(label)s: instructor not available"
+
+#: timetabling/solver.py:340
+#, python-format
+msgid "%(label)s: σύγκρουση διδάσκοντα με %(other)s"
+msgstr "%(label)s: instructor conflict with %(other)s"
+
+#: timetabling/solver.py:350
+#, python-format
+msgid "%(label)s: σύγκρουση εξαμήνου με %(other)s"
+msgstr "%(label)s: same-semester conflict with %(other)s"
+
+#: timetabling/tasks.py:149
+msgid "Δεν υπάρχουν διαλέξεις ή εργαστήρια. Κάνε πρώτα συγχρονισμό."
+msgstr "There are no lectures or labs. Run the sync first."
+
+#: timetabling/tasks.py:154
+#, python-format
+msgid ""
+"Λείπει ο αριθμός φοιτητών για: %(items)s. Συμπλήρωσέ τον από «Φοιτητές ανά "
+"εξάμηνο»."
+msgstr ""
+"The number of students is missing for: %(items)s. Enter it under “Students "
+"per semester”."
+
+#: timetabling/tasks.py:165
+#, python-format
+msgid ""
+"Οι κλειδωμένες τοποθετήσεις δεν είναι πια έγκυρες (λύσε το κλείδωμα): "
+"%(items)s"
+msgstr "The locked placements are no longer valid (unlock them): %(items)s"
+
+#: timetabling/tasks.py:188
+#, python-format
+msgid "ΠΡΟΣΟΧΗ, ο έλεγχος βρήκε παραβιάσεις: %(items)s"
+msgstr "WARNING, the check found violations: %(items)s"
+
+#: timetabling/tasks.py:215
+msgid "Ο solver τρέχει ακόμη."
+msgstr "The solver is still running."
+
+#: timetabling/tasks.py:219
+msgid "Δεν υπάρχουν διαλέξεις ή εργαστήρια."
+msgstr "There are no lectures or labs."
+
+#: timetabling/tasks.py:222
+#, python-format
+msgid "Έχουν τοποθετηθεί %(placed)s από %(total)s. Τρέξε τον solver."
+msgstr "%(placed)s of %(total)s have been placed. Run the solver."
+
+#: timetabling/templates/timetabling/availability_detail.html:21
+#: timetabling/views/availability.py:56
+msgid "Προθεσμία"
+msgstr "Deadline"
+
+#: timetabling/templates/timetabling/availability_detail.html:22
+#: timetabling/views/availability.py:55
+msgid "Η δήλωσή μου"
+msgstr "My declaration"
+
+#: timetabling/templates/timetabling/availability_detail.html:46
+msgid "διαθέσιμος/η"
+msgstr "available"
+
+#: timetabling/templates/timetabling/availability_detail.html:47
+msgid "προτιμώ"
+msgstr "preferred"
+
+#: timetabling/templates/timetabling/availability_detail.html:48
+msgid "δεν είμαι διαθέσιμος/η"
+msgstr "not available"
+
+#: timetabling/templates/timetabling/availability_detail.html:49
+msgid "δεν ισχύει για τα μαθήματά σου"
+msgstr "not applicable to your courses"
+
+#: timetabling/templates/timetabling/availability_detail.html:53
+msgid "Τελίτσα στο κελί = πρόγραμμα"
+msgstr "Dot in the cell = program"
+
+#: timetabling/templates/timetabling/availability_detail.html:62
+msgid ""
+"Ο solver λαμβάνει υπόψη τη δήλωσή σου μόνο αφού την υποβάλεις. Το "
+"«Αποθήκευση» κρατά πρόχειρο."
+msgstr ""
+"The solver only takes your declaration into account after you submit it. "
+"“Save” keeps a draft."
+
+#: timetabling/templates/timetabling/availability_detail.html:69
+msgid "Έχεις υποβάλει δήλωση. Αν την αλλάξεις, πάτησε ξανά «Υποβολή»."
+msgstr ""
+"You have submitted a declaration. If you change it, press “Submit” again."
+
+#: timetabling/templates/timetabling/availability_detail.html:76
+msgid "Όλα διαθέσιμα"
+msgstr "All available"
+
+#: timetabling/templates/timetabling/availability_detail.html:77
+msgid "Καθαρισμός"
+msgstr "Clear"
+
+#: timetabling/templates/timetabling/availability_detail.html:87
+msgid "Όλη η ημέρα"
+msgstr "Whole day"
+
+#: timetabling/templates/timetabling/availability_detail.html:96
+msgid "Όλη η ώρα"
+msgstr "Whole hour"
+
+#: timetabling/templates/timetabling/availability_detail.html:114
+msgid "Σχόλιο προς τη γραμματεία (προαιρετικό)"
+msgstr "Comment to the secretariat (optional)"
+
+#: timetabling/templates/timetabling/availability_detail.html:119
+msgid "Αποθήκευση πρόχειρου"
+msgstr "Save draft"
+
+#: timetabling/templates/timetabling/availability_detail.html:121
+msgid ""
+"Η δήλωση θα υποβληθεί και θα ληφθεί υπόψη από τον solver. Μπορείς να την "
+"αλλάξεις μέχρι να κλείσει η συλλογή. Συνέχεια;"
+msgstr ""
+"The declaration will be submitted and taken into account by the solver. You "
+"can change it until the collection closes. Continue?"
+
+#: timetabling/templates/timetabling/availability_detail.html:144
+msgid "Διαθέσιμα"
+msgstr "Available"
+
+#: timetabling/templates/timetabling/availability_detail.html:144
+msgid "Προτιμώ"
+msgstr "Preferred"
+
+#: timetabling/templates/timetabling/cohort_edit.html:5
+#: timetabling/templates/timetabling/timetable_detail.html:148
+msgid "Φοιτητές ανά εξάμηνο"
+msgstr "Students per semester"
+
+#: timetabling/templates/timetabling/cohort_edit.html:13
+#: timetabling/templates/timetabling/entry_list.html:123
+#: timetabling/templates/timetabling/session_list.html:25
+msgid "Βοήθεια"
+msgstr "Help"
+
+#: timetabling/templates/timetabling/cohort_edit.html:15
+msgid ""
+"Γράψε πόσοι φοιτητές αναμένονται σε κάθε εξάμηνο κάθε προγράμματος για αυτή "
+"την περίοδο."
+msgstr ""
+"Enter how many students are expected in each semester of each program for "
+"this period."
+
+#: timetabling/templates/timetabling/cohort_edit.html:16
+msgid ""
+"Ο solver τον χρησιμοποιεί για να διαλέξει αίθουσα με αρκετές θέσεις. Στα "
+"εργαστήρια, ο αριθμός μοιράζεται στις ομάδες του μαθήματος."
+msgstr ""
+"The solver uses it to pick a room with enough seats. For labs, the number is"
+" divided among the course’s groups."
+
+#: timetabling/templates/timetabling/cohort_edit.html:17
+msgid "Αν αφήσεις κενό, ο solver δεν ξεκινά μέχρι να συμπληρωθεί."
+msgstr "If left empty, the solver will not start until it is filled in."
+
+#: timetabling/templates/timetabling/cohort_edit.html:18
+msgid "Εμφανίζονται μόνο τα εξάμηνα που έχουν μαθήματα στο πρόγραμμα σπουδών."
+msgstr "Only semesters that have courses in the study program are shown."
+
+#: timetabling/templates/timetabling/cohort_edit.html:27
+msgid ""
+"Το πρόγραμμα είναι δημοσιευμένο και δεν επιτρέπονται αλλαγές. Κάνε πρώτα "
+"«Επαναφορά σε έλεγχο»."
+msgstr ""
+"The schedule is published and changes are not allowed. First use “Back to "
+"review”."
+
+#: timetabling/templates/timetabling/cohort_edit.html:30
+msgid "Λείπει ο αριθμός σε"
+msgstr "The number is missing for"
+
+#: timetabling/templates/timetabling/cohort_edit.html:30
+msgid "εξάμηνα."
+msgstr "semesters."
+
+#: timetabling/templates/timetabling/cohort_edit.html:32
+msgid "Όλα τα εξάμηνα έχουν συμπληρωθεί."
+msgstr "All semesters have been filled in."
+
+#: timetabling/templates/timetabling/cohort_edit.html:42
+#: timetabling/templates/timetabling/entry_list.html:146
+#: timetabling/templates/timetabling/entry_list.html:172
+#: timetabling/templates/timetabling/session_list.html:61
+#: timetabling/views/exports.py:116
+msgid "Πρόγραμμα"
+msgstr "Study program"
+
+#: timetabling/templates/timetabling/cohort_edit.html:69
+msgid ""
+"Δεν υπάρχουν εξάμηνα με μαθήματα. Έλεγξε ότι τα προγράμματα σπουδών έχουν "
+"μαθήματα."
+msgstr ""
+"There are no semesters with courses. Check that the study programs have "
+"courses."
+
+#: timetabling/templates/timetabling/entry_list.html:6
+msgid "Επίλυση και αποτέλεσμα"
+msgstr "Solving and result"
+
+#: timetabling/templates/timetabling/entry_list.html:12
+#: timetabling/templates/timetabling/entry_place.html:6
+msgid "Χειροκίνητη τοποθέτηση"
+msgstr "Manual placement"
+
+#: timetabling/templates/timetabling/entry_list.html:16
+msgid "Προβολή σε πλέγμα"
+msgstr "View as grid"
+
+#: timetabling/templates/timetabling/entry_list.html:29
+msgid "Δεν μπορεί να οριστικοποιηθεί"
+msgstr "Cannot be finalized"
+
+#: timetabling/templates/timetabling/entry_list.html:35
+msgid "Πριν τρέξεις τον solver"
+msgstr "Before you run the solver"
+
+#: timetabling/templates/timetabling/entry_list.html:37
+msgid ""
+"Δεν έχουν υποβάλει διαθεσιμότητα (ο solver τους θεωρεί πάντα διαθέσιμους):"
+msgstr ""
+"Have not submitted availability (the solver treats them as always "
+"available):"
+
+#: timetabling/templates/timetabling/entry_list.html:40
+msgid "Δεν υπάρχει δυνατή τοποθέτηση για:"
+msgstr "No possible placement for:"
+
+#: timetabling/templates/timetabling/entry_list.html:52
+msgid "τοποθετημένα"
+msgstr "placed"
+
+#: timetabling/templates/timetabling/entry_list.html:56
+msgid "κλειδωμένα"
+msgstr "locked"
+
+#: timetabling/templates/timetabling/entry_list.html:63
+msgid "Όριο χρόνου (δευτ.)"
+msgstr "Time limit (sec.)"
+
+#: timetabling/templates/timetabling/entry_list.html:69
+msgid ""
+"Περισσότερος χρόνος μπορεί να δώσει καλύτερο πρόγραμμα. Οι κλειδωμένες "
+"τοποθετήσεις δεν μετακινούνται."
+msgstr ""
+"More time may give a better schedule. Locked placements are not moved."
+
+#: timetabling/templates/timetabling/entry_list.html:71
+msgid ""
+"Το πρόγραμμα είναι δημοσιευμένο και δεν επιτρέπονται αλλαγές. Για να "
+"ξαναλύσεις, κάνε πρώτα «Επαναφορά σε έλεγχο»."
+msgstr ""
+"The schedule is published and changes are not allowed. To solve again, first"
+" use “Back to review”."
+
+#: timetabling/templates/timetabling/entry_list.html:79
+msgid "Επόμενο βήμα"
+msgstr "Next step"
+
+#: timetabling/templates/timetabling/entry_list.html:86
+msgid ""
+"Κλείνει η συλλογή δηλώσεων και ξεκινά ο τελικός έλεγχος του αποτελέσματος."
+msgstr ""
+"The declaration collection closes and the final review of the result begins."
+
+#: timetabling/templates/timetabling/entry_list.html:91
+msgid "Οριστικοποίηση"
+msgstr "Finalize"
+
+#: timetabling/templates/timetabling/entry_list.html:93
+msgid ""
+"Γίνεται ορατό σε διδάσκοντες και γραμματείες προγραμμάτων και στέλνεται "
+"email στους διδάσκοντες."
+msgstr ""
+"It becomes visible to instructors and program secretariats, and an email is "
+"sent to the instructors."
+
+#: timetabling/templates/timetabling/entry_list.html:98
+msgid "Επαναφορά σε έλεγχο"
+msgstr "Back to review"
+
+#: timetabling/templates/timetabling/entry_list.html:100
+msgid ""
+"Κρύβεται από διδάσκοντες και γραμματείες προγραμμάτων μέχρι να "
+"ξαναοριστικοποιηθεί."
+msgstr ""
+"It is hidden from instructors and program secretariats until it is finalized"
+" again."
+
+#: timetabling/templates/timetabling/entry_list.html:110
+msgid "Ο solver τρέχει. Η σελίδα ανανεώνεται αυτόματα."
+msgstr "The solver is running. The page refreshes automatically."
+
+#: timetabling/templates/timetabling/entry_list.html:115
+msgid "Τελευταία εκτέλεση"
+msgstr "Last run"
+
+#: timetabling/templates/timetabling/entry_list.html:116
+msgid "Τιμή στόχου"
+msgstr "Objective value"
+
+#: timetabling/templates/timetabling/entry_list.html:134
+msgid "Παραβιάσεις"
+msgstr "Violations"
+
+#: timetabling/templates/timetabling/entry_list.html:138
+msgid "Ο ανεξάρτητος έλεγχος δεν βρήκε παραβιάσεις."
+msgstr "The independent check found no violations."
+
+#: timetabling/templates/timetabling/entry_list.html:147
+#: timetabling/templates/timetabling/entry_list.html:151
+msgid "Όλα"
+msgstr "All"
+
+#: timetabling/templates/timetabling/entry_list.html:155
+#: timetabling/templates/timetabling/entry_list.html:244
+msgid "επιλεγμένα"
+msgstr "selected"
+
+#: timetabling/templates/timetabling/entry_list.html:156
+msgid "Κλείδωμα επιλεγμένων"
+msgstr "Lock selected"
+
+#: timetabling/templates/timetabling/entry_list.html:157
+msgid "Ξεκλείδωμα επιλεγμένων"
+msgstr "Unlock selected"
+
+#: timetabling/templates/timetabling/entry_list.html:160
+msgid ""
+"Φίλτραρε με πρόγραμμα, εξάμηνο ή αναζήτηση και πάτα το τετραγωνάκι στην "
+"κεφαλίδα για να επιλέξεις όλες τις γραμμές που φαίνονται· μετά κλείδωσέ τες "
+"με ένα κλικ."
+msgstr ""
+"Filter by program, semester or search, then tick the box in the header to "
+"select all visible rows; then lock them with one click."
+
+#: timetabling/templates/timetabling/entry_list.html:168
+msgid "Επιλογή όλων που φαίνονται"
+msgstr "Select all visible"
+
+#: timetabling/templates/timetabling/entry_list.html:170
+#: timetabling/views/exports.py:114
+msgid "Ώρα"
+msgstr "Time"
+
+#: timetabling/templates/timetabling/entry_list.html:173
+#: timetabling/templates/timetabling/session_list.html:62
+msgid "Εξ."
+msgstr "Sem."
+
+#: timetabling/templates/timetabling/entry_list.html:175
+#: timetabling/templates/timetabling/session_list.html:64
+#: timetabling/views/exports.py:119
+msgid "Είδος"
+msgstr "Type"
+
+#: timetabling/templates/timetabling/entry_list.html:177
+msgid "Ενέργειες"
+msgstr "Actions"
+
+#: timetabling/templates/timetabling/entry_list.html:195
+msgid "Μετακίνηση χειροκίνητα"
+msgstr "Move manually"
+
+#: timetabling/templates/timetabling/entry_list.html:200
+msgid "Κλειδωμένη: πάτα για ξεκλείδωμα"
+msgstr "Locked: click to unlock"
+
+#: timetabling/templates/timetabling/entry_list.html:200
+msgid "Πάτα για κλείδωμα στη θέση της"
+msgstr "Click to lock in place"
+
+#: timetabling/templates/timetabling/entry_list.html:258
+msgid "Επίλεξε πρώτα τουλάχιστον μία γραμμή."
+msgstr "Select at least one row first."
+
+#: timetabling/templates/timetabling/entry_list.html:268
+msgid ""
+"Δεν υπάρχει ακόμη αποτέλεσμα. Πάτα «Δημιουργία προγράμματος» για να τρέξει ο"
+" solver, ή τοποθέτησε χειροκίνητα όσες συνεδρίες θέλεις."
+msgstr ""
+"There is no result yet. Press “Create schedule” to run the solver, or place "
+"as many sessions as you like manually."
+
+#: timetabling/templates/timetabling/entry_place.html:13
+msgid ""
+"Διάλεξε συνεδρία, ημέρα και ώρα έναρξης και αίθουσα. Η τοποθέτηση ελέγχεται "
+"με τους κανόνες του solver και κλειδώνεται· όταν ξανατρέξει ο solver, τα "
+"υπόλοιπα τοποθετούνται γύρω της."
+msgstr ""
+"Choose a session, a day and start time, and a room. The placement is checked"
+" against the solver's rules and locked; when the solver runs again, the rest"
+" are placed around it."
+
+#: timetabling/templates/timetabling/entry_place.html:20
+msgid "Η τοποθέτηση δεν είναι δυνατή"
+msgstr "The placement is not possible"
+
+#: timetabling/templates/timetabling/entry_place.html:34
+msgid "Τοποθέτηση και κλείδωμα"
+msgstr "Place and lock"
+
+#: timetabling/templates/timetabling/schedule.html:14
+msgid "Λήψη του πίνακα που βλέπεις σε Excel"
+msgstr "Download the table you are viewing as Excel"
+
+#: timetabling/templates/timetabling/schedule.html:19
+msgid "Λήψη του πίνακα που βλέπεις σε PDF"
+msgstr "Download the table you are viewing as PDF"
+
+#: timetabling/templates/timetabling/schedule.html:29
+msgid ""
+"Το πρόγραμμα δεν έχει δημοσιευτεί και το βλέπει μόνο η γραμματεία τμήματος."
+msgstr ""
+"The schedule has not been published and is only visible to the department "
+"secretariat."
+
+#: timetabling/templates/timetabling/schedule.html:34
+msgid "Εμφάνιση ανά"
+msgstr "Show by"
+
+#: timetabling/templates/timetabling/schedule.html:57
+msgid "Μη διαθέσιμο slot"
+msgstr "Unavailable slot"
+
+#: timetabling/templates/timetabling/schedule.html:58
+msgid "Εκτός ωραρίου"
+msgstr "Outside hours"
+
+#: timetabling/templates/timetabling/schedule.html:59
+msgid "συνέχεια της διάλεξης/εργαστηρίου από την προηγούμενη ώρα"
+msgstr "continuation of the lecture/lab from the previous hour"
+
+#: timetabling/templates/timetabling/schedule.html:63
+msgid "Δεν υπάρχει αποτέλεσμα για προβολή."
+msgstr "There is no result to display."
+
+#: timetabling/templates/timetabling/schedule.html:65
+msgid "Τρέξε τον solver"
+msgstr "Run the solver"
+
+#: timetabling/templates/timetabling/session_list.html:17
+msgid "Συγχρονισμός με τα μαθήματα"
+msgstr "Sync with courses"
+
+#: timetabling/templates/timetabling/session_list.html:27
+msgid ""
+"Συγχρονισμός: δημιουργεί από τα μαθήματα τις διαλέξεις και τα εργαστήρια που"
+" πρέπει να τοποθετηθούν στο ωρολόγιο. Τον ξανακάνεις όταν αλλάξουν τα "
+"μαθήματα."
+msgstr ""
+"Sync: creates from the courses the lectures and labs that must be placed in "
+"the timetable. Run it again when the courses change."
+
+#: timetabling/templates/timetabling/session_list.html:28
+msgid ""
+"Ορισμός: διάλεξε ποιος διδάσκει κάθε διάλεξη/εργαστήριο, μόνο από όσους "
+"έχουν ανατεθεί στο μάθημα."
+msgstr ""
+"Set: choose who teaches each lecture/lab, only among those assigned to the "
+"course."
+
+#: timetabling/templates/timetabling/session_list.html:29
+msgid ""
+"Οι διάλεξεις χωρίς διδάσκοντα (κίτρινες γραμμές) δεν θα ληφθούν υπόψη στη "
+"διαθεσιμότητα και θα εμφανιστούν στα προβλήματα."
+msgstr ""
+"Lectures without an instructor (yellow rows) are not taken into account for "
+"availability and will appear in the problems."
+
+#: timetabling/templates/timetabling/session_list.html:38
+msgid "Ο συγχρονισμός ολοκληρώθηκε"
+msgstr "Sync completed"
+
+#: timetabling/templates/timetabling/session_list.html:39
+msgid "νέες"
+msgstr "new"
+
+#: timetabling/templates/timetabling/session_list.html:40
+msgid "ενημερώθηκαν"
+msgstr "updated"
+
+#: timetabling/templates/timetabling/session_list.html:41
+msgid "διαγράφηκαν"
+msgstr "deleted"
+
+#: timetabling/templates/timetabling/session_list.html:47
+msgid "Προβλήματα που πρέπει να λυθούν πριν τον solver"
+msgstr "Problems to resolve before the solver"
+
+#: timetabling/templates/timetabling/session_list.html:51
+msgid "και ακόμη"
+msgstr "and"
+
+#: timetabling/templates/timetabling/session_list.html:54
+msgid "Δεν βρέθηκαν προβλήματα."
+msgstr "No problems found."
+
+#: timetabling/templates/timetabling/session_list.html:65
+msgid "Ομάδα"
+msgstr "Group"
+
+#: timetabling/templates/timetabling/session_list.html:66
+msgid "Διάρκεια"
+msgstr "Duration"
+
+#: timetabling/templates/timetabling/session_list.html:82
+msgid "Δεν έχουν οριστεί"
+msgstr "Not set"
+
+#: timetabling/templates/timetabling/session_list.html:86
+msgid "Ορισμός διδασκόντων"
+msgstr "Set instructors"
+
+#: timetabling/templates/timetabling/session_list.html:87
+msgid "Ορισμός"
+msgstr "Set"
+
+#: timetabling/templates/timetabling/session_list.html:111
+msgid ""
+"Δεν υπάρχουν ακόμη διαλέξεις ή εργαστήρια. Πάτησε «Συγχρονισμός με τα "
+"μαθήματα» για να δημιουργηθούν."
+msgstr ""
+"There are no lectures or labs yet. Press “Sync with courses” to create them."
+
+#: timetabling/templates/timetabling/timetable_detail.html:29
+msgid "Στοιχεία περιόδου"
+msgstr "Period details"
+
+#: timetabling/templates/timetabling/timetable_detail.html:32
+msgid "Διάρκεια slot"
+msgstr "Slot duration"
+
+#: timetabling/templates/timetabling/timetable_detail.html:33
+#: timetabling/views/timetables.py:55
+msgid "Αριθμός slots"
+msgstr "Number of slots"
+
+#: timetabling/templates/timetabling/timetable_detail.html:37
+msgid "Επεξεργασία στοιχείων"
+msgstr "Edit details"
+
+#: timetabling/templates/timetabling/timetable_detail.html:43
+msgid "Πώς δουλεύει η διαδικασία"
+msgstr "How the process works"
+
+#: timetabling/templates/timetabling/timetable_detail.html:45
+msgid "Ρύθμιση: όρισε slots και κανόνες ωραρίου (tab «Ωράριο και κανόνες»)."
+msgstr "Setup: define slots and hour rules (tab “Hours and rules”)."
+
+#: timetabling/templates/timetabling/timetable_detail.html:46
+msgid ""
+"Δεδομένα: συμπλήρωσε τους φοιτητές ανά εξάμηνο και τους διδάσκοντες των "
+"μαθημάτων."
+msgstr ""
+"Data: enter the students per semester and the instructors of the courses."
+
+#: timetabling/templates/timetabling/timetable_detail.html:47
+msgid ""
+"Δηλώσεις: άνοιξε τις δηλώσεις ώστε οι διδάσκοντες να δηλώσουν διαθεσιμότητα."
+msgstr ""
+"Declarations: open the declarations so that instructors can state their "
+"availability."
+
+#: timetabling/templates/timetabling/timetable_detail.html:48
+msgid "Επίλυση: τρέξε τον solver και έλεγξε το αποτέλεσμα."
+msgstr "Solving: run the solver and check the result."
+
+#: timetabling/templates/timetabling/timetable_detail.html:49
+msgid ""
+"Δημοσίευση: μόλις οριστικοποιήσεις, το πρόγραμμα γίνεται ορατό σε "
+"διδάσκοντες και γραμματείες προγραμμάτων."
+msgstr ""
+"Publishing: once you finalize, the schedule becomes visible to instructors "
+"and program secretariats."
+
+#: timetabling/templates/timetabling/timetable_detail.html:51
+msgid "Μέχρι τη δημοσίευση το πρόγραμμα το βλέπει μόνο η γραμματεία τμήματος."
+msgstr ""
+"Until it is published, the schedule is only visible to the department "
+"secretariat."
+
+#: timetabling/templates/timetabling/timetable_detail.html:58
+msgid "Ωράριο (slots)"
+msgstr "Hours (slots)"
+
+#: timetabling/templates/timetabling/timetable_detail.html:71
+msgid "Διαγραφή όλων"
+msgstr "Delete all"
+
+#: timetabling/templates/timetabling/timetable_detail.html:106
+msgid ""
+"Δεν υπάρχουν slots. Δημιούργησε πρώτα το ωράριο, αλλιώς ο solver δεν έχει "
+"πού να τοποθετήσει μαθήματα."
+msgstr ""
+"There are no slots. Create the hours first, otherwise the solver has nowhere"
+" to place courses."
+
+#: timetabling/templates/timetabling/timetable_detail.html:109
+msgid "Κανόνες ωραρίου"
+msgstr "Hour rules"
+
+#: timetabling/templates/timetabling/timetable_detail.html:112
+msgid "Νέος κανόνας"
+msgstr "New rule"
+
+#: timetabling/templates/timetabling/timetable_detail.html:118
+msgid "Στόχος"
+msgstr "Target"
+
+#: timetabling/templates/timetabling/timetable_detail.html:120
+msgid "Ώρες"
+msgstr "Hours"
+
+#: timetabling/templates/timetabling/timetable_detail.html:140
+msgid ""
+"Δεν υπάρχουν κανόνες: επιτρέπονται όλα τα slots για όλα τα προγράμματα."
+msgstr "There are no rules: all slots are allowed for all programs."
+
+#: timetabling/templates/timetabling/timetable_detail.html:144
+msgid ""
+"Ο solver χρειάζεται να ξέρει πόσοι φοιτητές παρακολουθούν κάθε εξάμηνο (για "
+"να διαλέξει αίθουσα με αρκετές θέσεις) και ποιοι διδάσκουν κάθε μάθημα."
+msgstr ""
+"The solver needs to know how many students attend each semester (to pick a "
+"room with enough seats) and who teaches each course."
+
+#: timetabling/templates/timetabling/timetable_detail.html:155
+msgid "εξάμηνα συμπληρωμένα"
+msgstr "semesters filled in"
+
+#: timetabling/templates/timetabling/timetable_detail.html:157
+msgid "Αν λείπει κάποιο, ο solver δεν ξεκινά."
+msgstr "If any is missing, the solver will not start."
+
+#: timetabling/templates/timetabling/timetable_detail.html:159
+msgid "Συμπλήρωση"
+msgstr "Fill in"
+
+#: timetabling/templates/timetabling/timetable_detail.html:167
+msgid "διαλέξεις/εργαστήρια"
+msgstr "lectures/labs"
+
+#: timetabling/templates/timetabling/timetable_detail.html:169
+msgid ""
+"Κάνε συγχρονισμό για να δημιουργηθούν από τα μαθήματα και όρισε ποιος "
+"διδάσκει κάθε μία."
+msgstr ""
+"Run the sync to create them from the courses, and set who teaches each one."
+
+#: timetabling/templates/timetabling/timetable_detail.html:171
+#: timetabling/views/availability.py:49 timetabling/views/sessions.py:33
+msgid "Άνοιγμα"
+msgstr "Open"
+
+#: timetabling/templates/timetabling/timetable_detail.html:178
+msgid ""
+"Οι διδάσκοντες δηλώνουν σε ποια slots μπορούν και ποια προτιμούν. Ο solver "
+"σέβεται τις δηλώσεις όσων έχουν υποβάλει."
+msgstr ""
+"Instructors state which slots they can teach in and which they prefer. The "
+"solver respects the declarations of those who have submitted."
+
+#: timetabling/templates/timetabling/timetable_detail.html:182
+msgid ""
+"Θα σταλεί email σε όλους τους διδάσκοντες και το ωράριο θα κλειδώσει. "
+"Συνέχεια;"
+msgstr ""
+"An email will be sent to all instructors and the hours will be locked. "
+"Continue?"
+
+#: timetabling/templates/timetabling/timetable_detail.html:185
+msgid "Άνοιγμα δηλώσεων"
+msgstr "Open declarations"
+
+#: timetabling/templates/timetabling/timetable_detail.html:191
+msgid ""
+"Οι διδάσκοντες δεν θα μπορούν πλέον να αλλάξουν τις δηλώσεις τους. Συνέχεια;"
+msgstr ""
+"Instructors will no longer be able to change their declarations. Continue?"
+
+#: timetabling/templates/timetabling/timetable_detail.html:194
+msgid "Κλείσιμο δηλώσεων"
+msgstr "Close declarations"
+
+#: timetabling/templates/timetabling/timetable_detail.html:198
+msgid "Θα σταλεί υπενθύμιση σε όσους δεν έχουν υποβάλει. Συνέχεια;"
+msgstr "A reminder will be sent to those who have not submitted. Continue?"
+
+#: timetabling/templates/timetabling/timetable_detail.html:201
+msgid "Αποστολή υπενθύμισης"
+msgstr "Send reminder"
+
+#: timetabling/templates/timetabling/timetable_detail.html:207
+msgid ""
+"Με το «Άνοιγμα δηλώσεων» στέλνεται email στους διδάσκοντες και το ωράριο "
+"κλειδώνει (το μπλοκάρισμα slots παραμένει)."
+msgstr ""
+"“Open declarations” sends an email to the instructors and locks the hours "
+"(blocking slots remains possible)."
+
+#: timetabling/templates/timetabling/timetable_detail.html:210
+msgid "από"
+msgstr "of"
+
+#: timetabling/templates/timetabling/timetable_detail.html:210
+msgid "διδάσκοντες έχουν υποβάλει."
+msgstr "instructors have submitted."
+
+#: timetabling/templates/timetabling/timetable_detail.html:214
+msgid "Διδάσκων"
+msgstr "Instructor"
+
+#: timetabling/templates/timetabling/timetable_detail.html:217
+msgid "Σχόλιο"
+msgstr "Comment"
+
+#: timetabling/templates/timetabling/timetable_detail.html:232
+msgid "Οι διδάσκοντες εμφανίζονται μόλις ανοίξουν οι δηλώσεις."
+msgstr "Instructors appear as soon as the declarations open."
+
+#: timetabling/templates/timetabling/timetable_detail.html:236
+msgid ""
+"Εδώ τρέχεις τον solver, κλειδώνεις τοποθετήσεις που θες να μείνουν, ελέγχεις"
+" το αποτέλεσμα και δημοσιεύεις."
+msgstr ""
+"Here you run the solver, lock the placements you want to keep, check the "
+"result and publish."
+
+#: timetabling/templates/timetabling/timetable_detail.html:241
+msgid "διαλέξεις/εργαστήρια τοποθετημένα"
+msgstr "lectures/labs placed"
+
+#: timetabling/templates/timetabling/timetable_detail.html:244
+msgid "Ο solver τρέχει αυτή τη στιγμή."
+msgstr "The solver is running right now."
+
+#: timetabling/templates/timetabling/timetable_detail.html:247
+msgid "Άνοιγμα αποτελέσματος και solver"
+msgstr "Open result and solver"
+
+#: timetabling/views/availability.py:51
+msgid "Δεν υπάρχει περίοδος ωρολογίου στην οποία να συμμετέχετε."
+msgstr "There is no timetable period in which you participate."
+
+#: timetabling/views/availability.py:143
+msgid ""
+"Πάτησε ένα κελί για να αλλάξει: ✓ διαθέσιμος/η, ★ προτιμώ, χωρίς σήμανση = "
+"δεν είμαι διαθέσιμος/η. Τα γκρι κελιά δεν χρησιμοποιούνται για τα μαθήματά "
+"σου."
+msgstr ""
+"Click a cell to change it: ✓ available, ★ preferred, no mark = not "
+"available. Grey cells are not used for your courses."
+
+#: timetabling/views/availability.py:148
+msgid ""
+"Η συλλογή δηλώσεων δεν είναι ανοιχτή: δεν μπορείς να αλλάξεις τη δήλωσή σου."
+msgstr ""
+"The declaration collection is not open: you cannot change your declaration."
+
+#: timetabling/views/availability.py:151
+msgid "Δεν έχετε ενεργά μαθήματα σε αυτή την περίοδο."
+msgstr "You have no active courses in this period."
+
+#: timetabling/views/availability.py:179
+msgid ""
+"Δεν έχετε επιλέξει κανένα slot διαθεσιμότητας. Επιλέξτε τουλάχιστον ένα πριν"
+" την υποβολή."
+msgstr ""
+"You have not selected any availability slot. Select at least one before "
+"submitting."
+
+#: timetabling/views/availability.py:193
+msgid ""
+"Η δήλωση δεν υποβλήθηκε: οι ώρες που διάλεξες δεν αρκούν για τα μαθήματά "
+"σου. Το πρόχειρο μπορείς να το αποθηκεύσεις κανονικά."
+msgstr ""
+"The declaration was not submitted: the hours you chose are not enough for "
+"your courses. You can still save the draft."
+
+#: timetabling/views/availability.py:220
+msgid ""
+"Η δήλωση υποβλήθηκε. Μπορείς να την αλλάξεις μέχρι να κλείσει η συλλογή."
+msgstr ""
+"The declaration was submitted. You can change it until the collection "
+"closes."
+
+#: timetabling/views/availability.py:224
+msgid ""
+"Το πρόχειρο αποθηκεύτηκε, αλλά η δήλωση δεν έχει υποβληθεί. Πάτησε «Υποβολή»"
+" για να ληφθεί υπόψη."
+msgstr ""
+"The draft was saved, but the declaration has not been submitted. Press "
+"“Submit” for it to be taken into account."
+
+#: timetabling/views/common.py:25
+#, python-format
+msgid "Στάλθηκαν %(n)s email."
+msgstr "%(n)s emails were sent."
+
+#: timetabling/views/common.py:27
+#, python-format
+msgid "Χωρίς διεύθυνση email: %(n)s."
+msgstr "Without an email address: %(n)s."
+
+#: timetabling/views/exports.py:69
+msgid "Πλέγμα"
+msgstr "Grid"
+
+#: timetabling/views/exports.py:110
+msgid "Λίστα"
+msgstr "List"
+
+#: timetabling/views/rooms.py:20 timetabling/views/rooms.py:37
+msgid "Νέα αίθουσα"
+msgstr "New room"
+
+#: timetabling/views/rooms.py:23
+msgid "Δεν έχουν καταχωρηθεί αίθουσες"
+msgstr "No rooms have been registered"
+
+#: timetabling/views/rooms.py:28
+msgid "Χωρητικότητα"
+msgstr "Capacity"
+
+#: timetabling/views/rooms.py:44
+msgid "Στοιχεία αίθουσας"
+msgstr "Room details"
+
+#: timetabling/views/schedule.py:29
+msgid "Ανά εξάμηνο"
+msgstr "By semester"
+
+#: timetabling/views/schedule.py:30
+msgid "Ανά αίθουσα"
+msgstr "By room"
+
+#: timetabling/views/schedule.py:31
+msgid "Ανά διδάσκοντα"
+msgstr "By instructor"
+
+#: timetabling/views/schedule.py:119
+msgid ""
+"Διάλεξε περίοδο για να δεις το πρόγραμμα ανά εξάμηνο, αίθουσα ή διδάσκοντα. "
+"Φαίνονται και τα μη δημοσιευμένα."
+msgstr ""
+"Choose a period to see the schedule by semester, room or instructor. "
+"Unpublished ones are also shown."
+
+#: timetabling/views/schedule.py:122
+msgid "Εδώ φαίνονται τα δημοσιευμένα ωρολόγια των προγραμμάτων σου."
+msgstr "Here you can see the published timetables of your programs."
+
+#: timetabling/views/schedule.py:125
+msgid "Δεν υπάρχουν ωρολόγια. Δημιούργησε ένα από τις «Περιόδους ωρολογίου»."
+msgstr "There are no timetables. Create one under “Timetable periods”."
+
+#: timetabling/views/schedule.py:127
+msgid "Δεν έχει δημοσιευτεί ακόμη ωρολόγιο πρόγραμμα."
+msgstr "No timetable has been published yet."
+
+#: timetabling/views/schedule.py:156
+msgid "εξάμηνο"
+msgstr "semester"
+
+#: timetabling/views/schedule.py:259
+msgid "Εδώ φαίνονται τα δημοσιευμένα ωρολόγια στα οποία διδάσκεις."
+msgstr "Here you can see the published timetables in which you teach."
+
+#: timetabling/views/schedule.py:262
+msgid "Δεν έχει δημοσιευτεί ακόμη ωρολόγιο με διδασκαλίες σου."
+msgstr "No timetable with your teaching has been published yet."
+
+#: timetabling/views/sessions.py:27
+msgid "Διδάσκοντες μαθημάτων ανά περίοδο"
+msgstr "Course instructors by period"
+
+#: timetabling/views/sessions.py:35
+msgid "Δεν υπάρχουν περίοδοι ωρολογίου"
+msgstr "There are no timetable periods"
+
+#: timetabling/views/sessions.py:76
+msgid ""
+"Οι διαλέξεις και τα εργαστήρια θα δημιουργηθούν, θα ενημερωθούν ή θα "
+"διαγραφούν ώστε να ταιριάζουν με τα μαθήματα. Αν υπάρχει ήδη αποτέλεσμα, "
+"ίσως χρειαστεί να ξανατρέξεις τον solver. Συνέχεια;"
+msgstr ""
+"Lectures and labs will be created, updated or deleted to match the courses. "
+"If a result already exists, you may need to run the solver again. Continue?"
+
+#: timetabling/views/sessions.py:105
+msgid "Διδάσκοντες διάλεξης/εργαστηρίου"
+msgstr "Instructors of the lecture/lab"
+
+#: timetabling/views/sessions.py:109
+msgid "Οι διδάσκοντες αποθηκεύτηκαν."
+msgstr "The instructors were saved."
+
+#: timetabling/views/solving.py:37
+msgid "Ο solver ξεκίνησε. Η σελίδα ανανεώνεται αυτόματα μέχρι να τελειώσει."
+msgstr ""
+"The solver has started. The page refreshes automatically until it finishes."
+
+#: timetabling/views/solving.py:82
+msgid "Νέα δημιουργία"
+msgstr "Regenerate"
+
+#: timetabling/views/solving.py:82
+msgid "Δημιουργία προγράμματος"
+msgstr "Generate schedule"
+
+#: timetabling/views/solving.py:86
+msgid ""
+"Θα δημιουργηθεί νέο πρόγραμμα. Οι κλειδωμένες διαλέξεις θα μείνουν ακριβώς "
+"στη θέση τους και οι υπόλοιπες θα τοποθετηθούν ξανά. Συνέχεια;"
+msgstr ""
+"A new schedule will be generated. Locked lectures will stay exactly in place"
+" and the rest will be placed again. Continue?"
+
+#: timetabling/views/solving.py:96
+msgid ""
+"Δημιουργία / Νέα δημιουργία: ο solver τοποθετεί όλες τις διαλέξεις που δεν "
+"είναι κλειδωμένες."
+msgstr ""
+"Generate / Regenerate: the solver places all lectures that are not locked."
+
+#: timetabling/views/solving.py:102
+msgid ""
+"Όριο χρόνου: μέγιστος χρόνος αναζήτησης σε δευτερόλεπτα. Περισσότερος χρόνος"
+" μπορεί να δώσει καλύτερο πρόγραμμα."
+msgstr ""
+"Time limit: maximum search time in seconds. More time may give a better "
+"schedule."
+
+#: timetabling/views/solving.py:108
+msgid ""
+"Κλειδαριά: η διάλεξη/το εργαστήριο μένει στην ίδια ημέρα, ώρα και αίθουσα "
+"όταν ξανατρέξει ο solver."
+msgstr ""
+"Lock: the lecture/lab stays on the same day, time and room when the solver "
+"runs again."
+
+#: timetabling/views/solving.py:111
+msgid "Ξεκλείδωτη: ο solver μπορεί να τη μετακινήσει."
+msgstr "Unlocked: the solver may move it."
+
+#: timetabling/views/solving.py:115
+msgid ""
+"Έλεγχος: μετά από κάθε λύση ένας ανεξάρτητος έλεγχος επιβεβαιώνει ότι δεν "
+"παραβιάζεται κανένας κανόνας."
+msgstr ""
+"Check: after each solution an independent check confirms that no rule is "
+"violated."
+
+#: timetabling/views/solving.py:121
+msgid ""
+"Κατάσταση: Προς έλεγχο → Οριστικοποίηση. Μόνο το δημοσιευμένο πρόγραμμα το "
+"βλέπουν διδάσκοντες και γραμματείες προγραμμάτων."
+msgstr ""
+"Status: For review → Finalize. Only the published schedule is visible to "
+"instructors and program secretariats."
+
+#: timetabling/views/solving.py:133
+msgid ""
+"Το ωρολόγιο περνά σε κατάσταση ελέγχου και η συλλογή δηλώσεων κλείνει. "
+"Συνέχεια;"
+msgstr ""
+"The timetable moves to review and the declaration collection closes. "
+"Continue?"
+
+#: timetabling/views/solving.py:136
+msgid ""
+"Το πρόγραμμα γίνεται οριστικό και εμφανίζεται στις γραμματείες προγραμμάτων "
+"και στους διδάσκοντες. Συνέχεια;"
+msgstr ""
+"The schedule becomes final and appears to the program secretariats and the "
+"instructors. Continue?"
+
+#: timetabling/views/solving.py:139
+msgid ""
+"Το πρόγραμμα θα κρυφτεί από διδάσκοντες και γραμματείες προγραμμάτων. "
+"Συνέχεια;"
+msgstr ""
+"The schedule will be hidden from instructors and program secretariats. "
+"Continue?"
+
+#: timetabling/views/solving.py:176
+#, python-format
+msgid "Κλειδώθηκαν %(n)s τοποθετήσεις."
+msgstr "%(n)s placements locked."
+
+#: timetabling/views/solving.py:178
+#, python-format
+msgid "Ξεκλειδώθηκαν %(n)s τοποθετήσεις."
+msgstr "%(n)s placements unlocked."
+
+#: timetabling/views/solving.py:226
+msgid "Ο solver τρέχει αυτή τη στιγμή. Δοκίμασε ξανά όταν τελειώσει."
+msgstr "The solver is running right now. Try again when it has finished."
+
+#: timetabling/views/solving.py:263
+#, python-format
+msgid ""
+"Η συνεδρία «%(session)s» τοποθετήθηκε και κλειδώθηκε: %(slot)s, %(room)s."
+msgstr "Session “%(session)s” was placed and locked: %(slot)s, %(room)s."
+
+#: timetabling/views/timetables.py:41
+msgid "Νέα περίοδος"
+msgstr "New period"
+
+#: timetabling/views/timetables.py:46
+msgid "Διαχείριση"
+msgstr "Manage"
+
+#: timetabling/views/timetables.py:48
+msgid "Δεν έχει δημιουργηθεί καμία περίοδος ωρολογίου"
+msgstr "No timetable period has been created"
+
+#: timetabling/views/timetables.py:72
+msgid "Νέα περίοδος ωρολογίου"
+msgstr "New timetable period"
+
+#: timetabling/views/timetables.py:82
+msgid "Γενικά"
+msgstr "General"
+
+#: timetabling/views/timetables.py:83
+msgid "Ωράριο και κανόνες"
+msgstr "Hours and rules"
+
+#: timetabling/views/timetables.py:84
+msgid "Δεδομένα"
+msgstr "Data"
+
+#: timetabling/views/timetables.py:85
+msgid "Δηλώσεις διδασκόντων"
+msgstr "Instructor declarations"
+
+#: timetabling/views/timetables.py:86
+msgid "Επίλυση και δημοσίευση"
+msgstr "Solving and publishing"
+
+#: timetabling/views/timetables.py:127
+msgid ""
+"Η δημιουργία και η διαγραφή slots κλειδώνουν όταν ανοίξουν οι δηλώσεις. Το "
+"μπλοκάρισμα ενός slot παραμένει διαθέσιμο."
+msgstr ""
+"Creating and deleting slots is locked once the declarations open. Blocking a"
+" slot remains available."
+
+#: timetabling/views/timetables.py:131
+msgid ""
+"Πάτησε ένα slot για να το μπλοκάρεις ή να το ξεμπλοκάρεις. Τα μπλοκαρισμένα "
+"slots (✕) δεν χρησιμοποιούνται από τον solver."
+msgstr ""
+"Click a slot to block or unblock it. Blocked slots (✕) are not used by the "
+"solver."
+
+#: timetabling/views/timetables.py:135
+msgid ""
+"Χωρίς κανόνες επιτρέπονται όλα τα slots. Ο κανόνας ενός προγράμματος "
+"αντικαθιστά τον κανόνα του τύπου του."
+msgstr ""
+"Without rules, all slots are allowed. A program’s rule replaces the rule of "
+"its type."
+
+#: timetabling/views/timetables.py:138
+msgid "Να διαγραφούν όλα τα slots;"
+msgstr "Delete all slots?"
+
+#: timetabling/views/timetables.py:160
+msgid "Στοιχεία ωρολογίου"
+msgstr "Timetable details"
+
+#: timetabling/views/timetables.py:207
+msgid "Τα slots δημιουργήθηκαν."
+msgstr "The slots were created."
+
+#: timetabling/views/timetables.py:221
+msgid "Όλα τα slots διαγράφηκαν."
+msgstr "All slots were deleted."
+
+#: timetabling/views/timetables.py:241
+msgid "Οι δηλώσεις άνοιξαν. Το ωράριο και οι κανόνες κλείδωσαν."
+msgstr "The declarations are open. The hours and rules are locked."
+
+#: timetabling/views/timetables.py:247
+msgid "Οι δηλώσεις έκλεισαν. Μπορείς να προχωρήσεις στην επίλυση."
+msgstr "The declarations are closed. You can proceed to solving."
+
+#: timetabling/views/timetables.py:258
+msgid "Το ωρολόγιο πέρασε σε έλεγχο. Η συλλογή δηλώσεων έκλεισε."
+msgstr "The timetable moved to review. The declaration collection is closed."
+
+#: timetabling/views/timetables.py:270
+msgid "Το πρόγραμμα οριστικοποιήθηκε και είναι πλέον ορατό."
+msgstr "The schedule was finalized and is now visible."
+
+#: timetabling/views/timetables.py:324
+msgid "Νέος κανόνας ωραρίου"
+msgstr "New hour rule"
+
+#: timetabling/views/timetables.py:334
+#, python-format
+msgid "Δημιουργήθηκαν %(n)s κανόνες ωραρίου."
+msgstr "%(n)s hour rules were created."
+
+#: timetabling/views/timetables.py:343
+msgid "Κανόνας ωραρίου"
+msgstr "Hour rule"
+
+#: timetabling/views/timetables.py:401
+msgid "Οι αριθμοί φοιτητών αποθηκεύτηκαν."
+msgstr "The student numbers were saved."
+
+#, fuzzy
+#~ msgid "Αριθμός εργαστηριακών ομάδων"
+#~ msgstr "Number of Weeks"
+
+#~ msgid "Κλείδωμα"
+#~ msgstr "Lock"

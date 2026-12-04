@@ -1,0 +1,259 @@
+{% extends 'myprofile/page.html' %}
+{% load i18n %}
+{% block middle %}
+<div class="mb-3">
+  <h3 class="mb-1">{{ timetable.label }}</h3>
+  <p class="text-muted mb-0">
+    {{ timetable.department }} · <span class="tt-badge tt-badge-info">{{ timetable.status_label }}</span>
+  </p>
+</div>
+
+{% for text in flashes %}
+<div class="alert alert-success" role="alert"><span class="mto">check_circle</span> {{ text }}</div>
+{% endfor %}
+{% if mail_summary %}
+<div class="alert alert-success" role="alert"><span class="mto">mail</span> {{ mail_summary }}</div>
+{% endif %}
+
+<div class="d-flex flex-wrap gap-2 mb-4 pb-3 border-bottom">
+  {% for t in tabs %}
+  <a href="{{ t.url }}" class="btn {% if t.key == tab %}btn-primary{% else %}btn-outline-primary{% endif %}">
+    <span class="mto">{{ t.icon }}</span> {{ t.label }}
+  </a>
+  {% endfor %}
+</div>
+
+{% if tab == 'general' %}
+<div class="row">
+  <div class="col-lg-7">
+    <h5>{% trans 'Στοιχεία περιόδου' %}</h5>
+    <table class="table">
+      <tr><th class="w-50">{% trans 'Τμήμα' %}</th><td>{{ timetable.department }}</td></tr>
+      <tr><th>{% trans 'Διάρκεια slot' %}</th><td>{{ timetable.slot_minutes }}′</td></tr>
+      <tr><th>{% trans 'Αριθμός slots' %}</th><td>{{ timetable.slot_count }}</td></tr>
+      <tr><th>{% trans 'Προθεσμία δηλώσεων' %}</th><td>{{ timetable.deadline_text }}</td></tr>
+    </table>
+    <a href="{% url 'timetabling:timetable_update' timetable.pk %}?next={{ timetable_url }}" class="btn btn-secondary">
+      <span class="mto">edit</span> {% trans 'Επεξεργασία στοιχείων' %}
+    </a>
+  </div>
+  <div class="col-lg-5">
+    <div class="card">
+      <div class="card-body">
+        <h6 class="card-title">{% trans 'Πώς δουλεύει η διαδικασία' %}</h6>
+        <ol class="mb-2 ps-3">
+          <li>{% trans 'Ρύθμιση: όρισε slots και κανόνες ωραρίου (tab «Ωράριο και κανόνες»).' %}</li>
+          <li>{% trans 'Δεδομένα: συμπλήρωσε τους φοιτητές ανά εξάμηνο και τους διδάσκοντες των μαθημάτων.' %}</li>
+          <li>{% trans 'Δηλώσεις: άνοιξε τις δηλώσεις ώστε οι διδάσκοντες να δηλώσουν διαθεσιμότητα.' %}</li>
+          <li>{% trans 'Επίλυση: τρέξε τον solver και έλεγξε το αποτέλεσμα.' %}</li>
+          <li>{% trans 'Δημοσίευση: μόλις οριστικοποιήσεις, το πρόγραμμα γίνεται ορατό σε διδάσκοντες και γραμματείες προγραμμάτων.' %}</li>
+        </ol>
+        <p class="text-muted small mb-0">{% trans 'Μέχρι τη δημοσίευση το πρόγραμμα το βλέπει μόνο η γραμματεία τμήματος.' %}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% elif tab == 'setup' %}
+<h5>{% trans 'Ωράριο (slots)' %}</h5>
+<p class="text-muted">{{ slots_hint }}</p>
+{% if slots_locked %}
+<div class="alert alert-secondary"><span class="mto">lock</span> {{ locked_hint }}</div>
+{% else %}
+<div class="d-flex gap-2 mb-3">
+  <a href="{% url 'timetabling:timetable_generate' timetable.pk %}" class="btn btn-primary">
+    <span class="mto">add_circle</span> {% trans 'Δημιουργία slots' %}
+  </a>
+  {% if rows %}
+  <form method="post" action="{% url 'timetabling:timetable_clear' timetable.pk %}" data-confirm="{{ confirm_clear }}">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">
+      <span class="mto">delete_forever</span> {% trans 'Διαγραφή όλων' %}
+    </button>
+  </form>
+  {% endif %}
+</div>
+{% endif %}
+{% if rows %}
+<table class="table table-bordered text-center align-middle">
+  <thead>
+    <tr>
+      <th></th>
+      {% for label in day_labels %}<th>{{ label }}</th>{% endfor %}
+    </tr>
+  </thead>
+  <tbody>
+    {% for row in rows %}
+    <tr>
+      <th>{{ row.time|time:"H:i" }}</th>
+      {% for slot in row.cells %}
+      <td>
+        {% if slot %}
+        <form method="post" action="{% url 'timetabling:slot_toggle' slot.pk %}">
+          {% csrf_token %}
+          <button type="submit" class="btn btn-sm {% if slot.blocked %}btn-secondary{% else %}btn-outline-success{% endif %}">
+            {% if slot.blocked %}✕ {% endif %}{{ slot.label }}
+          </button>
+        </form>
+        {% endif %}
+      </td>
+      {% endfor %}
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<div class="alert alert-warning"><span class="mto">warning</span> {% trans 'Δεν υπάρχουν slots. Δημιούργησε πρώτα το ωράριο, αλλιώς ο solver δεν έχει πού να τοποθετήσει μαθήματα.' %}</div>
+{% endif %}
+
+<h5 class="mt-5">{% trans 'Κανόνες ωραρίου' %}</h5>
+<p class="text-muted">{{ rules_hint }}</p>
+<a href="{% url 'timetabling:window_create' timetable.pk %}" class="btn btn-primary mb-3">
+  <span class="mto">add_circle</span> {% trans 'Νέος κανόνας' %}
+</a>
+{% if windows %}
+<table class="table">
+  <thead>
+    <tr>
+      <th>{% trans 'Στόχος' %}</th>
+      <th>{% trans 'Ημέρα' %}</th>
+      <th>{% trans 'Ώρες' %}</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for w in windows %}
+    <tr>
+      <td>{{ w.target }}</td>
+      <td>{{ w.day_label }}</td>
+      <td>{{ w.hours }}</td>
+      <td class="text-end">
+        <a href="{% url 'timetabling:window_update' w.pk %}?next={{ setup_url }}" class="btn btn-primary btn-sm">
+          <span class="mto">edit</span> {% trans 'Ενημέρωση' %}
+        </a>
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p class="text-muted">{% trans 'Δεν υπάρχουν κανόνες: επιτρέπονται όλα τα slots για όλα τα προγράμματα.' %}</p>
+{% endif %}
+
+{% elif tab == 'data' %}
+<p class="text-muted">{% trans 'Ο solver χρειάζεται να ξέρει πόσοι φοιτητές παρακολουθούν κάθε εξάμηνο (για να διαλέξει αίθουσα με αρκετές θέσεις) και ποιοι διδάσκουν κάθε μάθημα.' %}</p>
+<div class="row g-3">
+  <div class="col-md-6">
+    <div class="card h-100"><div class="card-body">
+      <h6 class="card-title"><span class="mto">groups</span> {% trans 'Φοιτητές ανά εξάμηνο' %}</h6>
+      <p class="mb-2">
+        {% if cohorts_filled >= cohorts_needed %}
+        <span class="tt-badge tt-badge-ok">{{ cohorts_filled }}/{{ cohorts_needed }}</span>
+        {% else %}
+        <span class="tt-badge tt-badge-warn">{{ cohorts_filled }}/{{ cohorts_needed }}</span>
+        {% endif %}
+        {% trans 'εξάμηνα συμπληρωμένα' %}
+      </p>
+      <p class="text-muted small">{% trans 'Αν λείπει κάποιο, ο solver δεν ξεκινά.' %}</p>
+      <a href="{% url 'timetabling:cohort_edit' timetable.pk %}" class="btn btn-primary">
+        <span class="mto">edit</span> {% trans 'Συμπλήρωση' %}
+      </a>
+    </div></div>
+  </div>
+  <div class="col-md-6">
+    <div class="card h-100"><div class="card-body">
+      <h6 class="card-title"><span class="mto">list</span> {% trans 'Διδάσκοντες μαθημάτων' %}</h6>
+      <p class="mb-2">
+        <span class="tt-badge tt-badge-info">{{ sessions_count }}</span> {% trans 'διαλέξεις/εργαστήρια' %}
+      </p>
+      <p class="text-muted small">{% trans 'Κάνε συγχρονισμό για να δημιουργηθούν από τα μαθήματα και όρισε ποιος διδάσκει κάθε μία.' %}</p>
+      <a href="{% url 'timetabling:session_list' timetable.pk %}" class="btn btn-primary">
+        <span class="mto">open_in_new</span> {% trans 'Άνοιγμα' %}
+      </a>
+    </div></div>
+  </div>
+</div>
+
+{% elif tab == 'declarations' %}
+<p class="text-muted">{% trans 'Οι διδάσκοντες δηλώνουν σε ποια slots μπορούν και ποια προτιμούν. Ο solver σέβεται τις δηλώσεις όσων έχουν υποβάλει.' %}</p>
+<div class="d-flex flex-wrap gap-2 mb-3">
+  {% if can_open %}
+  <form method="post" action="{% url 'timetabling:timetable_status' timetable.pk 'collecting' %}"
+        data-confirm="{% trans 'Θα σταλεί email σε όλους τους διδάσκοντες και το ωράριο θα κλειδώσει. Συνέχεια;' %}">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-success">
+      <span class="mto">send</span> {% trans 'Άνοιγμα δηλώσεων' %} ({{ eligible_count }})
+    </button>
+  </form>
+  {% endif %}
+  {% if can_close %}
+  <form method="post" action="{% url 'timetabling:timetable_status' timetable.pk 'draft' %}"
+        data-confirm="{% trans 'Οι διδάσκοντες δεν θα μπορούν πλέον να αλλάξουν τις δηλώσεις τους. Συνέχεια;' %}">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-warning">
+      <span class="mto">lock</span> {% trans 'Κλείσιμο δηλώσεων' %}
+    </button>
+  </form>
+  <form method="post" action="{% url 'timetabling:timetable_remind' timetable.pk %}"
+        data-confirm="{% trans 'Θα σταλεί υπενθύμιση σε όσους δεν έχουν υποβάλει. Συνέχεια;' %}">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-outline-primary">
+      <span class="mto">notifications</span> {% trans 'Αποστολή υπενθύμισης' %}
+    </button>
+  </form>
+  {% endif %}
+</div>
+{% if can_open %}
+<div class="alert alert-info"><span class="mto">info</span> {% blocktrans %}Με το «Άνοιγμα δηλώσεων» στέλνεται email στους διδάσκοντες και το ωράριο κλειδώνει (το μπλοκάρισμα slots παραμένει).{% endblocktrans %}</div>
+{% endif %}
+{% if submissions %}
+<p><strong>{{ submitted_count }}</strong> {% trans 'από' %} {{ submissions|length }} {% trans 'διδάσκοντες έχουν υποβάλει.' %}</p>
+<table class="table">
+  <thead>
+    <tr>
+      <th>{% trans 'Διδάσκων' %}</th>
+      <th>{% trans 'Κατάσταση' %}</th>
+      <th>{% trans 'Υποβλήθηκε' %}</th>
+      <th>{% trans 'Σχόλιο' %}</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for s in submissions %}
+    <tr>
+      <td>{{ s.name }}</td>
+      <td>{{ s.status_label }}</td>
+      <td>{{ s.submitted_text }}</td>
+      <td>{{ s.comment }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p class="text-muted">{% trans 'Οι διδάσκοντες εμφανίζονται μόλις ανοίξουν οι δηλώσεις.' %}</p>
+{% endif %}
+
+{% elif tab == 'solve' %}
+<p class="text-muted">{% trans 'Εδώ τρέχεις τον solver, κλειδώνεις τοποθετήσεις που θες να μείνουν, ελέγχεις το αποτέλεσμα και δημοσιεύεις.' %}</p>
+<div class="card" style="max-width: 32rem;"><div class="card-body">
+  <h6 class="card-title"><span class="mto">calendar_month</span> {% trans 'Αποτέλεσμα' %}</h6>
+  <p class="mb-2">
+    <span class="tt-badge {% if placed_count and placed_count == sessions_count %}tt-badge-ok{% else %}tt-badge-warn{% endif %}">{{ placed_count }}/{{ sessions_count }}</span>
+    {% trans 'διαλέξεις/εργαστήρια τοποθετημένα' %}
+  </p>
+  {% if timetable.solve_running %}
+  <p class="text-muted small"><span class="mto">hourglass_top</span> {% trans 'Ο solver τρέχει αυτή τη στιγμή.' %}</p>
+  {% endif %}
+  <a href="{% url 'timetabling:entry_list' timetable.pk %}" class="btn btn-primary">
+    <span class="mto">open_in_new</span> {% trans 'Άνοιγμα αποτελέσματος και solver' %}
+  </a>
+</div></div>
+{% endif %}
+
+<script>
+  document.querySelectorAll('form[data-confirm]').forEach(function (f) {
+    f.addEventListener('submit', function (e) {
+      if (!confirm(f.dataset.confirm)) e.preventDefault();
+    });
+  });
+</script>
+{% endblock %}

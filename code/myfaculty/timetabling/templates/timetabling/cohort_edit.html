@@ -1,0 +1,72 @@
+{% extends 'myprofile/page.html' %}
+{% load i18n %}
+{% block middle %}
+<div class="mb-2">
+  <h3 class="mb-1">{% trans 'Φοιτητές ανά εξάμηνο' %}</h3>
+  <p class="text-muted mb-0">
+    {{ timetable.label }} · {{ timetable.department }} ·
+    <span class="tt-badge tt-badge-info">{{ timetable.status_label }}</span>
+  </p>
+</div>
+
+<details class="mb-3">
+  <summary class="text-primary" style="cursor: pointer;"><span class="mto">help</span> {% trans 'Βοήθεια' %}</summary>
+  <ul class="mt-2 mb-0 list-unstyled">
+    <li class="mb-1"><span class="mto">groups</span> {% trans 'Γράψε πόσοι φοιτητές αναμένονται σε κάθε εξάμηνο κάθε προγράμματος για αυτή την περίοδο.' %}</li>
+    <li class="mb-1"><span class="mto">meeting_room</span> {% trans 'Ο solver τον χρησιμοποιεί για να διαλέξει αίθουσα με αρκετές θέσεις. Στα εργαστήρια, ο αριθμός μοιράζεται στις ομάδες του μαθήματος.' %}</li>
+    <li class="mb-1"><span class="mto">block</span> {% trans 'Αν αφήσεις κενό, ο solver δεν ξεκινά μέχρι να συμπληρωθεί.' %}</li>
+    <li class="mb-1"><span class="mto">info</span> {% trans 'Εμφανίζονται μόνο τα εξάμηνα που έχουν μαθήματα στο πρόγραμμα σπουδών.' %}</li>
+  </ul>
+</details>
+
+{% for text in flashes %}
+<div class="alert alert-success" role="alert"><span class="mto">check_circle</span> {{ text }}</div>
+{% endfor %}
+
+{% if not editable %}
+<div class="alert alert-secondary" role="alert"><span class="mto">lock</span> {% trans 'Το πρόγραμμα είναι δημοσιευμένο και δεν επιτρέπονται αλλαγές. Κάνε πρώτα «Επαναφορά σε έλεγχο».' %}</div>
+{% elif rows %}
+  {% if missing_count %}
+  <div class="alert alert-warning" role="alert"><span class="mto">warning</span> {% trans 'Λείπει ο αριθμός σε' %} <strong>{{ missing_count }}</strong> {% trans 'εξάμηνα.' %}</div>
+  {% else %}
+  <div class="alert alert-success" role="alert"><span class="mto">check_circle</span> {% trans 'Όλα τα εξάμηνα έχουν συμπληρωθεί.' %}</div>
+  {% endif %}
+{% endif %}
+
+{% if rows %}
+<form method="post">
+  {% csrf_token %}
+  <table class="table align-middle">
+    <thead>
+      <tr>
+        <th>{% trans 'Πρόγραμμα' %}</th>
+        <th>{% trans 'Εξάμηνο' %}</th>
+        <th style="width: 10rem;">{% trans 'Φοιτητές' %}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for r in rows %}
+      <tr {% if r.value == "" %}class="table-warning"{% endif %}>
+        <td>{{ r.program }}</td>
+        <td>{{ r.semester }}</td>
+        <td>
+          <input type="number" name="{{ r.name }}" value="{{ r.value }}" min="0" max="5000"
+                 class="form-control" {% if not editable %}disabled{% endif %}>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% if editable %}
+  <button type="submit" class="btn btn-primary">
+    <span class="mto">save</span> {% trans 'Αποθήκευση' %}
+  </button>
+  {% endif %}
+</form>
+{% else %}
+<div class="alert alert-warning" role="alert">
+  <span class="mto">info</span>
+  {% trans 'Δεν υπάρχουν εξάμηνα με μαθήματα. Έλεγξε ότι τα προγράμματα σπουδών έχουν μαθήματα.' %}
+</div>
+{% endif %}
+{% endblock %}

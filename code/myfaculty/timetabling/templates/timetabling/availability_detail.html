@@ -1,0 +1,196 @@
+{% extends 'myprofile/page.html' %}
+{% load i18n %}
+{% block middle %}
+<style>
+  .av-cell { width: 100%; min-width: 96px; border: 3px solid transparent; border-radius: 6px; padding: 4px 2px; font-size: .85rem; background: #f1f1f1; color: #333; cursor: pointer; opacity: .65; }
+  .av-cell[data-state="1"] { border-color: #2e7d32; opacity: 1; font-weight: 600; }
+  .av-cell[data-state="2"] { border-color: #b8860b; opacity: 1; font-weight: 600; }
+  .av-cell:disabled { cursor: not-allowed; background: #e0e0e0 !important; color: #999; opacity: .5; border-color: transparent; }
+  #av-table[data-editable="0"] .av-cell { cursor: default; }
+  .btn.av-group { font-size: .75rem; padding: 0 6px; }
+  .av-chip { display: inline-block; width: 14px; height: 14px; vertical-align: middle; border-radius: 3px; background: #f1f1f1; }
+  .av-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(0,0,0,.3); vertical-align: middle; }
+  .av-dots { margin-right: 4px; white-space: nowrap; }
+  .av-dots .av-dot + .av-dot { margin-left: 2px; }
+</style>
+
+<div class="mb-2">
+  <h3 class="mb-1">{% trans 'Δήλωση διαθεσιμότητας' %}</h3>
+  <p class="text-muted mb-0">
+    {{ timetable.label }} · {{ timetable.department }} ·
+    {% trans 'Προθεσμία' %}: {{ timetable.deadline_text }} ·
+    {% trans 'Η δήλωσή μου' %}:
+    <span class="tt-badge {% if is_submitted %}tt-badge-ok{% else %}tt-badge-warn{% endif %}">{{ submission.status_label }}</span>
+  </p>
+</div>
+
+{% if error %}
+<div class="alert alert-danger" role="alert"><span class="mto">error</span> {{ error }}
+  {% if error_items %}<ul class="mb-0 mt-2">{% for item in error_items %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}
+</div>
+{% endif %}
+{% if error %}
+<div class="alert alert-danger" role="alert"><span class="mto">error</span> {{ error }}</div>
+{% endif %}
+{% if not editable %}
+<div class="alert alert-warning" role="alert"><span class="mto">lock</span> {{ closed_hint }}</div>
+{% endif %}
+
+{% if no_programs %}
+<div class="alert alert-warning" role="alert"><span class="mto">info</span> {{ no_programs_hint }}</div>
+{% else %}
+<div class="card mb-3">
+  <div class="card-body">
+    <p class="mb-2">{{ hint }}</p>
+    <div class="d-flex flex-wrap gap-3 align-items-center mb-2">
+      <span><span class="av-chip" style="border: 3px solid #2e7d32;"></span> ✓ {% trans 'διαθέσιμος/η' %}</span>
+      <span><span class="av-chip" style="border: 3px solid #b8860b;"></span> ★ {% trans 'προτιμώ' %}</span>
+      <span><span class="av-chip" style="opacity: .65;"></span> {% trans 'δεν είμαι διαθέσιμος/η' %}</span>
+      <span><span class="av-chip" style="background: #e0e0e0;"></span> {% trans 'δεν ισχύει για τα μαθήματά σου' %}</span>
+    </div>
+    {% if legend|length > 1 %}
+    <div class="d-flex flex-wrap gap-3 align-items-center text-muted small">
+      {% trans 'Τελίτσα στο κελί = πρόγραμμα' %}:
+      {% for item in legend %}
+      <span><span class="av-dot" style="background: {{ item.color }};"></span> {{ item.name }}</span>
+      {% endfor %}
+    </div>
+    {% endif %}
+    {% if editable %}
+    <p class="text-muted small mt-2 mb-0">
+      <span class="mto">info</span>
+      {% trans 'Ο solver λαμβάνει υπόψη τη δήλωσή σου μόνο αφού την υποβάλεις. Το «Αποθήκευση» κρατά πρόχειρο.' %}
+    </p>
+    {% endif %}
+  </div>
+</div>
+
+{% if is_submitted and editable %}
+<div class="alert alert-success" role="alert"><span class="mto">check_circle</span> {% trans 'Έχεις υποβάλει δήλωση. Αν την αλλάξεις, πάτησε ξανά «Υποβολή».' %}</div>
+{% endif %}
+
+<form method="post" action="{{ detail_url }}" id="av-form">
+  {% csrf_token %}
+  {% if editable %}
+  <div class="d-flex flex-wrap gap-2 align-items-center mb-2">
+    <button type="button" id="av-all" class="btn btn-outline-success btn-sm">{% trans 'Όλα διαθέσιμα' %}</button>
+    <button type="button" id="av-none" class="btn btn-outline-secondary btn-sm">{% trans 'Καθαρισμός' %}</button>
+    <span class="text-muted ms-2" id="av-count"></span>
+  </div>
+  {% endif %}
+  <table id="av-table" class="table table-bordered text-center align-middle" data-editable="{% if editable %}1{% else %}0{% endif %}">
+    <thead>
+      <tr>
+        <th></th>
+        {% for label in day_labels %}
+        <th>{{ label }}
+          {% if editable %}<button type="button" class="btn btn-outline-secondary av-group av-col" data-col="{{ forloop.counter0 }}" title="{% trans 'Όλη η ημέρα' %}">↕</button>{% endif %}
+        </th>
+        {% endfor %}
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in rows %}
+      <tr>
+        <th>{{ row.time|time:"H:i" }}
+          {% if editable %}<button type="button" class="btn btn-outline-secondary av-group av-row" data-row="{{ forloop.counter0 }}" title="{% trans 'Όλη η ώρα' %}">↔</button>{% endif %}
+        </th>
+        {% for cell in row.cells %}
+        <td>
+          {% if cell %}
+            {% if cell.enabled %}
+                        <button type="button" class="av-cell" data-state="{{ cell.state }}" data-label="{{ cell.slot.label }}" data-row="{{ forloop.parentloop.counter0 }}" data-col="{{ forloop.counter0 }}"><span class="av-dots">{% for c in cell.colors %}<span class="av-dot" style="background:{{ c }}"></span>{% endfor %}</span><span class="av-text">{{ cell.slot.label }}</span></button><input type="hidden" name="slot_{{ cell.slot.pk }}" value="{{ cell.state }}">
+            {% else %}
+            <button type="button" class="av-cell" disabled>{{ cell.slot.label }}</button>
+            {% endif %}
+          {% endif %}
+        </td>
+        {% endfor %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <div class="mb-3">
+    <label for="comment" class="form-label">{% trans 'Σχόλιο προς τη γραμματεία (προαιρετικό)' %}</label>
+    <textarea name="comment" id="comment" class="form-control" rows="3" {% if not editable %}readonly{% endif %}>{{ comment }}</textarea>
+  </div>
+  {% if editable %}
+  <div class="d-flex flex-wrap gap-2 align-items-center">
+    <button type="submit" name="action" value="save" class="btn btn-secondary"><span class="mto">save</span> {% trans 'Αποθήκευση πρόχειρου' %}</button>
+    <button type="submit" name="action" value="submit" class="btn btn-success"
+            data-confirm="{% trans 'Η δήλωση θα υποβληθεί και θα ληφθεί υπόψη από τον solver. Μπορείς να την αλλάξεις μέχρι να κλείσει η συλλογή. Συνέχεια;' %}">
+      <span class="mto">check</span> {% trans 'Υποβολή' %}
+    </button>
+  </div>
+  {% endif %}
+</form>
+
+<script>
+(function () {
+  var table = document.getElementById('av-table');
+  if (!table) return;
+  var editable = table.dataset.editable === '1';
+  var marks = ['', ' ✓', ' ★'];
+  var counter = document.getElementById('av-count');
+  var dirty = false;
+  function cells(selector) {
+    return Array.prototype.slice.call(table.querySelectorAll('.av-cell[data-state]' + selector));
+  }
+  function updateCount() {
+    if (!counter) return;
+    var all = cells('');
+    var avail = all.filter(function (b) { return b.dataset.state !== '0'; }).length;
+    var pref = all.filter(function (b) { return b.dataset.state === '2'; }).length;
+    counter.textContent = '{% trans "Διαθέσιμα" %}: ' + avail + ' · {% trans "Προτιμώ" %}: ' + pref;
+  }
+  function render(btn) {
+    var state = parseInt(btn.dataset.state, 10);
+    btn.querySelector('.av-text').textContent = btn.dataset.label + marks[state];
+    btn.nextElementSibling.value = state;
+  }
+  function setAll(list, state) {
+    list.forEach(function (b) { b.dataset.state = state; render(b); });
+    dirty = true;
+    updateCount();
+  }
+  function toggleGroup(list) {
+    var anyOff = list.some(function (b) { return b.dataset.state === '0'; });
+    setAll(list, anyOff ? 1 : 0);
+  }
+  cells('').forEach(render);
+  updateCount();
+  if (!editable) return;
+  cells('').forEach(function (b) {
+    b.addEventListener('click', function () {
+      b.dataset.state = (parseInt(b.dataset.state, 10) + 1) % 3;
+      render(b);
+      dirty = true;
+      updateCount();
+    });
+  });
+  table.querySelectorAll('.av-row').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      toggleGroup(cells('[data-row="' + btn.dataset.row + '"]'));
+    });
+  });
+  table.querySelectorAll('.av-col').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      toggleGroup(cells('[data-col="' + btn.dataset.col + '"]'));
+    });
+  });
+  document.getElementById('av-all').addEventListener('click', function () { setAll(cells(''), 1); });
+  document.getElementById('av-none').addEventListener('click', function () { setAll(cells(''), 0); });
+  document.getElementById('comment').addEventListener('input', function () { dirty = true; });
+  document.querySelectorAll('button[data-confirm]').forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      if (!window.confirm(b.dataset.confirm)) e.preventDefault();
+    });
+  });
+  document.getElementById('av-form').addEventListener('submit', function () { dirty = false; });
+  window.addEventListener('beforeunload', function (e) {
+    if (dirty) { e.preventDefault(); e.returnValue = ''; }
+  });
+})();
+</script>
+{% endif %}
+{% endblock %}

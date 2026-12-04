@@ -1,0 +1,123 @@
+{% extends 'myprofile/page.html' %}
+{% load i18n %}
+{% block middle %}
+<div class="row mb-2">
+  <div class="col">
+    <h3 class="mb-1">{% trans 'Διδάσκοντες μαθημάτων' %}</h3>
+    <p class="text-muted mb-0">
+      {{ timetable.label }} · {{ timetable.department }} ·
+      <span class="tt-badge tt-badge-info">{{ timetable.status_label }}</span>
+    </p>
+  </div>
+  {% if editable %}
+  <div class="col-auto">
+    <form method="post" action="{% url 'timetabling:session_sync' timetable.pk %}" data-confirm="{{ sync_confirm }}">
+      {% csrf_token %}
+      <button type="submit" class="btn btn-primary">
+        <span class="mto">sync</span> {% trans 'Συγχρονισμός με τα μαθήματα' %}
+      </button>
+    </form>
+  </div>
+  {% endif %}
+</div>
+
+<details class="mb-3">
+  <summary class="text-primary" style="cursor: pointer;"><span class="mto">help</span> {% trans 'Βοήθεια' %}</summary>
+  <ul class="mt-2 mb-0 list-unstyled">
+    <li class="mb-1"><span class="mto">sync</span> {% trans 'Συγχρονισμός: δημιουργεί από τα μαθήματα τις διαλέξεις και τα εργαστήρια που πρέπει να τοποθετηθούν στο ωρολόγιο. Τον ξανακάνεις όταν αλλάξουν τα μαθήματα.' %}</li>
+    <li class="mb-1"><span class="mto">edit</span> {% trans 'Ορισμός: διάλεξε ποιος διδάσκει κάθε διάλεξη/εργαστήριο, μόνο από όσους έχουν ανατεθεί στο μάθημα.' %}</li>
+    <li class="mb-1"><span class="mto">warning</span> {% trans 'Οι διάλεξεις χωρίς διδάσκοντα (κίτρινες γραμμές) δεν θα ληφθούν υπόψη στη διαθεσιμότητα και θα εμφανιστούν στα προβλήματα.' %}</li>
+  </ul>
+</details>
+
+{% for text in flashes %}
+<div class="alert alert-success" role="alert"><span class="mto">check_circle</span> {{ text }}</div>
+{% endfor %}
+{% if summary %}
+<div class="alert alert-success" role="alert">
+  <span class="mto">check_circle</span> {% trans 'Ο συγχρονισμός ολοκληρώθηκε' %}:
+  {% trans 'νέες' %} <strong>{{ summary.created }}</strong> ·
+  {% trans 'ενημερώθηκαν' %} <strong>{{ summary.updated }}</strong> ·
+  {% trans 'διαγράφηκαν' %} <strong>{{ summary.deleted }}</strong>
+</div>
+{% endif %}
+
+{% if problems %}
+<div class="alert alert-warning" role="alert">
+  <strong><span class="mto">warning</span> {% trans 'Προβλήματα που πρέπει να λυθούν πριν τον solver' %}</strong>
+  <ul class="mb-0 mt-1">
+    {% for p in problems %}<li>{{ p }}</li>{% endfor %}
+  </ul>
+  {% if more_problems %}<p class="mb-0 mt-1">… {% trans 'και ακόμη' %} {{ more_problems }}</p>{% endif %}
+</div>
+{% elif sessions %}
+<div class="alert alert-success" role="alert"><span class="mto">check_circle</span> {% trans 'Δεν βρέθηκαν προβλήματα.' %}</div>
+{% endif %}
+
+{% if sessions %}
+<table id="sessions" class="table align-middle">
+  <thead>
+    <tr>
+      <th>{% trans 'Πρόγραμμα' %}</th>
+      <th>{% trans 'Εξ.' %}</th>
+      <th>{% trans 'Μάθημα' %}</th>
+      <th>{% trans 'Είδος' %}</th>
+      <th>{% trans 'Ομάδα' %}</th>
+      <th>{% trans 'Διάρκεια' %}</th>
+      <th>{% trans 'Διδάσκοντες' %}</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for s in sessions %}
+    <tr {% if not s.instructors.all %}class="table-warning"{% endif %}>
+      <td>{{ s.program_title }}</td>
+      <td>{{ s.semester_text }}</td>
+      <td>{{ s.course_label }}</td>
+      <td>{{ s.kind_label }}</td>
+      <td>{{ s.group_text }}</td>
+      <td>{{ s.duration_text }}</td>
+      <td>
+        {% if s.instructors.all %}{{ s.instructors_text }}
+        {% else %}<span class="tt-badge tt-badge-warn">{% trans 'Δεν έχουν οριστεί' %}</span>{% endif %}
+      </td>
+      <td class="text-end">
+        {% if editable %}
+        <a href="{% url 'timetabling:session_update' s.pk %}" class="btn btn-primary btn-sm" title="{% trans 'Ορισμός διδασκόντων' %}">
+          <span class="mto">edit</span> {% trans 'Ορισμός' %}
+        </a>
+        {% endif %}
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+<script>
+  $(document).ready(function () {
+    $('#sessions').DataTable({
+      lengthChange: false,
+      pageLength: 50,
+      order: [],
+      language: {
+        search: "{% trans 'Αναζήτηση' %}",
+        paginate: { previous: "{% trans 'Προηγούμενο' %}", next: "{% trans 'Επόμενο' %}" }
+      }
+    });
+  });
+</script>
+{% else %}
+<div class="alert alert-warning" role="alert">
+  <span class="mto">info</span>
+  {% trans 'Δεν υπάρχουν ακόμη διαλέξεις ή εργαστήρια. Πάτησε «Συγχρονισμός με τα μαθήματα» για να δημιουργηθούν.' %}
+</div>
+{% endif %}
+
+<script>
+  $(document).ready(function () {
+    $('form[data-confirm]').on('submit', function (e) {
+      var text = $(this).data('confirm');
+      if (text && !window.confirm(text)) { e.preventDefault(); }
+    });
+  });
+</script>
+{% endblock %}

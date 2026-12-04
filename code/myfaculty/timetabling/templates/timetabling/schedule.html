@@ -1,0 +1,74 @@
+{% extends 'myprofile/page.html' %}
+{% load i18n %}
+{% block middle %}
+<div class="row mb-3">
+  <div class="col">
+    <h3 class="mb-1">{{ heading }}</h3>
+    <p class="text-muted mb-0">
+      {{ timetable.label }} · {{ timetable.department }} ·
+      <span class="tt-badge {% if is_draft %}tt-badge-warn{% else %}tt-badge-ok{% endif %}">{{ timetable.status_label }}</span>
+    </p>
+  </div>
+  <div class="col-auto d-flex gap-2 align-items-start">
+    {% if export_url %}
+    <a href="{{ export_url }}" class="btn btn-outline-primary" title="{% trans 'Λήψη του πίνακα που βλέπεις σε Excel' %}">
+      <span class="mto">download</span> Excel
+    </a>
+    {% endif %}
+    {% if pdf_url %}
+    <a href="{{ pdf_url }}" class="btn btn-outline-primary" title="{% trans 'Λήψη του πίνακα που βλέπεις σε PDF' %}">
+      <span class="mto">picture_as_pdf</span> PDF
+    </a>
+    {% endif %}
+  </div>
+</div>
+
+{% if is_draft %}
+<div class="alert alert-warning" role="alert">
+  <span class="mto">visibility_off</span>
+  {% trans 'Το πρόγραμμα δεν έχει δημοσιευτεί και το βλέπει μόνο η γραμματεία τμήματος.' %}
+</div>
+{% endif %}
+
+{% if modes %}
+<p class="mb-1 text-muted">{% trans 'Εμφάνιση ανά' %}</p>
+<div class="d-flex flex-wrap gap-2 mb-3">
+  {% for value, label in modes %}
+  <a class="btn {% if value == mode %}btn-primary{% else %}btn-outline-primary{% endif %}"
+     href="?mode={{ value }}{% if from_param %}&from={{ from_param }}{% endif %}">{{ label }}</a>
+  {% endfor %}
+</div>
+{% if options %}
+<form method="get" class="mb-3">
+  <input type="hidden" name="mode" value="{{ mode }}">
+  {% if from_param %}<input type="hidden" name="from" value="{{ from_param }}">{% endif %}
+  <select name="item" class="form-select w-auto" onchange="this.form.submit()">
+    {% for value, label in options %}
+    <option value="{{ value }}" {% if value == selected %}selected{% endif %}>{{ label }}</option>
+    {% endfor %}
+  </select>
+</form>
+{% endif %}
+{% endif %}
+
+{% if grid %}
+{% include 'timetabling/_grid.html' %}
+<p class="text-muted small mt-2">
+  <span class="tt-legend" style="background: rgba(108,117,125,.25);"></span> {% trans 'Μη διαθέσιμο slot' %}
+  · <span class="tt-legend" style="background: #f8f9fa; border: 1px solid #dee2e6;"></span> {% trans 'Εκτός ωραρίου' %}
+  · ↳ {% trans 'συνέχεια της διάλεξης/εργαστηρίου από την προηγούμενη ώρα' %}
+</p>
+{% else %}
+<div class="alert alert-warning" role="alert">
+  <span class="mto">info</span> {% trans 'Δεν υπάρχει αποτέλεσμα για προβολή.' %}
+  {% if entry_list_url %}
+  <a href="{{ entry_list_url }}" class="alert-link">{% trans 'Τρέξε τον solver' %}</a>
+  {% endif %}
+</div>
+{% endif %}
+
+<style>
+  .grid-cell { min-width: 11rem; }
+  .tt-legend { display: inline-block; width: 1em; height: 1em; vertical-align: middle; border-radius: 2px; }
+</style>
+{% endblock %}

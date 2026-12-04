@@ -1,0 +1,279 @@
+{% extends 'myprofile/page.html' %}
+{% load i18n %}
+{% block middle %}
+<div class="row mb-2">
+  <div class="col">
+    <h3 class="mb-1">{% trans 'Επίλυση και αποτέλεσμα' %}</h3>
+    <p class="text-muted mb-0">{{ timetable.label }} · {{ timetable.department }}</p>
+  </div>
+  <div class="col-auto d-flex flex-wrap gap-2">
+    {% if editable %}
+    <a href="{% url 'timetabling:entry_place' timetable.pk %}" class="btn btn-outline-primary">
+      <span class="mto">add_location_alt</span> {% trans 'Χειροκίνητη τοποθέτηση' %}
+    </a>
+    {% endif %}
+    <a href="{% url 'timetabling:schedule' timetable.pk %}?from=solve" class="btn btn-outline-primary">
+      <span class="mto">calendar_month</span> {% trans 'Προβολή σε πλέγμα' %}
+    </a>
+  </div>
+</div>
+
+{% for text in flashes %}
+<div class="alert alert-success" role="alert"><span class="mto">check_circle</span> {{ text }}</div>
+{% endfor %}
+{% if mail_summary %}
+<div class="alert alert-success" role="alert"><span class="mto">mail</span> {{ mail_summary }}</div>
+{% endif %}
+{% if publish_errors %}
+<div class="alert alert-danger" role="alert">
+  <strong>{% trans 'Δεν μπορεί να οριστικοποιηθεί' %}</strong>
+  <ul class="mb-0">{% for p in publish_errors %}<li>{{ p }}</li>{% endfor %}</ul>
+</div>
+{% endif %}
+{% if preflight.missing or preflight.issues %}
+<div class="alert alert-warning" role="alert">
+  <span class="mto">warning</span> <strong>{% trans 'Πριν τρέξεις τον solver' %}</strong>
+  {% if preflight.missing %}
+  <p class="mb-1 mt-2">{% trans 'Δεν έχουν υποβάλει διαθεσιμότητα (ο solver τους θεωρεί πάντα διαθέσιμους):' %} {{ preflight.missing|join:", " }}</p>
+  {% endif %}
+  {% if preflight.issues %}
+  <p class="mb-1 mt-2">{% trans 'Δεν υπάρχει δυνατή τοποθέτηση για:' %}</p>
+  <ul class="mb-0">{% for i in preflight.issues %}<li>{{ i }}</li>{% endfor %}</ul>
+  {% endif %}
+</div>
+{% endif %}
+<div class="card mb-3">
+  <div class="card-body">
+    <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+      <span class="tt-badge tt-badge-info">{{ timetable.status_label }}</span>
+      {% if total_count %}
+      <span>
+        <span class="tt-badge {% if placed_count == total_count %}tt-badge-ok{% else %}tt-badge-warn{% endif %}">{{ placed_count }}/{{ total_count }}</span>
+        {% trans 'τοποθετημένα' %}
+      </span>
+      {% endif %}
+      {% if locked_count %}
+      <span><span class="mto">lock</span> {{ locked_count }} {% trans 'κλειδωμένα' %}</span>
+      {% endif %}
+    </div>
+
+    {% if editable %}
+    <form method="post" action="{% url 'timetabling:solve_run' timetable.pk %}" class="d-flex flex-wrap align-items-center gap-2" id="solve-form" data-confirm="{{ confirm_text }}">
+      {% csrf_token %}
+      <label for="time_limit" class="mb-0 pt-0">{% trans 'Όριο χρόνου (δευτ.)' %}</label>
+      <input type="number" id="time_limit" name="time_limit" value="60" min="5" max="600" class="form-control" style="width: 6rem">
+      <button type="submit" class="btn btn-primary" {% if timetable.solve_running %}disabled{% endif %}>
+        <span class="mto">auto_fix_high</span> {{ solve_button }}
+      </button>
+    </form>
+    <p class="text-muted small mt-2 mb-0">{% trans 'Περισσότερος χρόνος μπορεί να δώσει καλύτερο πρόγραμμα. Οι κλειδωμένες τοποθετήσεις δεν μετακινούνται.' %}</p>
+    {% else %}
+    <p class="text-muted mb-0"><span class="mto">lock</span> {% trans 'Το πρόγραμμα είναι δημοσιευμένο και δεν επιτρέπονται αλλαγές. Για να ξαναλύσεις, κάνε πρώτα «Επαναφορά σε έλεγχο».' %}</p>
+    {% endif %}
+  </div>
+</div>
+
+{% if can_review or can_publish or can_unpublish %}
+<div class="card mb-3">
+  <div class="card-body">
+    <h6 class="card-title">{% trans 'Επόμενο βήμα' %}</h6>
+    <div class="d-flex flex-wrap align-items-center gap-3">
+      {% if can_review %}
+      <form method="post" action="{% url 'timetabling:timetable_status' timetable.pk 'review' %}" data-confirm="{{ confirm_review }}">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-outline-primary"><span class="mto">fact_check</span> {% trans 'Προς έλεγχο' %}</button>
+      </form>
+      <span class="text-muted small">{% trans 'Κλείνει η συλλογή δηλώσεων και ξεκινά ο τελικός έλεγχος του αποτελέσματος.' %}</span>
+      {% endif %}
+      {% if can_publish %}
+      <form method="post" action="{% url 'timetabling:timetable_status' timetable.pk 'published' %}" data-confirm="{{ confirm_publish }}">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-success"><span class="mto">verified</span> {% trans 'Οριστικοποίηση' %}</button>
+      </form>
+      <span class="text-muted small">{% trans 'Γίνεται ορατό σε διδάσκοντες και γραμματείες προγραμμάτων και στέλνεται email στους διδάσκοντες.' %}</span>
+      {% endif %}
+      {% if can_unpublish %}
+      <form method="post" action="{% url 'timetabling:timetable_status' timetable.pk 'review' %}" data-confirm="{{ confirm_unpublish }}">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-outline-warning"><span class="mto">undo</span> {% trans 'Επαναφορά σε έλεγχο' %}</button>
+      </form>
+      <span class="text-muted small">{% trans 'Κρύβεται από διδάσκοντες και γραμματείες προγραμμάτων μέχρι να ξαναοριστικοποιηθεί.' %}</span>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endif %}
+
+{% if timetable.solve_running %}
+<div class="alert alert-info d-flex align-items-center gap-2" role="alert">
+  <div class="spinner-border spinner-border-sm" role="status"></div>
+  {% trans 'Ο solver τρέχει. Η σελίδα ανανεώνεται αυτόματα.' %}
+</div>
+<script>setTimeout(function () { location.reload(); }, 3000);</script>
+{% elif timetable.solve_status %}
+<div class="alert {% if timetable.solve_status == 'OPTIMAL' or timetable.solve_status == 'FEASIBLE' %}alert-success{% else %}alert-danger{% endif %}" role="alert">
+  <strong>{% trans 'Τελευταία εκτέλεση' %}: {{ timetable.solve_status }}</strong>
+  {% if timetable.solve_objective is not None %} · {% trans 'Τιμή στόχου' %}: {{ timetable.solve_objective|floatformat:0 }}{% endif %}
+  {% if timetable.solved_at %} · {{ timetable.solved_at|date:"d/m/Y H:i" }}{% endif %}
+  {% if timetable.solve_message %}<pre class="mb-0 mt-2" style="white-space: pre-wrap;">{{ timetable.solve_message }}</pre>{% endif %}
+</div>
+{% endif %}
+
+<details class="mb-3">
+  <summary class="text-primary" style="cursor: pointer;"><span class="mto">help</span> {% trans 'Βοήθεια' %}</summary>
+  <ul class="mt-2 mb-0 list-unstyled">
+    {% for icon, text in help_items %}
+    <li class="mb-1"><span class="mto">{{ icon }}</span> {{ text }}</li>
+    {% endfor %}
+  </ul>
+</details>
+
+{% if rows %}
+{% if violations %}
+<div class="alert alert-danger" role="alert">
+  <strong>{% trans 'Παραβιάσεις' %}</strong>
+  <ul class="mb-0">{% for v in violations %}<li>{{ v }}</li>{% endfor %}</ul>
+</div>
+{% else %}
+<div class="alert alert-success" role="alert"><span class="mto">rule</span> {% trans 'Ο ανεξάρτητος έλεγχος δεν βρήκε παραβιάσεις.' %}</div>
+{% endif %}
+
+{% if editable %}
+<div class="card mb-3">
+  <div class="card-body">
+    <div class="d-flex flex-wrap align-items-end gap-3">
+      <div>
+        <label for="filter-program" class="form-label mb-1">{% trans 'Πρόγραμμα' %}</label>
+        <select id="filter-program" class="form-select"><option value="">{% trans 'Όλα' %}</option></select>
+      </div>
+      <div>
+        <label for="filter-semester" class="form-label mb-1">{% trans 'Εξάμηνο' %}</label>
+        <select id="filter-semester" class="form-select"><option value="">{% trans 'Όλα' %}</option></select>
+      </div>
+      <form method="post" action="{% url 'timetabling:entry_bulk_lock' timetable.pk %}" id="bulk-form" class="d-flex flex-wrap align-items-center gap-2">
+        {% csrf_token %}
+        <span id="sel-count" class="text-muted">0 {% trans 'επιλεγμένα' %}</span>
+        <button type="submit" name="action" value="lock" class="btn btn-warning"><span class="mto">lock</span> {% trans 'Κλείδωμα επιλεγμένων' %}</button>
+        <button type="submit" name="action" value="unlock" class="btn btn-outline-secondary"><span class="mto">lock_open</span> {% trans 'Ξεκλείδωμα επιλεγμένων' %}</button>
+      </form>
+    </div>
+    <p class="text-muted small mt-2 mb-0">{% trans 'Φίλτραρε με πρόγραμμα, εξάμηνο ή αναζήτηση και πάτα το τετραγωνάκι στην κεφαλίδα για να επιλέξεις όλες τις γραμμές που φαίνονται· μετά κλείδωσέ τες με ένα κλικ.' %}</p>
+  </div>
+</div>
+{% endif %}
+
+<table id="entries" class="table">
+  <thead>
+    <tr>
+      <th>{% if editable %}<input type="checkbox" id="sel-all" class="form-check-input" title="{% trans 'Επιλογή όλων που φαίνονται' %}">{% endif %}</th>
+      <th>{% trans 'Ημέρα' %}</th>
+      <th>{% trans 'Ώρα' %}</th>
+      <th>{% trans 'Αίθουσα' %}</th>
+      <th>{% trans 'Πρόγραμμα' %}</th>
+      <th>{% trans 'Εξ.' %}</th>
+      <th>{% trans 'Μάθημα' %}</th>
+      <th>{% trans 'Είδος' %}</th>
+      <th>{% trans 'Διδάσκοντες' %}</th>
+      <th class="text-end">{% trans 'Ενέργειες' %}</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for r in rows %}
+    <tr {% if r.entry.locked %}class="table-warning"{% endif %}>
+      <td>{% if editable %}<input type="checkbox" class="form-check-input sel" value="{{ r.entry.pk }}">{% endif %}</td>
+      <td>{{ r.day }}</td>
+      <td>{{ r.time }}</td>
+      <td>{{ r.entry.room.name }}</td>
+      <td>{{ r.entry.session.program_title }}</td>
+      <td>{{ r.entry.session.semester_text }}</td>
+      <td>{{ r.entry.session.course_label }}</td>
+      <td>{{ r.entry.session.kind_label }} {{ r.entry.session.group_text }}</td>
+      <td>{{ r.entry.session.instructors_text }}</td>
+      <td class="text-end">
+        {% if editable %}
+        <div class="d-inline-flex gap-1">
+          <a href="{% url 'timetabling:entry_place' timetable.pk %}?session={{ r.entry.session_id }}" class="btn btn-outline-secondary" title="{% trans 'Μετακίνηση χειροκίνητα' %}">
+            <span class="mto">edit_location_alt</span>
+          </a>
+          <form method="post" action="{% url 'timetabling:entry_lock' r.entry.pk %}">
+            {% csrf_token %}
+            <button type="submit" class="btn {% if r.entry.locked %}btn-warning{% else %}btn-outline-secondary{% endif %}" title="{% if r.entry.locked %}{% trans 'Κλειδωμένη: πάτα για ξεκλείδωμα' %}{% else %}{% trans 'Πάτα για κλείδωμα στη θέση της' %}{% endif %}">
+              <span class="mto">{% if r.entry.locked %}lock{% else %}lock_open{% endif %}</span>
+            </button>
+          </form>
+        </div>
+        {% elif r.entry.locked %}<span class="mto">lock</span>{% endif %}
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+<script>
+  $(document).ready(function () {
+    var table = $('#entries').DataTable({
+      lengthChange: false, pageLength: 50, order: [],
+      columnDefs: [{ orderable: false, targets: [0, -1] }],
+      language: {
+        search: "{% trans 'Αναζήτηση' %}",
+        paginate: { previous: "{% trans 'Προηγούμενο' %}", next: "{% trans 'Επόμενο' %}" }
+      }
+    });
+
+    // φίλτρα πρόγραμμα / εξάμηνο (στήλες 4 και 5)
+    function fillFilter(selector, column) {
+      var seen = {};
+      table.column(column).data().each(function (v) { seen[$.trim($('<div>').html(v).text())] = true; });
+      var $sel = $(selector);
+      Object.keys(seen).sort(function (a, b) { return a.localeCompare(b, undefined, { numeric: true }); })
+        .forEach(function (v) { $sel.append($('<option>').val(v).text(v)); });
+      $sel.on('change', function () {
+        var v = $(this).val();
+        var rx = v ? '^\\s*' + $.fn.dataTable.util.escapeRegex(v) + '\\s*$' : '';
+        table.column(column).search(rx, true, false).draw();
+        $('#sel-all').prop('checked', false);
+      });
+    }
+    fillFilter('#filter-program', 4);
+    fillFilter('#filter-semester', 5);
+
+    // επιλογή γραμμών (σε όλες τις σελίδες του πίνακα)
+    function selected() {
+      return table.rows().nodes().to$().find('input.sel:checked');
+    }
+    function updateCount() {
+      $('#sel-count').text(selected().length + ' {% trans "επιλεγμένα" %}');
+    }
+    $('#sel-all').on('change', function () {
+      table.rows({ search: 'applied' }).nodes().to$().find('input.sel').prop('checked', this.checked);
+      updateCount();
+    });
+    $('#entries tbody').on('change', 'input.sel', updateCount);
+
+    $('#bulk-form').on('submit', function (e) {
+      var $form = $(this);
+      $form.find('input[name=ids]').remove();
+      var $chosen = selected();
+      if (!$chosen.length) {
+        e.preventDefault();
+        window.alert("{% trans 'Επίλεξε πρώτα τουλάχιστον μία γραμμή.' %}");
+        return;
+      }
+      $chosen.each(function () {
+        $('<input type="hidden" name="ids">').val(this.value).appendTo($form);
+      });
+    });
+  });
+</script>
+{% else %}
+<div class="alert alert-warning" role="alert"><span class="mto">info</span> {% trans 'Δεν υπάρχει ακόμη αποτέλεσμα. Πάτα «Δημιουργία προγράμματος» για να τρέξει ο solver, ή τοποθέτησε χειροκίνητα όσες συνεδρίες θέλεις.' %}</div>
+{% endif %}
+
+<script>
+  $(document).ready(function () {
+    $('form[data-confirm]').on('submit', function (e) {
+      var text = $(this).data('confirm');
+      if (text && !window.confirm(text)) { e.preventDefault(); }
+    });
+  });
+</script>
+{% endblock %}

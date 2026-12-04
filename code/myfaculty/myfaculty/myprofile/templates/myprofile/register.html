@@ -1,0 +1,15 @@
+{% extends 'myprofile/page.html' %}
+{% load crispy_forms_tags %}
+{% load i18n %}
+{% block middle %}
+
+<h3> {% trans 'Παρακαλούμε καταχωρείστε το e-mail σας' %} </h3>
+<p> {% trans 'Θα σας στείλουμε e-mail επιβεβαίωσης για να επαληθεύσετε την ηλεκτρονική σας διεύθυνση' %} </p>
+
+<form method="post">
+    {% csrf_token %}   
+    {{ form|crispy }}
+    <button type="submit" class="btn btn-primary">{% trans 'Εγγραφή!' %}</button>
+</form>
+<p class="small mt-3">{% trans 'Με την εγγραφή σας αποδέχεστε τους' %} <a href="{% url 'terms' %}" target="_blank">{% trans 'Όρους Χρήσης' %}</a> {% trans 'και την' %} <a href="{% url 'privacy' %}" target="_blank">{% trans 'Πολιτική Απορρήτου' %}</a>.</p>
+{% endblock %}

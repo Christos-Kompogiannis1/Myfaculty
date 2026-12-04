@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <style>
+    @page { size: A4 landscape; margin: 1cm; }
+    body { font-family: "DejaVu Sans", "Noto Sans", Arial, sans-serif; font-size: 9px; color: #111; }
+    h1 { font-size: 15px; margin: 0 0 2px 0; }
+    p.sub { margin: 0 0 8px 0; color: #444; font-size: 10px; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+    th, td { border: 1px solid #666; padding: 2px; vertical-align: top; }
+    th { background: #eee; font-size: 9px; }
+    th.time { width: 58px; text-align: left; white-space: nowrap; }
+    td.off { background: #f4f4f4; }
+    td.blocked { background: #d8d8d8; }
+    .item { border-radius: 3px; padding: 2px 3px; margin-bottom: 2px; }
+    .item .cont { color: #555; }
+  </style>
+</head>
+<body>
+  <h1>Ωρολόγιο πρόγραμμα: {{ timetable.label }}</h1>
+  <p class="sub">{{ timetable.department }} · {{ title }}</p>
+  <table>
+    <thead>
+      <tr>
+        <th class="time"></th>
+        {% for d in grid.days %}<th>{{ d }}</th>{% endfor %}
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in grid.rows %}
+      <tr>
+        <th class="time">{{ row.label }}</th>
+        {% for cell in row.cells %}
+        {% if not cell.exists %}
+        <td class="off"></td>
+        {% elif cell.blocked %}
+        <td class="blocked"></td>
+        {% else %}
+        <td>
+          {% for it in cell.items %}
+          <div class="item" style="background: {{ it.color }}">
+            {% if it.first %}
+            <b>{{ it.title }}</b><br>
+            {{ it.kind }} · {{ it.room }}<br>
+            {{ it.teachers }}
+            {% else %}
+            <span class="cont">↳ {{ it.title }}</span>
+            {% endif %}
+          </div>
+          {% endfor %}
+        </td>
+        {% endif %}
+        {% endfor %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</body>
+</html>
